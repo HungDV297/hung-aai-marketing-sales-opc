@@ -17,3 +17,11 @@ Conditions before real pilot:
 
 Production access: NOT APPROVED.
 GD9 pilot readiness: APPROVED WITH CONDITIONS.
+
+
+## GD9 Prerequisite Fixes Completed - 2026-06-18
+
+- MCP health check now validates authenticated JSON endpoints: `/App/user`, `/Lead`, and `/Campaign`.
+- EspoCRM staging role `MCP Staging CRM ReadWrite` now has Campaign read/create/edit with delete=no.
+- MCP lead creation now supports native Campaign relationship via `campaign_id` and `campaign_name`.
+- Regression smoke test passed.

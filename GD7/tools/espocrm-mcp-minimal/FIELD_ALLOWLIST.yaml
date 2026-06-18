@@ -35,3 +35,16 @@ entities:
 rules:
   - note: "Mọi field khác không có trong danh sách này đều bị từ chối ghi"
   - note: "Agent chỉ có quyền UPDATE các field được liệt kê ở trên"
+
+# Native campaign traceability fields added before GD9.
+Lead:
+  - campaignId
+  - campaignName
+Opportunity:
+  - campaignId
+  - campaignName
+Campaign:
+  - id
+  - name
+  - status
+  - type

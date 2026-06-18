@@ -7,8 +7,8 @@ if 'ESPOCRM_API_KEY' not in os.environ:
             os.environ['ESPOCRM_API_KEY']=line.strip().split('=',1)[1]
 spec=importlib.util.spec_from_file_location('server','server.py')
 mod=importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
-health=mod._request('GET','/')
-print('health ok', isinstance(health, dict))
+health=mod.crm_health_check(agent_id='nguyenphuoc')
+print('health ok', health.get('ok'), health)
 leads=mod._request('GET','/Lead',params={'maxSize':2})
 print('lead total', leads.get('total'))
 assert leads.get('total',0) >= 5

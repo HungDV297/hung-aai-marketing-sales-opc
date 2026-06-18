@@ -73,3 +73,5 @@ tools:
   - id: crm_get_data_quality_summary
     description: "Báo cáo chất lượng dữ liệu"
     category: read
+
+  - crm_get_campaign_by_name

@@ -100,6 +100,23 @@ def _where(query: str | None = None, field: str = "name") -> list[dict[str, Any]
     return [{"type": "contains", "attribute": field, "value": query}]
 
 
+def _ensure_campaign(campaign_code: str | None, campaign_name: str | None = None) -> dict[str, Any] | None:
+    if not campaign_code:
+        return None
+    _staging_only()
+    name = campaign_name or campaign_code
+    found = _request("GET", "/Campaign", params={"maxSize": 200})
+    for item in found.get("list", []):
+        if item.get("name") == name:
+            return {"id": item.get("id"), "name": item.get("name")}
+    created = _request("POST", "/Campaign", data={
+        "name": name,
+        "status": "Planning",
+        "type": "Email",
+        "description": f"[STAGING CAMPAIGN] {campaign_code}",
+    })
+    return {"id": created.get("id"), "name": created.get("name") or name}
+
 class LeadData(BaseModel):
     firstName: str = Field(..., max_length=100)
     lastName: str = Field(..., max_length=100)
@@ -108,17 +125,28 @@ class LeadData(BaseModel):
     accountName: str | None = None
     title: str | None = None
     description: str | None = "Created by espocrm-mcp-minimal staging tool."
+    campaign_id: str | None = Field(default=None, description="External campaign code, e.g. CAMP-2026-001.")
+    campaign_name: str | None = Field(default=None, description="Human-readable campaign name.")
 
 
 @mcp.tool
 def crm_health_check(agent_id: str | None = None) -> dict[str, Any]:
-    """Check EspoCRM API connectivity."""
     a = _agent(agent_id); _rate_limit(a); _audit(a, "crm_health_check", {})
-    with _client() as client:
-        resp = client.get("/")
-        return {"ok": resp.status_code < 500, "status_code": resp.status_code, "api_base": API_BASE}
-
-
+    user = _request("GET", "/App/user")
+    lead_probe = _request("GET", "/Lead", params={"maxSize": 1})
+    try:
+        campaign_probe = _request("GET", "/Campaign", params={"maxSize": 1})
+    except Exception as exc:
+        campaign_probe = {"ok": False, "message": str(exc)}
+    return {
+        "ok": bool(user) and isinstance(lead_probe.get("total"), int) and campaign_probe.get("ok", True) is not False,
+        "api_base": API_BASE,
+        "user_id": user.get("user", {}).get("id") or user.get("id"),
+        "lead_total": lead_probe.get("total"),
+        "campaign_access": campaign_probe.get("ok", True) is not False,
+        "campaign_total": campaign_probe.get("total"),
+        "campaign_error": campaign_probe.get("message"),
+    }
 @mcp.tool
 def crm_get_schema(agent_id: str | None = None) -> dict[str, Any]:
     """Return a compact schema sample for Lead and Opportunity."""
@@ -143,6 +171,13 @@ def crm_get_pipeline(agent_id: str | None = None) -> dict[str, Any]:
 
 
 @mcp.tool
+def crm_get_campaign_by_name(name: str, agent_id: str | None = None) -> dict[str, Any]:
+    a = _agent(agent_id); _require(a, "aggregate"); _rate_limit(a); _audit(a, "crm_get_campaign_by_name", {"name": name})
+    data = _request("GET", "/Campaign", params={"maxSize": 200})
+    matches = [item for item in data.get("list", []) if item.get("name") == name]
+    return {"total": len(matches), "list": matches}
+
+@mcp.tool
 def crm_search_leads(query: str | None = None, stage: str | None = None, assigned_to: str | None = None, agent_id: str | None = None) -> dict[str, Any]:
     a = _agent(agent_id); _require(a, "lead"); _rate_limit(a); _audit(a, "crm_search_leads", {"query": query, "stage": stage, "assigned_to": assigned_to})
     where = _where(query)
@@ -160,10 +195,16 @@ def crm_get_lead(id: str, agent_id: str | None = None) -> dict[str, Any]:
 def crm_create_test_lead(data: LeadData, agent_id: str | None = None) -> dict[str, Any]:
     a = _agent(agent_id); _require(a, "lead"); _staging_only(); _rate_limit(a); _audit(a, "crm_create_test_lead", data.model_dump())
     payload = data.model_dump(exclude_none=True)
+    campaign_code = payload.pop("campaign_id", None)
+    campaign_name = payload.pop("campaign_name", None)
     if payload.get("source") in SOURCE_ALIASES:
         payload["source"] = SOURCE_ALIASES[payload["source"]]
     if payload.get("status") in STATUS_ALIASES:
         payload["status"] = STATUS_ALIASES[payload["status"]]
+    campaign = _ensure_campaign(campaign_code, campaign_name)
+    if campaign and campaign.get("id"):
+        payload["campaignId"] = campaign["id"]
+        payload["campaignName"] = campaign.get("name")
     payload["description"] = (payload.get("description") or "") + "\n[STAGING TEST LEAD]"
     return _request("POST", "/Lead", data=payload)
 

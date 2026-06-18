@@ -30,3 +30,9 @@ GD8 staging run completed on 2026-06-18T14:49:25Z for campaign `CAMP-2026-001`.
 GD8 is complete for staging execution and can move to GD9 pilot planning after the pending GitHub repo step is handled.
 
 Production remains blocked.
+
+## GD9 prerequisite fixes
+
+- MCP health check fixed: PASS.
+- Native Campaign relationship added and verified: PASS.
+- GitHub repo uploaded: PASS.

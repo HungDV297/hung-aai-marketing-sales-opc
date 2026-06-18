@@ -74,7 +74,7 @@ Hùng → "Làm GĐ8"
 
 | # | Việc | Ai làm | Kết quả |
 |:-:|------|:------:|:-------:|
-| 1 | Tạo GitHub repo `hung-aai-marketing-sales-opc` | 🔷 Codex | ✅ **PENDING_EXTERNAL_AUTH** (cần token GitHub) |
+| 1 | Tạo GitHub repo `hung-aai-marketing-sales-opc` | 🔷 Codex | ✅ **DONE** — `HungDV297/hung-aai-marketing-sales-opc` |
 | 2 | Push toàn bộ GĐ1-GĐ7 artifacts lên repo | 🔷 Codex | ✅ Cùng với #1 |
 | 3 | Chạy campaign staging hoàn chỉnh | 🔷 Codex | ✅ **CAMP-2026-001** — brief→lead→qualify→proposal→onboarding |
 | 4 | Đo KPI thực tế trên staging | 🔷 Codex | ✅ KPI_BASELINE + STAGING_DASHBOARD_EXPORT |
@@ -84,7 +84,7 @@ Hùng → "Làm GĐ8"
 | 8 | Đánh giá Production Readiness | 🟢 LinhAn + 👑 Hùng | ✅ **CONDITIONAL_READY** — Production chưa mở |
 
 **3 điều kiện trước GĐ9 (Codex đề xuất):**
-1. 🔷 GitHub repo — cần token anh cấp
+1. ✅ ~~GitHub repo — cần token anh cấp~~ **ĐÃ HOÀN TẤT** — `HungDV297/hung-aai-marketing-sales-opc`
 2. 🔷 Fix MCP health check — sửa endpoint trả về PASS thật
 3. 🔷 Thêm native Campaign relationship trong EspoCRM
 
@@ -157,4 +157,24 @@ Pending before GD9:
 - Create/push private GitHub repo `hung-aai-marketing-sales-opc` after GitHub auth is provided.
 - Fix MCP health-check semantics.
 - Add native EspoCRM Campaign relationship mapping.
+
+---
+
+## GD9 update - 2026-06-18
+
+Status: CONTROLLED_STAGING_PILOT_COMPLETED
+
+Summary:
+- GD9 artifacts created under `GD9/`.
+- Funnel pilot: Auto Trading System Setup Funnel.
+- Campaign: `CAMP-2026-001` with native EspoCRM Campaign relationship.
+- 5 staging pilot leads created.
+- 5/5 leads linked to native Campaign.
+- MQL: 3, SQL: 1, Nurture: 1, Disqualified: 1.
+- Permission bypass: 0.
+- External actions: 0.
+- Production actions: 0.
+
+Next step:
+- Hung AAI review/approve one real-channel micro-pilot with manual approval gates.
 

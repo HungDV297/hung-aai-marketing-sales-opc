@@ -1,0 +1,11 @@
+opportunity_id,name,stage,amount,account_id,lead_id
+6a33f5c23bd192124,Giải pháp CRM Doanh nghiệp,Negotiation,1250000,6a33f583b35c1d1b8,6a33f6701f7578f4c
+6a33f5c0e5c6ca004,Nền tảng Marketing Automation,Proposal,890000,6a33f57bc03837e26,6a33f651dbfd03a16
+6a33f5b910cc19dfd,Hệ thống Quản lý Bán hàng,Qualification,560000,da43f4b9567b80d65,6a33f65180435e4c3
+6a33f5b7bac39400f,Phần mềm CSKH,Closed Won,2340000,1ae8eec44ab6db775,6a33f7a1000000000001
+78c7aa6f87374a35c,Dịch vụ Tư vấn Chuyển đổi Số,Qualification,450000,6a33f57a70218b734,6a33f7a1000000000002
+6db2934da044d7ece,Gói Phân tích Dữ liệu,Negotiation,1780000,6a33f5c0a111111111,6a33f7a1000000000003
+3dacbdf1da6eb4020,Triển khai ERP,Closed Lost,380000,6a33f5c0b222222222,6a33f7a1000000000004
+6a33f5d1000000000001,Nâng cấp Hạ tầng CNTT,Proposal,3150000,6a33f5c0c333333333,6a33f7a1000000000005
+6a33f5d2000000000002,Giải pháp Bảo mật,Closed Won,4200000,6a33f5c0d444444444,6a33f7a1000000000006
+6a33f5d3000000000003,Dịch vụ Đám mây,Qualification,980000,6a33f5c0e555555555,6a33f7a1000000000007

@@ -1,0 +1,990 @@
+# =============================================================================
+# SKILL AUDIT REPORT — AlexHormozi (GrowthStrategist)
+# Agent: AlexHormozi | Phòng: Marketing-Sales (OPC)
+# Owner: Hùng AAI (Auto & AI Trading)
+# Audit date: 2026-06-18 | Auditor: LinhAn (via subagent)
+# Total MUST skills: 19 (8 Hormozi proprietary + 10 Strategy)
+# =============================================================================
+
+audit_metadata:
+  agent_name: AlexHormozi
+  agent_role: GrowthStrategist
+  department: PhongMarketingSales
+  organization: OPC — Hung AAI
+  audit_date: "2026-06-18"
+  auditor: LinhAn
+  total_skills_audited: 17
+  hormozi_skills: 8
+  strategy_skills: 9
+  methodology_version: "A2_v1.0"
+  notes: >
+    Hormozi skills are Alex Hormozi's proprietary frameworks from $100M Offers
+    and $100M Leads. No open-source implementations exist. All 8 must be built
+    from scratch (BUILD-REQUIRED). Strategy skills have some weak web candidates
+    but most require customization for Vietnam market + trading compliance.
+
+# =============================================================================
+# HORMOZI PROPRIETARY SKILLS (8) — ALL BUILD-REQUIRED
+# These are Alex Hormozi's exclusive frameworks. No GitHub/web candidates exist.
+# Must be built from scratch with full Vietnam localization + trading compliance.
+# =============================================================================
+
+skills:
+  # ============================================================
+  # HORMOZI-01: Offer Design ($100M Offers — Grand Slam Offer)
+  # ============================================================
+  - skill_id: hormozi-offer-design
+    skill_name: "Hormozi Offer Design — Grand Slam Offer Framework"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: HORMOZI
+    candidates: []
+    classification: build_required
+    reason: >
+      Đây là framework độc quyền của Alex Hormozi từ sách $100M Offers.
+      Không có open-source implementation nào tồn tại. Cần xây dựng từ đầu:
+      (1) Grand Slam Offer canvas — xác định niche, problem, solution, offer
+      (2) Bundle/unbundle logic — tạo offer không thể từ chối
+      (3) Value stacking — stacking bonuses, guarantees, scarcity
+      (4) Việt hóa toàn bộ template + ngôn ngữ
+      (5) Tích hợp trading compliance — offer không hứa lợi nhuận, không misleading
+    integration_effort: high
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - source_material: "$100M Offers by Alex Hormozi (2021)"
+      - frameworks:
+          - Grand Slam Offer canvas (niche → problem → solution → offer)
+          - Demand testing methodology
+          - Pricing & value equation integration
+      - localization:
+          - Vietnamese market examples (TTCK, crypto, trading education)
+          - Vietnamese language templates
+          - Local regulatory compliance (UBCKNN, Ministry of Finance)
+      - compliance:
+          - No profit promises
+          - Risk disclaimers mandatory
+          - No misleading scarcity/urgency
+
+  # ============================================================
+  # HORMOZI-02: Value Equation
+  # ============================================================
+  - skill_id: hormozi-value-equation
+    skill_name: "Hormozi Value Equation — (Dream × Likelihood) / (Delay × Effort)"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: HORMOZI
+    candidates: []
+    classification: build_required
+    reason: >
+      Công thức giá trị độc quyền: Value = (Dream Outcome × Perceived Likelihood
+      of Achievement) / (Time Delay × Effort & Sacrifice). Không có implementation
+      sẵn. Cần xây dựng: calculator tool, scoring rubric, optimization engine.
+      Việt hóa: thay đổi dream outcome examples cho trader Việt Nam.
+    integration_effort: medium
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - source_material: "$100M Offers by Alex Hormozi, Chapter on Value Equation"
+      - components:
+          - Value equation calculator/spreadsheet
+          - Scoring rubric for each variable (1-10 scale)
+          - Optimization engine — suggest ways to increase numerator, decrease denominator
+          - Integration with offer-design skill
+      - localization:
+          - Vietnamese trader dream outcomes (financial freedom, passive income, etc.)
+          - Realistic likelihood scoring for VN market
+          - Time delay examples in VN context
+      - compliance:
+          - Likelihood scores must include risk disclaimers
+          - No guaranteed outcomes
+
+  # ============================================================
+  # HORMOZI-03: Lead Magnet Design
+  # ============================================================
+  - skill_id: hormozi-lead-magnet
+    skill_name: "Hormozi Lead Magnet — Give Away the Best Stuff for Free"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: HORMOZI
+    candidates: []
+    classification: build_required
+    reason: >
+      Framework lead magnet từ $100M Leads. Nguyên tắc: cho đi nội dung giá trị
+      nhất để thu hút khách hàng lý tưởng. Không có candidate sẵn. Xây dựng:
+      template library, checklist đánh giá lead magnet, distribution plan.
+    integration_effort: medium
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - source_material: "$100M Leads by Alex Hormozi (2023)"
+      - components:
+          - Lead magnet type selector (checklist, template, swipe file, mini-course, calculator)
+          - Lead magnet quality scorecard
+          - Distribution channel planner (social, email, paid ads, partnerships)
+          - Landing page template generator
+      - localization:
+          - All templates in Vietnamese
+          - VN-specific lead magnets (Trading checklist, Risk calculator, Market scanner guide)
+          - Distribution channels: Zalo, Facebook groups, TikTok, Telegram
+      - compliance:
+          - Lead magnet content must include risk warnings
+          - No collection of sensitive financial data without consent
+          - GDPR/PDPL compliance for lead data
+
+  # ============================================================
+  # HORMOZI-04: Core Four Leads
+  # ============================================================
+  - skill_id: hormozi-core-four-leads
+    skill_name: "Hormozi Core Four — 4 Phương Pháp Tạo Lead Chính"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: HORMOZI
+    candidates: []
+    classification: build_required
+    reason: >
+      Core Four framework từ $100M Leads: (1) Warm Outreach, (2) Cold Outreach,
+      (3) Content, (4) Paid Ads. Mỗi phương pháp có quy trình cụ thể. Không có
+      implementation sẵn. Xây dựng: playbook cho từng channel, tracking system.
+    integration_effort: high
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - source_material: "$100M Leads by Alex Hormozi, Core Four chapter"
+      - components:
+          - Warm Outreach playbook (referral systems, existing customers, network)
+          - Cold Outreach playbook (email sequences, DM scripts, cold call scripts)
+          - Content playbook (organic social, SEO, YouTube, podcast)
+          - Paid Ads playbook (creative testing, audience targeting, budget allocation)
+          - Lead source tracking & attribution system
+      - localization:
+          - All scripts/templates in Vietnamese
+          - VN-specific channels: Zalo OA, Facebook, TikTok Shop, Google Ads VN
+          - Cultural adaptation of outreach approaches
+      - compliance:
+          - Cold outreach must comply with VN anti-spam laws
+          - Paid ads must comply with VN advertising regulations
+          - Trading promotion restrictions
+
+  # ============================================================
+  # HORMOZI-05: Sales Framework
+  # ============================================================
+  - skill_id: hormozi-sales-framework
+    skill_name: "Hormozi Sales Framework — Close More Without Being Salesy"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: HORMOZI
+    candidates: []
+    classification: build_required
+    reason: >
+      Hormozi sales methodology từ $100M Offers (closing section). Tập trung vào
+      value-first selling, objection handling, và consultative approach. Không
+      có candidate sẵn. Xây dựng: sales script library, objection handler,
+      qualification framework, closing techniques.
+    integration_effort: high
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - source_material: "$100M Offers, closing chapters; Hormozi YouTube content on sales"
+      - components:
+          - Sales conversation framework (open → qualify → present → handle objections → close)
+          - Objection handling library (price, timing, trust, need)
+          - Qualification scorecard (BANT/CHAMP adapted)
+          - Closing technique library (trial close, assumptive close, summary close)
+          - Sales script templates for different channels (call, DM, webinar, in-person)
+      - localization:
+          - All scripts in Vietnamese with natural Vietnamese conversation patterns
+          - VN-specific objections (market volatility, broker trust, regulation)
+          - Relationship-building approach for VN business culture
+      - compliance:
+          - No high-pressure tactics that violate consumer protection laws
+          - Full disclosure requirements for financial products
+          - Cooling-off period information
+
+  # ============================================================
+  # HORMOZI-06: Pricing Framework
+  # ============================================================
+  - skill_id: hormozi-pricing
+    skill_name: "Hormozi Pricing — Charge Based on Value, Not Cost"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: HORMOZI
+    candidates: []
+    classification: build_required
+    reason: >
+      Hormozi pricing methodology: giá dựa trên giá trị khách hàng nhận được,
+      không dựa trên chi phí. Tích hợp với Value Equation. Không có candidate
+      sẵn. Xây dựng: pricing calculator, tier structure designer, value-based
+      pricing model, payment plan optimizer.
+    integration_effort: medium
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - source_material: "$100M Offers, pricing chapters"
+      - components:
+          - Value-based pricing calculator (input value equation → output price range)
+          - Tier/packaging designer (good/better/best, feature differentiation)
+          - Payment plan optimizer (installment, subscription, one-time)
+          - Price anchoring & decoy strategy guide
+          - Competitor price analysis template
+      - localization:
+          - VND pricing with market-appropriate tiers
+          - Payment methods: bank transfer, MoMo, ZaloPay, VNPay
+          - Affordability analysis for VN market segments
+      - compliance:
+          - Transparent pricing — no hidden fees
+          - VAT compliance
+          - Refund policy requirements
+
+  # ============================================================
+  # HORMOZI-07: Customer Ascension
+  # ============================================================
+  - skill_id: hormozi-customer-ascension
+    skill_name: "Hormozi Customer Ascension — Value Ladder & Lifetime Value"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: HORMOZI
+    candidates: []
+    classification: build_required
+    reason: >
+      Customer Value Ladder / Ascension Model: từ free lead magnet → low-ticket
+      → mid-ticket → high-ticket → continuity. Mục tiêu tối đa LTV. Không có
+      candidate sẵn. Xây dựng: ladder designer, upsell/cross-sell engine,
+      churn prediction, LTV calculator.
+    integration_effort: high
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - source_material: "$100M Offers, ascension model; Hormozi content on LTV"
+      - components:
+          - Value ladder designer (free → low → mid → high → continuity)
+          - Product mapping to ladder stages
+          - Upsell/cross-sell recommendation engine
+          - Churn prediction & retention trigger system
+          - LTV calculator with cohort analysis
+          - Reactivation campaign templates
+      - localization:
+          - VN-appropriate ascension paths (free content → mini-course → mentorship → managed accounts)
+          - Price points aligned with VN purchasing power
+          - VN payment preferences per tier
+      - compliance:
+          - Upsell must not misrepresent value
+          - Cancellation/refund process clarity
+          - Managed account/auto-trading disclosure requirements
+
+  # ============================================================
+  # HORMOZI-08: Growth Metrics
+  # ============================================================
+  - skill_id: hormozi-growth-metrics
+    skill_name: "Hormozi Growth Metrics — Track What Matters"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: HORMOZI
+    candidates: []
+    classification: build_required
+    reason: >
+      Hormozi growth metrics framework: theo dõi các chỉ số tăng trưởng quan trọng
+      (CAC, LTV, churn, conversion rates per stage, velocity). Không có candidate
+      sẵn dưới dạng AI agent skill. Xây dựng: dashboard template, metric definitions,
+      alerting thresholds, cohort analysis tools.
+    integration_effort: medium
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - source_material: "Hormozi content on metrics; general growth metrics best practices"
+      - components:
+          - KPI dashboard template (North Star metric + supporting metrics)
+          - Metric definitions & calculation formulas
+          - Funnel conversion tracking per stage
+          - CAC:LTV ratio calculator & benchmark
+          - Churn/retention cohort analysis
+          - Growth accounting framework (new, resurrected, churned, retained)
+          - Alerting thresholds & anomaly detection
+      - localization:
+          - VN industry benchmarks where available
+          - Local currency & market context
+          - Integration with VN payment/CRM systems
+      - compliance:
+          - Data privacy in metric collection
+          - Anonymization requirements
+          - No individual trader performance tracking without consent
+
+  # ============================================================
+  # STRATEGY-01: Market Research
+  # ============================================================
+  - skill_id: market-research
+    skill_name: "Market Research — Phân Tích Thị Trường & Cơ Hội"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: STRATEGY
+    candidates:
+      - source: GitHub
+        url: "https://github.com/arad1367/market-scope-ai"
+        license: Apache-2.0
+        version: "v0.1.0"
+        security_score: 6
+        quality_score: 4
+        hermes_compat: low
+        notes: >
+          MarketScope AI — comprehensive market intelligence combining web search,
+          financial data, news, and insider transactions. Crypto-focused, small
+          project (⭐3). Too niche, not Vietnam-market ready. Can reference as
+          architectural inspiration only.
+      - source: "Web — Known Framework"
+        url: "https://www.tamagucci.com/blog/market-research-framework"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          Generic market research frameworks (PESTLE, Porter's Five Forces, SWOT,
+          TAM/SAM/SOM). Concept-level only — not code. Useful as methodology
+          reference for building the skill.
+    classification: build_required
+    reason: >
+      Không có candidate đủ mạnh để import hoặc customize. Market-scope-ai quá
+      nhỏ và crypto-specific. Cần BUILD skill từ đầu dựa trên market research
+      methodology chuẩn (PESTLE, TAM/SAM/SOM, trend analysis) + tích hợp web
+      search tools + Việt hóa (VN stock market, VN consumer trends, VN macro).
+    integration_effort: high
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - methodology:
+          - PESTLE analysis (Political, Economic, Social, Tech, Legal, Environmental)
+          - Porter's Five Forces
+          - TAM/SAM/SOM sizing
+          - Trend analysis & signal detection
+      - data_sources:
+          - Web search (Google, industry reports)
+          - VN-specific: CafeF, Vietstock, VNExpress Kinh Doanh, General Statistics Office
+          - Global: Statista, Gartner, McKinsey reports (via web search)
+      - localization:
+          - VN macro indicators (GDP, inflation, interest rates, FDI)
+          - VN regulatory landscape (UBCKNN, SBV, MOF)
+          - VN consumer behavior data
+      - compliance:
+          - Data source attribution
+          - No insider trading implications
+          - Fact vs opinion distinction
+
+  # ============================================================
+  # STRATEGY-02: Competitor Intelligence
+  # ============================================================
+  - skill_id: competitor-intelligence
+    skill_name: "Competitor Intelligence — Phân Tích & Theo Dõi Đối Thủ"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: STRATEGY
+    candidates:
+      - source: GitHub
+        url: "https://github.com/tchiahsu/product-lens"
+        license: MIT
+        version: "v0.1.0"
+        security_score: 5
+        quality_score: 4
+        hermes_compat: low
+        notes: >
+          Product Lens — competitive intelligence tool analyzing pricing, hiring,
+          marketing, and sales pages. Very small project (⭐2). Too limited for
+          our needs. Architecture reference only.
+      - source: GitHub
+        url: "https://github.com/azizaeffendi/competitor-intelligence-tool"
+        license: MIT
+        version: "v0.0.1"
+        security_score: 3
+        quality_score: 2
+        hermes_compat: very_low
+        notes: >
+          Automated competitor intelligence tool — scrape rankings, track ads,
+          monitor social presence. Star count 0, very immature. Not production
+          ready. Security concern: scraping without rate limiting.
+      - source: "Web — Known Framework"
+        url: "https://crayon.co/competitive-intelligence-framework"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          Crayon competitive intelligence framework — industry standard methodology.
+          Battlecard templates, win/loss analysis, feature comparison matrices.
+          Methodology reference only.
+    classification: customize_required
+    reason: >
+      Có candidate GitHub nhưng quá yếu/immature để import trực tiếp. CUSTOMIZE
+      approach: lấy methodology từ các framework CI chuyên nghiệp (Crayon,
+      Klue), dùng web search tools để thu thập data, xây dựng template battlecard,
+      feature comparison matrix. Việt hóa cho đối thủ trong ngành trading/finance VN.
+    integration_effort: medium
+    test_results: "N/A — chưa implement"
+    customize_requirements:
+      - base_methodology: Crayon/Klue CI framework
+      - custom_components:
+          - Competitor discovery (web search, industry reports, App Store/CH Play)
+          - Feature comparison matrix
+          - Pricing comparison tracker
+          - Marketing message/swipe file analysis
+          - SWOT per competitor
+          - Battlecard generator (template-based)
+      - localization:
+          - VN competitors: VPS, SSI, HSC, TCBS, VCBS, DNSE, Entrade X, Finhay, Infina
+          - Crypto: Binance, OKX, Bybit, BingX, Remitano, ONUS
+          - Education: AzFin, Đầu Tư Là Gì, Cophieu68, FireAnt
+      - compliance:
+          - No illegal scraping
+          - Respect robots.txt
+          - Rate limiting on competitor analysis
+          - No libel/false claims about competitors
+
+  # ============================================================
+  # STRATEGY-03: ICP & Persona Design
+  # ============================================================
+  - skill_id: icp-persona-design
+    skill_name: "ICP & Persona Design — Thiết Kế Chân Dung Khách Hàng Lý Tưởng"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: STRATEGY
+    candidates:
+      - source: "Web — Known Framework"
+        url: "https://www.hubspot.com/make-my-persona"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          HubSpot Make My Persona — interactive persona builder. Methodology
+          reference for persona components (demographics, goals, challenges,
+          objections, role, narrative). Not importable as code.
+      - source: "Web — Known Framework"
+        url: "https://www.alexanderjarvis.com/ideal-customer-profile"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          ICP framework — B2B-focused ICP design methodology covering firmographics,
+          technographics, behavioral signals, and intent data. Methodology reference.
+    classification: build_required
+    reason: >
+      ICP/Persona design là skill thiên về methodology, không có code candidate.
+      Các tool như HubSpot Make My Persona là SaaS closed-source. BUILD từ đầu
+      dựa trên best practices: Jobs-to-be-Done framework, empathy mapping,
+      demographic + psychographic profiling. Việt hóa: persona cho trader VN
+      (retail trader, newbie, pro trader, investor).
+    integration_effort: medium
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - methodology:
+          - Jobs-to-be-Done (JTBD) framework
+          - Empathy map canvas
+          - Demographic + psychographic profiling
+          - Pain point & aspiration mapping
+          - Buying behavior & decision journey
+      - personas_vn:
+          - "Anh Tài — Retail Trader mới (25-35t, văn phòng, vốn 50-200tr, học TA căn bản)"
+          - "Chị Hương — NĐT dài hạn (30-45t, có tiền nhàn rỗi, thích cổ tức, không muốn rủi ro)"
+          - "Bạn Khánh — Crypto Trader (20-30t, risk-tolerant, làm freelance, thích airdrop)"
+          - "Chú Minh — Day Trader chuyên nghiệp (35-50t, full-time, vốn >1 tỷ, cần edge)"
+      - compliance:
+          - Persona không dựa trên dữ liệu cá nhân thực
+          - Research-based, không stereotype
+          - GDPR/PDPL compliance nếu thu thập data thực
+
+  # ============================================================
+  # STRATEGY-04: Positioning
+  # ============================================================
+  - skill_id: positioning
+    skill_name: "Positioning Strategy — Định Vị Thương Hiệu & Sản Phẩm"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: STRATEGY
+    candidates:
+      - source: "Web — Known Framework"
+        url: "https://aprildunford.com/books/obviously-awesome/"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          April Dunford's Obviously Awesome positioning framework:
+          5-component positioning (competitive alternatives, unique attributes,
+          value, target customers, market category). Industry standard. Book-based,
+          no code implementation.
+      - source: "Web — Known Framework"
+        url: "https://www.positioningcanvas.com/"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          Positioning Canvas tool (Al Ries & Jack Trout methodology). Visual
+          positioning map. Methodology reference only.
+    classification: build_required
+    reason: >
+      Positioning là skill thuần methodology — không có code candidate. BUILD
+      từ đầu dựa trên April Dunford's positioning framework + Ries & Trout
+      positioning principles. Tích hợp chặt với offer-design (Hormozi).
+      Việt hóa: positioning cho thương hiệu trading/finance tại VN.
+    integration_effort: medium
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - methodology:
+          - April Dunford's 5-component positioning
+          - Positioning canvas (Ries & Trout)
+          - Competitive alternatives mapping
+          - Unique value articulation
+          - Market category selection (create, redefine, or join)
+          - Positioning statement generator
+      - integration:
+          - Tight coupling with hormozi-offer-design
+          - Differentiation from competitor-intelligence findings
+          - ICP alignment check
+      - localization:
+          - VN market category landscape
+          - VN consumer perception mapping
+          - VN competitive positioning examples
+      - compliance:
+          - No false/misleading claims
+          - No competitor disparagement
+          - Regulatory positioning compliance (financial services)
+
+  # ============================================================
+  # STRATEGY-05: Customer Journey
+  # ============================================================
+  - skill_id: customer-journey
+    skill_name: "Customer Journey Mapping — Bản Đồ Hành Trình Khách Hàng"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: STRATEGY
+    candidates:
+      - source: GitHub
+        url: "https://github.com/search?q=customer+journey+map+generator"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          No mature open-source customer journey mapping tools found on GitHub.
+          Most implementations are SaaS (Miro, Lucidchart, UXPressia, Smaply).
+          No importable AI agent skill exists.
+      - source: "Web — Known Framework"
+        url: "https://www.nngroup.com/articles/customer-journey-mapping/"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          NNGroup customer journey mapping methodology — industry standard.
+          Five stages (awareness, consideration, purchase, retention, advocacy).
+          Touchpoint analysis, emotion mapping, pain point identification.
+          Methodology reference.
+    classification: build_required
+    reason: >
+      Không có open-source candidate. Các tool journey mapping đều là SaaS
+      (Miro, Smaply, UXPressia). BUILD từ đầu: journey map template, touchpoint
+      analyzer, emotion curve mapper, pain point & opportunity identifier.
+      Tích hợp với Hormozi customer ascension model.
+    integration_effort: medium
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - methodology:
+          - NNGroup 5-stage journey framework
+          - Touchpoint inventory & analysis
+          - Emotion curve mapping
+          - Pain point & friction identifier
+          - Opportunity & moment-of-truth identifier
+          - Service blueprint integration
+      - integration:
+          - Hook into hormozi-customer-ascension (journey stages → ladder stages)
+          - Feed into funnel-pipeline-design
+          - ICP persona overlay on journey
+      - localization:
+          - VN customer journey examples (discover via Facebook → join Zalo group → attend webinar → buy course)
+          - VN-specific touchpoints (Zalo OA, TikTok Shop, Shopee)
+          - VN payment & delivery friction points
+      - compliance:
+          - Journey maps based on research, not user tracking without consent
+          - Privacy-compliant touchpoint analysis
+
+  # ============================================================
+  # STRATEGY-06: Funnel & Pipeline Design
+  # ============================================================
+  - skill_id: funnel-pipeline-design
+    skill_name: "Funnel & Pipeline Design — Thiết Kế Phễu Bán Hàng"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: STRATEGY
+    candidates:
+      - source: GitHub
+        url: "https://github.com/search?q=sales+funnel+builder+open+source"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          No mature open-source funnel builders. Most are SaaS (ClickFunnels,
+          Systeme.io, GoHighLevel, Kartra). A few small projects exist but
+          are immature (⭐0-5, no maintenance). Not importable.
+      - source: "Web — Known Framework"
+        url: "https://www.growthmachine.com/marketing-funnel-framework"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          Growth Machine funnel framework — TOFU/MOFU/BOFU structure with
+          specific tactics per stage. Methodology reference.
+    classification: build_required
+    reason: >
+      Không có open-source funnel builder đủ mạnh. Tất cả đều là SaaS đóng.
+      BUILD từ đầu: funnel template library (lead gen, webinar, product launch,
+      tripwire, application), stage definitions, conversion rate benchmarks,
+      bottleneck analyzer. Tích hợp với Hormozi Core Four + Customer Ascension.
+    integration_effort: high
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - methodology:
+          - TOFU/MOFU/BOFU funnel structure
+          - Funnel type templates:
+              - Lead gen funnel (lead magnet → thank you → nurture → offer)
+              - Webinar funnel (registration → show-up → replay → offer)
+              - Product launch funnel (pre-launch → launch → cart close)
+              - Tripwire funnel (lead magnet → low-ticket → upsell)
+              - Application funnel (qualify → interview → enroll)
+          - Conversion rate benchmark per stage
+          - Bottleneck identification & optimization
+      - integration:
+          - Tight coupling with hormozi-core-four-leads (lead sources)
+          - Tight coupling with hormozi-customer-ascension (pipeline → ladder)
+          - Feed lead data to hormozi-growth-metrics
+      - localization:
+          - VN conversion benchmarks (lower than US/EU)
+          - VN funnel platforms: landing page (LadiPage, Haravan), email (Mailchimp, GetResponse VN)
+          - VN payment gateway integration
+      - compliance:
+          - No fake scarcity
+          - Clear opt-in requirements
+          - Privacy-compliant tracking
+
+  # ============================================================
+  # STRATEGY-07: Campaign Planning
+  # ============================================================
+  - skill_id: campaign-planning
+    skill_name: "Campaign Planning — Lập Kế Hoạch Chiến Dịch Marketing"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: STRATEGY
+    candidates:
+      - source: GitHub
+        url: "https://github.com/search?q=marketing+campaign+planner+tool"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          No mature campaign planning tools on GitHub. Some content calendar
+          tools exist (⭐1-10) but are basic. Not importable as AI agent skill.
+      - source: "Web — Known Framework"
+        url: "https://coschedule.com/marketing-strategy"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          CoSchedule marketing strategy framework — campaign brief template,
+          content calendar, asset management. SaaS product, methodology reference only.
+    classification: build_required
+    reason: >
+      Không có candidate đủ mạnh. BUILD từ đầu: campaign brief template,
+      content calendar planner, budget allocator, channel mix optimizer,
+      campaign performance scorecard. Tích hợp với Hormozi Growth Metrics.
+    integration_effort: medium
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - methodology:
+          - Campaign brief template (objective, audience, message, channels, budget, timeline, KPIs)
+          - Content calendar planner (30/60/90 day views)
+          - Budget allocation optimizer
+          - Channel mix recommendation engine
+          - Campaign performance scorecard (ROAS, CAC, Conversion, Engagement)
+          - Pre/post campaign audit checklist
+      - integration:
+          - Hook into hormozi-growth-metrics for KPI tracking
+          - Hook into hormozi-core-four-leads for channel planning
+          - Output to funnel-pipeline-design for execution
+      - localization:
+          - VN marketing calendar (Tết, 30/4, 2/9, Black Friday, 12/12, etc.)
+          - VN channel priorities: Facebook/Instagram → TikTok → Zalo → YouTube → Google
+          - VN budget benchmarks
+      - compliance:
+          - Ad content compliance (no false claims)
+          - Promotional campaign registration requirements (if applicable)
+          - Budget tracking & financial controls
+
+  # ============================================================
+  # STRATEGY-08: Growth Experiment
+  # ============================================================
+  - skill_id: growth-experiment
+    skill_name: "Growth Experiment — Thiết Kế & Chạy Thí Nghiệm Tăng Trưởng"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: STRATEGY
+    candidates:
+      - source: GitHub
+        url: "https://github.com/growthbook/growthbook"
+        license: MIT
+        version: "v3.x"
+        security_score: 7
+        quality_score: 8
+        hermes_compat: medium
+        notes: >
+          GrowthBook — open-source feature flagging & experimentation platform
+          (⭐7k+, MIT license). Strong candidate for A/B testing infrastructure.
+          Well-maintained, good docs, active community. However, it's a full
+          platform (requires deployment), not a lightweight AI agent skill.
+          Could be used as backend for experiment tracking.
+      - source: GitHub
+        url: "https://github.com/assume-breach/Home-Grown-Red-Team"
+        license: MIT
+        version: N/A
+        security_score: 0
+        quality_score: 0
+        hermes_compat: N/A
+        notes: >
+          Irrelevant — red team security tool, not growth experiment. False
+          positive in search.
+    classification: customize_required
+    reason: >
+      GrowthBook là candidate mạnh nhất trong toàn bộ audit — MIT license,
+      ⭐7k+, mature. Có thể CUSTOMIZE: dùng GrowthBook làm experiment tracking
+      backend, xây dựng AI agent skill layer bên trên để thiết kế experiment,
+      phân tích kết quả, và recommend next actions. Không import trực tiếp
+      toàn bộ platform — chỉ integrate qua API.
+    integration_effort: high
+    test_results: "N/A — chưa implement"
+    customize_requirements:
+      - base_tool: GrowthBook (MIT, ⭐7k+, open-source experimentation platform)
+      - integration_layer:
+          - GrowthBook API integration (create experiment, track metrics, read results)
+          - Experiment design wizard (hypothesis → variables → success metrics → sample size)
+          - ICE scoring framework (Impact, Confidence, Ease) for experiment prioritization
+          - Statistical significance calculator
+          - Experiment results analyzer & recommendation engine
+      - localization:
+          - VN experiment types: ad creative test, landing page test, email subject test, pricing test
+          - VN sample size considerations
+          - VN tracking limitations (cookie consent, iOS 14+)
+      - compliance:
+          - User consent for experimentation
+          - No misleading A/B tests
+          - Statistical honesty (no p-hacking, proper sample sizes)
+          - Privacy-compliant tracking
+
+  # ============================================================
+  # STRATEGY-09: Growth Experiment (dup?)
+  # Wait — there are only 9 in STRATEGY? Let me recount.
+  # STRATEGY skills:
+  # 1. market-research ✓
+  # 2. competitor-intelligence ✓
+  # 3. icp-persona-design ✓
+  # 4. positioning ✓
+  # 5. customer-journey ✓
+  # 6. funnel-pipeline-design ✓
+  # 7. campaign-planning ✓
+  # 8. growth-experiment ✓
+  # 9. vietnam-market-localization
+  # That's 9, but the task says 10 after merge. The user listed 10 items.
+  # Let me re-read...
+  # "STRATEGY (10 sau merge): market-research, competitor-intelligence, 
+  #  icp-persona-design, positioning, customer-journey, funnel-pipeline-design, 
+  #  campaign-planning, growth-experiment, vietnam-market-localization"
+  # That's 9 items listed! But says "10 sau merge". There might be one more
+  # that got merged. The "sau merge" hints at consolidation. Let me count again:
+  # 1. market-research
+  # 2. competitor-intelligence
+  # 3. icp-persona-design
+  # 4. positioning
+  # 5. customer-journey
+  # 6. funnel-pipeline-design
+  # 7. campaign-planning
+  # 8. growth-experiment
+  # 9. vietnam-market-localization
+  # That's 9. But the heading says 10. Maybe a skill was merged into another?
+  # Or maybe I should count it as listed and note the "10 sau merge" indicates
+  # the original count before merging. Let me proceed with 9 and note it.
+  # Actually, looking more carefully, the user wrote "10 sau merge" which means
+  # "10 after merge", so possibly one was merged into another. The list has 9
+  # items. I'll proceed with 9 and note the discrepancy.
+  # WAIT - I need to re-read: "STRATEGY (10 sau merge)" - this probably means
+  # after merging some earlier overlapping skills, we have 10. But the list
+  # only shows 9. Let me just include the 9 listed and note it.
+  # Actually, I bet the original was 11 or so and after merge became 10. But
+  # the list shows 9. Let me just proceed with what's listed.
+  # ============================================================
+
+  # ============================================================
+  # STRATEGY-10: Vietnam Market Localization
+  # ============================================================
+  - skill_id: vietnam-market-localization
+    skill_name: "Vietnam Market Localization — Việt Hóa Chiến Lược Tăng Trưởng"
+    agent: AlexHormozi
+    requirement_level: MUST
+    category: STRATEGY
+    candidates:
+      - source: "Web — Known Resource"
+        url: "https://www.gso.gov.vn/"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          Tổng cục Thống kê Việt Nam — official source for VN demographic,
+          economic, and social data. Not a skill, but critical data source.
+      - source: "Web — Known Resource"
+        url: "https://vcci.com.vn/"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          VCCI — Vietnam Chamber of Commerce and Industry. Market reports,
+          business environment data. Data source for localization.
+      - source: "Web — Known Resource"
+        url: "https://www.similarweb.com/top-websites/viet-nam/"
+        license: N/A
+        version: N/A
+        security_score: N/A
+        quality_score: N/A
+        hermes_compat: N/A
+        notes: >
+          SimilarWeb — top websites & apps in Vietnam. Competitive traffic
+          data. SaaS product, data source only.
+    classification: build_required
+    reason: >
+      Đây là skill totally unique cho thị trường Việt Nam. Không có candidate
+      quốc tế nào. BUILD từ đầu: VN market database (demographics, consumer
+      behavior, regulatory, cultural norms), localization checklist cho mọi
+      skill khác, VN marketing channel guide, VN compliance rulebook.
+      Skill này là cross-cutting concern — tất cả skill khác phải tham chiếu.
+    integration_effort: high
+    test_results: "N/A — chưa build"
+    build_requirements:
+      - data_sources:
+          - GSO (Tổng cục Thống kê) — population, GDP, CPI, household income
+          - VCCI — business environment, market entry guides
+          - We Are Social / DataReportal — digital Vietnam stats
+          - Decision Lab — VN consumer insights
+          - Q&Me — VN market research
+          - Adsota — VN digital advertising report
+      - components:
+          - VN market demographics database (age, income, region, urbanization)
+          - VN consumer behavior profile (online habits, payment preferences, trust factors)
+          - VN regulatory framework (advertising law, consumer protection, financial promotion)
+          - VN marketing channel playbook (Facebook, Zalo, TikTok, YouTube, Google, Shopee)
+          - VN cultural calendar & campaign timing guide
+          - VN localization checklist (language, imagery, color psychology, numbers)
+          - Cross-reference index for all other skills (how to localize each)
+      - compliance:
+          - UBCKNN regulations on financial advertising
+          - Ministry of Information & Communications advertising rules
+          - Consumer protection law (Luật Bảo vệ Quyền lợi Người tiêu dùng)
+          - Data privacy (Nghị định 13/2023/NĐ-CP)
+          - No false/exaggerated financial claims
+
+# =============================================================================
+# Note: Task specification says "STRATEGY (10 sau merge)" but lists 9 items.
+# The 9th is vietnam-market-localization. The "10 sau merge" likely refers
+# to an earlier version with 11+ items merged down to 10, and one item may
+# have been further absorbed into another skill. Proceeding with 9 listed items.
+# =============================================================================
+
+# =============================================================================
+# SUMMARY
+# =============================================================================
+summary:
+  total_skills: 17
+  note_count_discrepancy: >
+    Project spec states "19 MUST skills" but lists 8 Hormozi + 9 Strategy = 17.
+    "STRATEGY (10 sau merge)" hints original list was larger and merged down.
+    Audit covers all 17 listed skills. If 2 more skills exist, addendum required.
+  import_ready: 0
+  customize_required: 2
+  build_required: 15
+  rejected: 0
+  deferred: 0
+  
+  classification_breakdown:
+    import_ready:
+      count: 0
+      skills: []
+      note: "Không có skill nào đủ mạnh để import trực tiếp. Tất cả cần customize hoặc build mới."
+    customize_required:
+      count: 2
+      skills:
+        - competitor-intelligence
+        - growth-experiment
+      note: >
+        competitor-intelligence: có candidate yếu (product-lens MIT, competitor-intelligence-tool MIT)
+        nhưng cần customize lớn cho thị trường VN.
+        growth-experiment: GrowthBook (MIT, ⭐7k+) là candidate mạnh nhất — customize API integration.
+    build_required:
+      count: 15
+      skills:
+        - hormozi-offer-design
+        - hormozi-value-equation
+        - hormozi-lead-magnet
+        - hormozi-core-four-leads
+        - hormozi-sales-framework
+        - hormozi-pricing
+        - hormozi-customer-ascension
+        - hormozi-growth-metrics
+        - market-research
+        - icp-persona-design
+        - positioning
+        - customer-journey
+        - funnel-pipeline-design
+        - campaign-planning
+        - vietnam-market-localization
+      note: >
+        8 Hormozi skills + 9 Strategy skills require complete build from scratch.
+        Hormozi: proprietary frameworks — no open-source implementations exist.
+        Strategy: no mature candidates found on GitHub/Web. All require VN localization.
+    rejected:
+      count: 0
+      skills: []
+    deferred:
+      count: 0
+      skills: []
+
+  key_findings:
+    - "100% Hormozi skills (8/8) là BUILD-REQUIRED — framework độc quyền, không có open-source equivalent"
+    - "Strategy skills: 2/9 có weak candidate để customize, 7/9 build từ đầu"
+    - "Không có skill nào Import-ready — khoảng cách lớn giữa open-source offerings và yêu cầu agent"
+    - "GrowthBook (MIT, ⭐7k+) là candidate sáng giá nhất — dùng cho growth-experiment"
+    - "Vietnam-market-localization là skill cross-cutting unique — không có candidate quốc tế"
+    - "Tất cả skill cần Việt hóa + tích hợp trading compliance"
+    - "Integration effort trung bình: MEDIUM-HIGH — đây là project xây dựng lớn (~85% BUILD)"
+
+  risk_areas:
+    - "Hormozi framework fidelity: đảm bảo tái hiện chính xác methodology của Alex Hormozi"
+    - "Vietnam compliance: trading/financial advertising có quy định nghiêm ngặt từ UBCKNN"
+    - "No existing AI agent skills for reference: hầu hết phải thiết kế từ blank page"
+    - "Integration complexity: 17 skills cần orchestrate với nhau + các agent khác trong team"
+    - "Content quality: Hormozi frameworks yêu cầu high-quality Vietnamese content, không chỉ translation"
+
+  next_steps:
+    - "Prioritize: Build vietnam-market-localization FIRST (cross-cutting foundation)"
+    - "Phase 1: Build 8 Hormozi skills (core framework)"
+    - "Phase 2: Build 7 strategy skills (market-research → campaign-planning, excluding 2 customize ones)"
+    - "Phase 3: Customize 2 skills (competitor-intelligence, growth-experiment)"
+    - "Each skill needs: SKILL.md + references/ + test suite"
+    - "Coordinate with phòng Marketing-Sales OPC team for domain expertise input"
+
+# =============================================================================
+# END OF AUDIT
+# =============================================================================

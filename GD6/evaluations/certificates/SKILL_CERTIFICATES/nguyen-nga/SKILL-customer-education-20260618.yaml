@@ -1,0 +1,10 @@
+certificate_id: SKILL-nguyen-nga-customer-education-20260618
+agent: NguyenNga
+skill: customer-education
+skill_version: 1.0.0-dev
+test_version: R2-20260618
+score: 90
+critical_failures: 0
+certified_at: 2026-06-18
+certified_by: LinhAn
+expires_at: 2026-09-18

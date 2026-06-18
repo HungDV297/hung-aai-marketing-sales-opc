@@ -1,0 +1,270 @@
+# KNOWLEDGE MASTER REGISTRY — Phòng Marketing-Sales OPC
+# GD5 — Knowledge Foundation
+# Version: 1.0.0
+# Date: 2026-06-18
+# Tham chiếu: XayDungPhongMarketingSalse_OPC_GD5.md §7
+
+meta:
+  title: "Knowledge Master Registry"
+  version: "1.0.0"
+  date: "2026-06-18"
+  owner: "LinhAn"
+  status: "DRAFT"
+  review_due: "2026-07-18"
+  source_of_truth: "GD5/knowledge/registry/KNOWLEDGE_MASTER_REGISTRY.yaml"
+
+knowledge_items:
+  - knowledge_id: "BRAND-001"
+    title: "Hồ sơ Hùng AAI"
+    domain: "brand"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "internal"
+    source_reference: "Memory + GĐ0 Audit"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "PUBLIC"
+    allowed_agents: ["AlexHormozi", "ThaoTran", "NguyenPhuoc", "VyVy", "NguyenNga"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "BRAND-002"
+    title: "Brand Voice Guidelines"
+    domain: "brand"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "derived"
+    source_reference: "positioning SKILL.md"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "PUBLIC"
+    allowed_agents: ["AlexHormozi", "ThaoTran", "VyVy"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "BRAND-003"
+    title: "Định vị thương hiệu"
+    domain: "brand"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "derived"
+    source_reference: "positioning SKILL.md"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "PUBLIC"
+    allowed_agents: ["AlexHormozi", "ThaoTran", "VyVy"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "OWNER-001"
+    title: "Owner Profile — Đinh Văn Hùng (Hùng AAI)"
+    domain: "owner-profile"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "internal"
+    source_reference: "Memory + User Profile"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "PUBLIC"
+    allowed_agents: ["AlexHormozi", "ThaoTran", "NguyenPhuoc", "VyVy", "NguyenNga"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "PROD-001"
+    title: "Product Catalog — Tổng hợp"
+    domain: "products"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "internal"
+    source_reference: "Memory + GĐ0 Audit"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "PUBLIC"
+    allowed_agents: ["AlexHormozi", "ThaoTran", "NguyenPhuoc", "VyVy", "NguyenNga"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "PROD-002"
+    title: "Approved Pricing Table"
+    domain: "products"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "internal"
+    source_reference: "Hùng AAI phê duyệt"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "INTERNAL"
+    allowed_agents: ["AlexHormozi", "NguyenPhuoc", "VyVy"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "PERS-001"
+    title: "Customer Personas B2C + B2B"
+    domain: "personas"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "derived"
+    source_reference: "icp-persona-design SKILL.md"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "INTERNAL"
+    allowed_agents: ["AlexHormozi", "ThaoTran", "VyVy"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "JOUR-001"
+    title: "Customer Journey Map"
+    domain: "customer-journeys"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "derived"
+    source_reference: "funnel-pipeline-design SKILL.md"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "INTERNAL"
+    allowed_agents: ["AlexHormozi", "NguyenPhuoc", "VyVy", "NguyenNga"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "CASE-001"
+    title: "Case Studies — đã xác minh"
+    domain: "case-studies"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "internal"
+    source_reference: "Chờ Hùng cung cấp"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "INTERNAL"
+    allowed_agents: ["AlexHormozi", "ThaoTran", "VyVy", "NguyenNga"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "COMP-001"
+    title: "Compliance Rules — Trading Content"
+    domain: "compliance"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "derived"
+    source_reference: "content-compliance SKILL.md"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "INTERNAL"
+    allowed_agents: ["AlexHormozi", "ThaoTran", "VyVy", "NguyenNga"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "COMP-002"
+    title: "Ethical Selling Rules"
+    domain: "compliance"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "derived"
+    source_reference: "ethical-selling SKILL.md"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "INTERNAL"
+    allowed_agents: ["VyVy", "AlexHormozi"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "FAQ-001"
+    title: "FAQ Database (50+ câu)"
+    domain: "faq"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "internal"
+    source_reference: "Từ kinh nghiệm thực tế"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "PUBLIC"
+    allowed_agents: ["ThaoTran", "VyVy", "NguyenNga"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "GLOS-001"
+    title: "Glossary — Thuật ngữ Auto & AI Trading"
+    domain: "glossary"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "internal"
+    source_reference: "Kiến thức chuyên ngành"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "PUBLIC"
+    allowed_agents: ["AlexHormozi", "ThaoTran", "NguyenPhuoc", "VyVy", "NguyenNga"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "OPS-001"
+    title: "EspoCRM Operations Guide"
+    domain: "operations"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "NguyenPhuoc"
+    approved_by: "LinhAn"
+    source_type: "derived"
+    source_reference: "espocrm-operations SKILL.md"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "INTERNAL"
+    allowed_agents: ["NguyenPhuoc"]
+    source_of_truth: true
+    supersedes: null
+
+  - knowledge_id: "OPS-002"
+    title: "Knowledge Version Policy"
+    domain: "operations"
+    version: "1.0.0-dev"
+    status: "DRAFT"
+    owner: "LinhAn"
+    approved_by: "Hùng AAI"
+    source_type: "derived"
+    source_reference: "XayDungPhongMarketingSalse_OPC_GD5.md §7, §8"
+    created_at: "2026-06-18"
+    updated_at: "2026-06-18"
+    review_due: "2026-09-18"
+    confidentiality: "INTERNAL"
+    allowed_agents: ["LinhAn", "NguyenPhuoc", "VyVy"]
+    source_of_truth: true
+    supersedes: null

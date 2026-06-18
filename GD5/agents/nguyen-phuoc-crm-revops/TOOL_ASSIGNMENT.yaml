@@ -1,0 +1,13 @@
+agent: NguyenPhuoc
+environment: development
+tools:
+- knowledge-search
+- web-search-limited
+- repo-read
+- repo-write-crm
+- crm-aggregate-read
+- crm-lead-readwrite
+- crm-customer-read
+- n8n-spec
+permissions_reference: §12 TOOL_PERMISSION_MATRIX
+notes: GĐ5 Development — staging only. No production tools.

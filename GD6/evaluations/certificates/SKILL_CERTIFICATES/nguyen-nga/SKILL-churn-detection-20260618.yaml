@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-nga-churn-detection-20260618
+agent: NguyenNga (CustomerSuccess)
+skill: churn-detection
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  10/10. Core skill. Churn risk score 0-100 từ 3 nguồn (customer_health,
+  engagement_data, support_history). Robust fallback: thiếu 1 nguồn vẫn tính
+  nhưng cảnh báo độ tin cậy. Intervention playbook có escalation path.

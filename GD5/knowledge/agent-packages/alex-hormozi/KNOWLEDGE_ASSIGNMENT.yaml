@@ -1,0 +1,26 @@
+package_metadata:
+  agent: AlexHormozi (GrowthStrategist)
+  version: 1.0.0-dev
+  status: DRAFT
+  owner: LinhAn
+  approved_by: Hùng AAI
+  created: '2026-06-18'
+knowledge_ids:
+- BRAND-001
+- BRAND-002
+- BRAND-003
+- OWNER-001
+- PROD-001
+- PROD-002
+- PERS-001
+- JOUR-001
+- CASE-001
+- COMP-001
+- GLOS-001
+- FAQ-001
+total_items: 12
+source_of_truth: GD5/knowledge/registry/KNOWLEDGE_MASTER_REGISTRY.yaml
+restrictions:
+  production_access: false
+  real_customer_data: false
+  external_actions: false

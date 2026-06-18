@@ -1,0 +1,280 @@
+# Từ điển Field CRM — Lead, Opportunity, Customer Success
+# Tiếng Việt — UTF-8
+
+lead:
+  fields:
+    firstName:
+      type: string
+      maxLength: 100
+      required: true
+      validation: 'Chỉ chứa chữ cái, khoảng trắng, dấu gạch ngang. Tối thiểu 1 ký tự.'
+    lastName:
+      type: string
+      maxLength: 100
+      required: true
+      validation: 'Chỉ chứa chữ cái, khoảng trắng, dấu gạch ngang. Tối thiểu 1 ký tự.'
+    email:
+      type: string
+      maxLength: 255
+      required: true
+      unique: true
+      validation: 'Regex: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$ — Email hợp lệ theo chuẩn RFC 5321.'
+    phone:
+      type: string
+      maxLength: 20
+      required: false
+      validation: 'Regex: ^\+?[0-9]{7,15}$ — Chỉ chấp nhận số, tối đa 15 chữ số, có thể có + đầu.'
+    company:
+      type: string
+      maxLength: 200
+      required: false
+      validation: 'Tối đa 200 ký tự.'
+    title:
+      type: string
+      maxLength: 150
+      required: false
+      validation: 'Tối đa 150 ký tự.'
+    sourceId:
+      type: string
+      maxLength: 50
+      required: true
+      validation: 'Phải theo format: SRC-{NỀN_TẢNG}-{LOẠI}. Ví dụ: SRC-FB-ORG, SRC-GG-ADS, SRC-LI-ADS.'
+    campaignId:
+      type: string
+      maxLength: 50
+      required: false
+      validation: 'Phải theo format: CAMP-YYYY-NNN. YYYY là năm, NNN là số thứ tự 3 chữ số.'
+    leadMagnetId:
+      type: string
+      maxLength: 50
+      required: false
+      validation: 'Phải theo format: LM-CAMP-YYYY-NNN-NNN.'
+    contentId:
+      type: string
+      maxLength: 50
+      required: false
+      validation: 'Phải theo format: CNT-CAMP-YYYY-NNN-NNN.'
+    status:
+      type: enum
+      required: true
+      allowedValues:
+        - New
+        - Captured
+        - Validated
+        - Enriched
+        - Scored
+        - MQL
+        - Nurture
+        - Rejected
+      validation: 'Phải thuộc danh sách trạng thái. Tuân thủ luồng chuyển đổi trạng thái.'
+    score:
+      type: integer
+      min: 0
+      max: 100
+      required: false
+      validation: 'Số nguyên từ 0 đến 100. Mặc định 0.'
+    scoreReason:
+      type: string
+      maxLength: 500
+      required: false
+      validation: 'Tối đa 500 ký tự. Mô tả lý do chấm điểm.'
+    assignedTo:
+      type: uuid
+      required: false
+      validation: 'Phải là UUID hợp lệ của người dùng trong hệ thống.'
+    assignedTeam:
+      type: enum
+      allowedValues:
+        - Marketing
+        - Sales
+        - CS
+      required: false
+      validation: 'Phải thuộc một trong ba nhóm.'
+    tags:
+      type: array
+      items: string
+      required: false
+      validation: 'Mảng chuỗi, tối đa 10 thẻ, mỗi thẻ tối đa 50 ký tự.'
+
+opportunity:
+  fields:
+    name:
+      type: string
+      maxLength: 255
+      required: true
+      validation: 'Bắt buộc. Tối đa 255 ký tự.'
+    accountId:
+      type: uuid
+      required: true
+      validation: 'Phải là UUID hợp lệ của Account tồn tại.'
+    contactId:
+      type: uuid
+      required: false
+      validation: 'Phải là UUID hợp lệ của Contact tồn tại.'
+    leadId:
+      type: uuid
+      required: false
+      validation: 'Phải là UUID hợp lệ của Lead tồn tại.'
+    amount:
+      type: decimal
+      precision: 18
+      scale: 2
+      required: true
+      validation: 'Phải là số dương. Tối thiểu 0. Tối đa 999999999999999999.99.'
+    currency:
+      type: string
+      maxLength: 3
+      required: true
+      allowedValues:
+        - VND
+        - USD
+      validation: 'Phải là VND hoặc USD.'
+    stage:
+      type: enum
+      required: true
+      allowedValues:
+        - MQL
+        - Contacted
+        - MeetingDone
+        - ProposalSent
+        - Negotiation
+        - ClosedWon
+        - ClosedLost
+      validation: 'Phải tuân thủ luồng stage chuyển tiếp hợp lệ.'
+    probability:
+      type: integer
+      min: 0
+      max: 100
+      required: false
+      validation: 'Số nguyên từ 0-100. Tự động mapping theo stage nếu không nhập.'
+    expectedCloseDate:
+      type: date
+      required: false
+      validation: 'Phải là ngày trong tương lai hoặc hôm nay.'
+    closedAt:
+      type: datetime
+      required: false
+      validation: 'Chỉ được set khi stage là ClosedWon hoặc ClosedLost.'
+    lostReason:
+      type: string
+      maxLength: 500
+      required: false
+      validation: 'Bắt buộc khi stage = ClosedLost. Tối đa 500 ký tự.'
+    lostReasonDetail:
+      type: text
+      required: false
+      validation: 'Chỉ được nhập khi stage = ClosedLost.'
+    competitorInfo:
+      type: text
+      required: false
+      validation: 'Tối đa 2000 ký tự.'
+    campaignId:
+      type: string
+      maxLength: 50
+      required: false
+      validation: 'Phải theo format: CAMP-YYYY-NNN.'
+    assignedTo:
+      type: uuid
+      required: true
+      validation: 'Phải là UUID hợp lệ của người dùng trong hệ thống.'
+
+customer_success:
+  entities:
+    onboarding:
+      fields:
+        accountId:
+          type: uuid
+          required: true
+          validation: 'Phải là UUID của Account đã là Customer.'
+        contactId:
+          type: uuid
+          required: false
+          validation: 'Phải là UUID hợp lệ của Contact.'
+        opportunityId:
+          type: uuid
+          required: false
+          validation: 'Phải là UUID hợp lệ của Opportunity ở stage ClosedWon.'
+        status:
+          type: enum
+          required: true
+          allowedValues:
+            - NotStarted
+            - InProgress
+            - Completed
+            - Delayed
+            - Cancelled
+          validation: 'Phải thuộc danh sách. Chuyển tiếp: NotStarted -> InProgress -> Completed hoặc Delayed hoặc Cancelled.'
+        startDate:
+          type: date
+          required: true
+          validation: 'Phải là ngày hợp lệ.'
+        targetCompletionDate:
+          type: date
+          required: false
+          validation: 'Phải sau startDate.'
+        completedDate:
+          type: date
+          required: false
+          validation: 'Phải sau startDate. Chỉ được set khi status = Completed.'
+        assignedTo:
+          type: uuid
+          required: true
+          validation: 'Phải là UUID của user thuộc team CS.'
+        stepList:
+          type: json
+          required: false
+          validation: 'Mảng JSON chứa các bước: [{step: 1, name: "Bước 1", status: "done"}, ...].'
+        currentStep:
+          type: integer
+          min: 0
+          required: false
+          validation: 'Số nguyên >= 0. 0 = chưa bắt đầu.'
+    customerHealth:
+      fields:
+        accountId:
+          type: uuid
+          required: true
+          unique: true
+          validation: 'Phải là UUID của Account. Mỗi Account chỉ có một bản ghi health.'
+        healthScore:
+          type: integer
+          min: 0
+          max: 100
+          required: true
+          validation: 'Số nguyên 0-100. Mặc định 50.'
+        healthStatus:
+          type: enum
+          required: true
+          allowedValues:
+            - Healthy
+            - AtRisk
+            - Critical
+            - Churned
+          validation: 'Healthy: score>=70, AtRisk: 40-69, Critical: 1-39, Churned: 0.'
+        npsScore:
+          type: integer
+          min: 0
+          max: 10
+          required: false
+          validation: 'Số nguyên 0-10.'
+        productUsageRate:
+          type: decimal
+          precision: 5
+          scale: 2
+          required: false
+          validation: 'Số thập phân 0.00-100.00 (%)'
+        renewalProbability:
+          type: decimal
+          precision: 5
+          scale: 2
+          required: false
+          validation: 'Số thập phân 0.00-100.00 (%)'
+        churnRisk:
+          type: enum
+          allowedValues:
+            - Low
+            - Medium
+            - High
+            - VeryHigh
+          required: false
+          validation: 'Low: renewalProbability>=80, Medium: 60-79, High: 30-59, VeryHigh: <30.'

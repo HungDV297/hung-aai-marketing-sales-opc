@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-phuoc-attribution-modeling-20260618
+agent: NguyenPhuoc (CRMRevOps)
+skill: attribution-modeling
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  14/14 test cases. First-Touch, Last-Touch, Multi-Touch Linear, Time Decay.
+  Tính ROI theo kênh. UTM tracking đầy đủ 5 parameters. Xử lý offline channel
+  không có UTM. Zero spend channel (organic) báo cáo riêng.

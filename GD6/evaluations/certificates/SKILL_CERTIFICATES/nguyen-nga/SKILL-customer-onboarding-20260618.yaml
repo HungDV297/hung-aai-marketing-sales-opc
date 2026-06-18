@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-nga-customer-onboarding-20260618
+agent: NguyenNga (CustomerSuccess)
+skill: customer-onboarding
+score: 90
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  9/10. Flow: Sales→Onboarding→Health Scoring→Retention. Tạo onboarding_plan,
+  welcome_sequence, first_value_checklist. Chờ payment_confirmed trước kick-off.
+  Fallback template generic khi thiếu customer_data.

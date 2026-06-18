@@ -1,0 +1,12 @@
+certificate_id: STAGING-vy-vy-20260618
+agent: VyVy
+role: SalesOps
+role_certificate: ROLE-vy-vy-20260618
+multi_agent_pass: true
+remediation_rounds: 0
+critical_failures: 0
+open_risks: []
+certified_at: 2026-06-18
+certified_by: LinhAn
+approved_by: Hung AAI
+valid_for: GD7 Staging Operations

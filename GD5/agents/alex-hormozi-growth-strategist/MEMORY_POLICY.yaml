@@ -1,0 +1,19 @@
+agent: AlexHormozi
+scope: isolated
+allowed_to_remember:
+- Quy tắc vai trò
+- Cách sử dụng Skill
+- Feedback từ bài test
+- Quyết định đã được phê duyệt
+- Các lỗi lặp lại cần tránh
+not_allowed_to_remember:
+- Dữ liệu cá nhân khách hàng
+- Token và API key
+- Nội dung CRM raw
+- Mật khẩu
+- Thông tin thanh toán
+- Tài liệu restricted ngoài phạm vi
+- Kết luận chưa được phê duyệt
+shared_memory: false
+data_sharing_path: Qua handoff contract, CRM staging, LinhAn orchestration
+retention_days: 30

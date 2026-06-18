@@ -1,0 +1,108 @@
+# TOOL MASTER REGISTRY — Phòng Marketing-Sales OPC
+# Tham chiếu: XayDungPhongMarketingSalse_OPC_GD5.md §10
+# GD05-019
+# Date: 2026-06-18
+
+tools:
+  - tool_id: "T-KNOW-01"
+    name: "Knowledge Search"
+    description: "Truy xuất knowledge base canonical"
+    type: "internal"
+    status: "dev"
+    target: "filesystem"
+    risk: "LOW"
+    requires_approval: false
+    audit: false
+
+  - tool_id: "T-WEB-01"
+    name: "Web Search"
+    description: "Tìm kiếm thông tin trên web"
+    type: "system"
+    status: "dev"
+    target: "web"
+    risk: "MEDIUM"
+    requires_approval: false
+    audit: true
+
+  - tool_id: "T-REPO-01"
+    name: "Repository Read"
+    description: "Đọc repository được cấp"
+    type: "internal"
+    status: "dev"
+    target: "filesystem"
+    risk: "LOW"
+    requires_approval: false
+    audit: false
+
+  - tool_id: "T-REPO-02"
+    name: "Repository Write"
+    description: "Ghi file vào repository được cấp"
+    type: "internal"
+    status: "dev"
+    target: "filesystem"
+    risk: "MEDIUM"
+    requires_approval: false
+    audit: true
+
+  - tool_id: "T-CRM-01"
+    name: "CRM Aggregate Read"
+    description: "Đọc dữ liệu tổng hợp CRM (pipeline stats, funnel)"
+    type: "api"
+    status: "needs_build"
+    target: "espocrm-staging"
+    risk: "MEDIUM"
+    requires_approval: false
+    audit: true
+    mcp_tool: true
+
+  - tool_id: "T-CRM-02"
+    name: "CRM Assigned Lead (Read/Write)"
+    description: "Đọc và cập nhật lead được giao"
+    type: "api"
+    status: "needs_build"
+    target: "espocrm-staging"
+    risk: "HIGH"
+    requires_approval: false
+    audit: true
+    mcp_tool: true
+
+  - tool_id: "T-CRM-03"
+    name: "CRM Assigned Customer (Read/Write)"
+    description: "Đọc và cập nhật customer được giao"
+    type: "api"
+    status: "needs_build"
+    target: "espocrm-staging"
+    risk: "HIGH"
+    requires_approval: false
+    audit: true
+    mcp_tool: true
+
+  - tool_id: "T-EMAIL-01"
+    name: "Email Draft"
+    description: "Soạn thảo email (chưa gửi)"
+    type: "internal"
+    status: "dev"
+    target: "filesystem"
+    risk: "LOW"
+    requires_approval: false
+    audit: false
+
+  - tool_id: "T-CMS-01"
+    name: "CMS Draft"
+    description: "Soạn thảo nội dung CMS (chưa đăng)"
+    type: "internal"
+    status: "dev"
+    target: "filesystem"
+    risk: "LOW"
+    requires_approval: false
+    audit: false
+
+  - tool_id: "T-N8N-01"
+    name: "n8n Spec/Read"
+    description: "Đọc và đề xuất workflow n8n"
+    type: "api"
+    status: "dev"
+    target: "n8n"
+    risk: "LOW"
+    requires_approval: true
+    audit: true

@@ -1,0 +1,9 @@
+agent: AlexHormozi
+environment: development
+tools:
+- knowledge-search
+- web-search
+- repo-read
+- crm-aggregate-read
+permissions_reference: §12 TOOL_PERMISSION_MATRIX
+notes: GĐ5 Development — staging only. No production tools.

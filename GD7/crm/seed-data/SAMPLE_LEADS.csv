@@ -1,0 +1,51 @@
+lead_id,full_name,email_masked,phone_masked,source,status,score
+6a33f6701f7578f4c,Nguyễn Văn An,nguyễn.văn.an@fakemail.demo,0972.836.491,Web Site,New,92
+6a33f651dbfd03a16,Trần Thị Bình,trần.thị.bình@fakemail.demo,0814.572.309,LinkedIn,Contacted,45
+6a33f65180435e4c3,Lê Minh Cường,lê.minh.cường@fakemail.demo,0937.148.625,Email,Qualified,78
+6a33f7a1000000000001,Phạm Quốc Dũng,phạm.quốc.dũng@fakemail.demo,0765.391.842,Facebook,New,23
+6a33f7a1000000000002,Hoàng Hữu Giang,hoàng.hữu.giang@fakemail.demo,0892.607.134,Referral,Disqualified,12
+6a33f7a1000000000003,Huỳnh Công Hà,huỳnh.công.hà@fakemail.demo,0918.546.273,Zalo,New,67
+6a33f7a1000000000004,Vũ Đức Hải,vũ.đức.hải@fakemail.demo,0723.819.456,Campaign,Contacted,88
+6a33f7a1000000000005,Võ Thanh Hoa,võ.thanh.hoa@fakemail.demo,0956.234.718,Google,Qualified,34
+6a33f7a1000000000006,Đặng Bích Hồng,đặng.bích.hồng@fakemail.demo,0847.321.569,Web Site,Junk,5
+6a33f7a1000000000007,Bùi Ngọc Hùng,bùi.ngọc.hùng@fakemail.demo,0963.782.145,LinkedIn,New,56
+6a33f7a1000000000008,Đỗ Kim Khanh,đỗ.kim.khanh@fakemail.demo,0715.498.632,Email,Contacted,41
+6a33f7a1000000000009,Hồ Xuân Lan,hồ.xuân.lan@fakemail.demo,0941.625.387,Facebook,Qualified,73
+6a33f7a1000000000010,Ngô Mỹ Liên,ngô.mỹ.liên@fakemail.demo,0789.512.674,Zalo,New,19
+6a33f7a1000000000011,Dương Anh Linh,dương.anh.linh@fakemail.demo,0832.974.561,Campaign,Disqualified,8
+6a33f7a1000000000012,Lý Phương Mai,lý.phương.mai@fakemail.demo,0925.347.186,Referral,New,81
+6a33f7a1000000000013,Nguyễn Minh Minh,nguyễn.minh.minh@fakemail.demo,0978.613.245,Google,Qualified,64
+6a33f7a1000000000014,Trần Văn Nam,trần.văn.nam@fakemail.demo,0754.826.913,LinkedIn,Contacted,37
+6a33f7a1000000000015,Lê Thị Ngọc,lê.thị.ngọc@fakemail.demo,0981.274.639,Zalo,New,95
+6a33f7a1000000000016,Phạm Ngọc Phúc,phạm.ngọc.phúc@fakemail.demo,0856.419.723,Web Site,Qualified,59
+6a33f7a1000000000017,Hoàng Minh Phương,hoàng.minh.phương@fakemail.demo,0917.835.462,Email,New,28
+6a33f7a1000000000018,Huỳnh Quốc Quân,huỳnh.quốc.quân@fakemail.demo,0934.267.581,Facebook,Junk,3
+6a33f7a1000000000019,Vũ Thị Quỳnh,vũ.thị.quỳnh@fakemail.demo,0782.914.635,LinkedIn,Contacted,72
+6a33f7a1000000000020,Võ Xuân Sơn,võ.xuân.sơn@fakemail.demo,0825.173.849,Google,New,46
+6a33f7a1000000000021,Đặng Mỹ Tâm,đặng.mỹ.tâm@fakemail.demo,0964.528.731,Campaign,Qualified,89
+6a33f7a1000000000022,Bùi Anh Thảo,bùi.anh.thảo@fakemail.demo,0741.869.352,Referral,Disqualified,15
+6a33f7a1000000000023,Đỗ Đức Thắng,đỗ.đức.thắng@fakemail.demo,0938.741.265,Zalo,New,52
+6a33f7a1000000000024,Hồ Hữu Thành,hồ.hữu.thành@fakemail.demo,0853.496.127,Web Site,Contacted,38
+6a33f7a1000000000025,Ngô Hữu Trang,ngô.hữu.trang@fakemail.demo,0975.281.634,LinkedIn,Qualified,76
+6a33f7a1000000000026,Dương Công Tùng,dương.công.tùng@fakemail.demo,0912.634.875,Email,New,43
+6a33f7a1000000000027,Lý Minh Tuấ,lý.minh.tuấ@fakemail.demo,0768.492.513,Facebook,New,68
+6a33f7a1000000000028,Nguyễn Thị Tú,nguyễn.thị.tú@fakemail.demo,0891.357.649,Google,Contacted,31
+6a33f7a1000000000029,Trần Thanh Vân,trần.thanh.vân@fakemail.demo,0946.812.375,Campaign,Qualified,84
+6a33f7a1000000000030,Lê Bích Yến,lê.bích.yến@fakemail.demo,0753.196.428,Web Site,New,61
+6a33f7a1000000000031,Phạm Ngọc Giang,phạm.ngọc.giang@fakemail.demo,0827.634.519,Referral,Junk,7
+6a33f7a1000000000032,Hoàng Thị Hải,hoàng.thị.hải@fakemail.demo,0965.289.741,LinkedIn,New,49
+6a33f7a1000000000033,Huỳnh Văn Hà,huỳnh.văn.hà@fakemail.demo,0718.463.927,Zalo,Qualified,86
+6a33f7a1000000000034,Vũ Quốc Hùng,vũ.quốc.hùng@fakemail.demo,0932.571.684,Google,Contacted,25
+6a33f7a1000000000035,Võ Đức Khanh,võ.đức.khanh@fakemail.demo,0849.126.753,Email,Disqualified,17
+6a33f7a1000000000036,Đặng Minh Lan,đặng.minh.lan@fakemail.demo,0976.384.215,Facebook,New,71
+6a33f7a1000000000037,Bùi Xuân Liên,bùi.xuân.liên@fakemail.demo,0852.719.468,Campaign,Qualified,33
+6a33f7a1000000000038,Đỗ Kim Linh,đỗ.kim.linh@fakemail.demo,0914.835.627,Web Site,Contacted,58
+6a33f7a1000000000039,Hồ Công Long,hồ.công.long@fakemail.demo,0767.942.513,LinkedIn,New,14
+6a33f7a1000000000040,Ngô Văn Mai,ngô.văn.mai@fakemail.demo,0931.268.794,Zalo,Qualified,63
+6a33f7a1000000000041,Dương Hữu Minh,dương.hữu.minh@fakemail.demo,0825.413.687,Referral,New,97
+6a33f7a1000000000042,Lý Quốc Nam,lý.quốc.nam@fakemail.demo,0987.635.241,Email,Contacted,39
+6a33f7a1000000000043,Nguyễn Đức Ngọc,nguyễn.đức.ngọc@fakemail.demo,0754.816.392,Google,Qualified,54
+6a33f7a1000000000044,Trần Xuân Phúc,trần.xuân.phúc@fakemail.demo,0892.473.165,Facebook,New,82
+6a33f7a1000000000045,Lê Thị Phương,lê.thị.phương@fakemail.demo,0968.127.543,Campaign,Disqualified,11
+6a33f7a1000000000046,Phạm Văn Quân,phạm.văn.quân@fakemail.demo,0715.389.642,Web Site,Contacted,48
+6a33f7a1000000000047,Hoàng Mỹ Quỳnh,hoàng.mỹ.quỳnh@fakemail.demo,0943.276.518,Zalo,Qualified,75

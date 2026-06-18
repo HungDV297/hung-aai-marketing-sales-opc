@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-phuoc-pipeline-management-20260618
+agent: NguyenPhuoc (CRMRevOps)
+skill: pipeline-management
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  16/16 test cases. Thiết kế funnel 6 stage + pipeline CRM 7 stage. Tự động
+  assign lead cho VyVy, tạo Contact+Opportunity khi qualified. Deal Won→tạo
+  Onboarding task cho NguyenNga. Lead không tương tác 30 ngày→re-engagement.

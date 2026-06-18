@@ -1,0 +1,19 @@
+profile_metadata:
+  agent: ThaoTran
+  role: ContentOps
+  environment: development
+  version: 1.0.0-dev
+  status: DRAFT
+  owner: LinhAn
+  approved_by: Hùng AAI
+restrictions:
+  production_access: false
+  external_actions: false
+  real_customer_data: false
+  approval_required: true
+config:
+  logging: enabled
+  memory_scope: isolated
+  model: gemini-3.5-flash
+description: Sản xuất nội dung đa kênh — content strategy, copywriting, lead magnet,
+  compliance

@@ -1,0 +1,10 @@
+agent: NguyenNga
+environment: development
+tools:
+- knowledge-search
+- repo-read
+- repo-write-cs
+- crm-customer-readwrite
+- email-draft
+permissions_reference: §12 TOOL_PERMISSION_MATRIX
+notes: GĐ5 Development — staging only. No production tools.

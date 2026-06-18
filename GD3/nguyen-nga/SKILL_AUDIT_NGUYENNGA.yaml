@@ -1,0 +1,885 @@
+# =============================================================================
+# SKILL AUDIT REPORT — NguyenNga (CustomerSuccess)
+# =============================================================================
+# Ngày audit: 2026-06-18
+# Agent: NguyenNga
+# Role: CustomerSuccess (Phụ trách onboarding, retention, chăm sóc khách hàng cho Hùng AAI)
+# Sản phẩm: Khóa học MQL5, OPC Challenge, bot trading
+# Khách hàng: VN (cần Việt hóa toàn bộ)
+# Tổng skill MUST cần audit: 11 (10 danh sách gốc + escalation-management bổ sung)
+# =============================================================================
+# PHÂN TÍCH ĐẶC THÙ: NguyenNga là CS agent — ít tool dependency hơn agent khác.
+# Phần lớn skills là methodology/playbook, không cần API integration phức tạp.
+# Yêu cầu Việt hóa mạnh: tất cả template, email, quy trình phải tiếng Việt.
+# =============================================================================
+
+audit_metadata:
+  agent: NguyenNga
+  role: CustomerSuccess
+  department: PhongMarketingSales
+  giai_doan: GD3
+  date: "2026-06-18"
+  total_skills_audited: 11
+  output_directory: /root/NhanVien/LinhAn/PhongMarketingSales/GD3/nguyen-nga/
+  notes: >
+    NguyenNga phụ trách toàn bộ vòng đời khách hàng sau bán: onboarding →
+    activation → adoption → retention → renewal → advocacy. Sản phẩm chính là
+    khóa học MQL5, OPC Challenge, bot trading. Khách hàng 100% người Việt.
+    Ít tool dependency hơn các agent khác — chủ yếu là playbook, template,
+    quy trình. Cần tích hợp với EspoCRM để theo dõi customer health.
+
+# =============================================================================
+# SOURCE REPOSITORIES EVALUATED
+# =============================================================================
+sources:
+  primary:
+    - name: citizenjosh/customer-success-skills
+      url: https://github.com/citizenjosh/customer-success-skills
+      stars: 10
+      license: "REPlexus Community License v1.0 (proprietary, non-OSI)"
+      commit: "latest (main)"
+      updated: "2026-06-11"
+      description: >
+        Open-core skill library cho Agentic Customer Success Operations. 50+ skills
+        tổ chức trong 7 domain: Technical (5), Onboarding (8), Alignment (8),
+        Adoption (9), Expansion (7), Churn (9), Operations (4). Mỗi skill có:
+        Strategic Objective, Data Inputs, Execution Logic, Guardrails.
+        Định dạng markdown, thiết kế cho cả human CSM và AI agent.
+      license_verdict: >
+        ACCEPTABLE_WITH_OBLIGATIONS — Cho phép Internal Business Use (Hùng AAI
+        đủ điều kiện). Yêu cầu: (1) giữ attribution cho Josh Rosenthal/REPlexus,
+        (2) share-back mọi modification dưới cùng license, (3) KHÔNG được dùng
+        để bán consulting service cho bên thứ ba. Nếu team Hùng AAI định mở rộng
+        thành agency CS bên ngoài → license sẽ thành vấn đề.
+      security_verdict: CLEAN
+      relevance: PRIMARY_SOURCE  # Covers 8/11 skills (onboarding, activation, churn,
+                                 # retention, renewal, escalation, health-scoring, triage)
+
+    - name: LukeJMadden/Veltrix-skills
+      url: https://github.com/LukeJMadden/Veltrix-skills
+      stars: 1
+      license: MIT
+      updated: "2026-06"
+      description: >
+        16 business operations skills cho Claude Code, Cursor, Codex. Có 1 file
+        customer-success/SKILL.md covering support triage, health scoring, churn
+        prediction, onboarding. MIT license — hoàn toàn tự do sử dụng.
+      security_verdict: CLEAN
+      relevance: SECONDARY_SOURCE  # Single-file CS skill, good for cross-reference
+                                    # and as baseline for Customize
+
+    - name: Jackiekarwacki/zapier-customer-health-agent
+      url: https://github.com/Jackiekarwacki/zapier-customer-health-agent
+      stars: 1
+      license: MIT
+      description: >
+        AI-powered customer health scoring system with automated risk detection
+        and retention workflows. Zapier-dependent (tool dependency concern).
+        Có docs hướng dẫn setup và sample data.
+      security_verdict: CLEAN
+      relevance: REFERENCE_ONLY  # Zapier dependency quá nặng, không phù hợp
+
+  rejected:
+    - name: iamstevenpearson/customer-success-portfolio
+      url: https://github.com/iamstevenpearson/customer-success-portfolio
+      stars: 6
+      license: NO_LICENSE
+      reason: >
+        NO_LICENSE — không được phép import. Nội dung là playbooks, SOPs hữu ích
+        nhưng không có license bảo vệ. Chỉ tham khảo methodology.
+      relevance: REJECTED
+
+    - name: dylandersen/customerHealthInsightsLWC
+      url: https://github.com/dylandersen/customerHealthInsightsLWC
+      stars: 2
+      license: MIT
+      reason: >
+        Salesforce LWC-specific — chỉ chạy trên Salesforce platform. Không phù
+        hợp với stack của Hùng AAI (EspoCRM, không dùng Salesforce).
+      relevance: REJECTED
+
+# =============================================================================
+# CLASSIFICATION SUMMARY
+# =============================================================================
+classification_summary:
+  BUILD: 3       # hormozi-customer-ascension, voice-of-customer, customer-education
+  CUSTOMIZE: 8   # customer-onboarding, activation, support-triage,
+                 # customer-health-scoring, churn-detection, retention,
+                 # renewal, escalation-management
+  IMPORT_READY: 0  # Không skill nào import thẳng — tất cả cần Việt hóa + customize
+  REJECT: 0
+  DEFER: 0
+
+# =============================================================================
+# INDIVIDUAL SKILL AUDITS
+# =============================================================================
+skills:
+
+  # ===========================================================================
+  # HORMOZI-01: Customer Ascension (BUILD — theo yêu cầu)
+  # ===========================================================================
+  - skill_id: hormozi-customer-ascension
+    priority: MUST
+    category: HORMOZI
+    layer: Strategy (Layer 1)
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Chỉ có tài liệu sách/khóa học Hormozi ($100M Offers), không có open-source
+        agent skill. AlexHormozi agent (cùng phòng) đã audit skill này với
+        classification BUILD — sẽ dùng chung.
+      notes: >
+        Customer Ascension / Value Ladder là framework độc quyền của Alex Hormozi:
+        Free Lead Magnet → Low-Ticket → Mid-Ticket → High-Ticket → Continuity.
+        Mục tiêu tối đa hóa Customer Lifetime Value (LTV). NguyenNga là người
+        thực thi ascension path cho khách hàng sau khi AlexHormozi thiết kế.
+
+    evaluation:
+      license: N/A
+      security: N/A (không import code bên ngoài)
+      quality: N/A
+      vietnam_adaptation: >
+        Ascension path cần phù hợp với khả năng chi trả của khách hàng VN:
+        Free (YouTube, group Zalo) → Mini-course (500K-2M VND) → Khóa MQL5
+        chính (5-15M) → OPC Challenge (20-50M) → Mentorship 1:1 (50-200M).
+        Cần tính toán price point theo từng segment khách hàng VN.
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng từ Hormozi framework ($100M Offers, ascension model). Cấu trúc:
+      (1) Value Ladder map cho sản phẩm Hùng AAI (free → paid → premium)
+      (2) Ascension trigger points: khi nào khách sẵn sàng lên tier tiếp theo
+      (3) Cross-sell/upsell recommendation engine giữa các sản phẩm
+      (4) LTV calculator với cohort analysis
+      (5) Reactivation campaign cho khách hàng ngưng mua
+      (6) Việt hóa toàn bộ: giá VND, payment methods VN, tâm lý mua hàng VN
+    dependencies: [hormozi-value-equation, hormozi-pricing]
+    shared_with: [AlexHormozi]
+    tool_dependencies: []
+
+  # ===========================================================================
+  # CS-01: Customer Onboarding (CUSTOMIZE)
+  # ===========================================================================
+  - skill_id: customer-onboarding
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Execution (Layer 3)
+
+    candidates:
+      - source: citizenjosh/customer-success-skills/02-onboarding
+        url: https://github.com/citizenjosh/customer-success-skills/tree/main/skills-library/02-onboarding
+        type: Agent Skill collection (8 markdown files)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Bộ 8 onboarding skills: 006-Outcome Intent (xác định VRE/ROI target),
+          007-Activation Milestone (behavioral anchor cho onboarding success),
+          008-Signup Friction (giảm ma sát đăng ký), 009-Persona Pathing
+          (onboarding theo persona), 010-Contextual Hints (in-app guidance),
+          011-Config Validation (kiểm tra cấu hình), 012-Team Collab (multi-user
+          onboarding), 013-TTFV Measure (Time to First Value measurement).
+
+      - source: LukeJMadden/Veltrix-skills/skills/business/customer-success
+        url: https://github.com/LukeJMadden/Veltrix-skills/blob/main/skills/business/customer-success/SKILL.md
+        type: Agent Skill (single SKILL.md)
+        license: MIT ✅
+        version: "1.0.0"
+        quality: MEDIUM
+        description: >
+          Single-file CS skill, có section onboarding cơ bản. Nhẹ hơn citizenjosh
+          nhưng MIT license — có thể dùng làm base skeleton.
+
+    evaluation:
+      license_verdict: >
+        citizenjosh: PASS với điều kiện Internal Use + Share-Back + Attribution.
+        Veltrix: PASS (MIT, không điều kiện).
+      security_scan: >
+        CLEAN — Markdown only, không executable code, không network calls.
+      quality_assessment: >
+        citizenjosh HIGH — 8 skill chuyên biệt, mỗi skill có Objective/Inputs/
+        Logic/Guardrails rõ ràng. Bao phủ toàn bộ onboarding journey từ
+        pre-signup đến time-to-first-value.
+      gaps_vs_requirement: >
+        (1) Thiếu Vietnam context: sản phẩm Hùng AAI là khóa học + bot trading,
+            không phải SaaS — onboarding flow khác biệt
+        (2) Cần define "Activation Event" cho từng sản phẩm: với khóa MQL5 =
+            hoàn thành bài 1 + chạy EA đầu tiên; với OPC Challenge = pass Phase 1
+        (3) Onboarding cho sản phẩm tài chính cần thêm risk disclosure step
+        (4) Cần Việt hóa toàn bộ: welcome email, hướng dẫn, video onboarding
+        (5) Tích hợp với EspoCRM để track onboarding progress
+        (6) Cần thêm onboarding cho khách hàng không technical (bot trading)
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Lấy core structure từ citizenjosh onboarding bundle (006-013)"
+      - "Thiết kế Activation Event cụ thể cho từng sản phẩm Hùng AAI"
+      - "Việt hóa toàn bộ: welcome sequence, onboarding email, hướng dẫn video script"
+      - "Thêm risk disclosure step cho sản phẩm tài chính"
+      - "Tích hợp EspoCRM tracking: onboarding stage, completion %, time-to-activate"
+      - "Thêm onboarding path riêng cho non-technical users (bot trading)"
+      - "Thêm Zalo/Telegram group invitation vào onboarding flow"
+    dependencies: [hormozi-customer-ascension]
+    import_source: citizenjosh/customer-success-skills (02-onboarding)
+    import_commit: "latest (main, 2026-06-11)"
+
+  # ===========================================================================
+  # CS-02: Activation (CUSTOMIZE)
+  # ===========================================================================
+  - skill_id: activation
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Execution (Layer 3)
+
+    candidates:
+      - source: citizenjosh/customer-success-skills/02-onboarding/007-activation-milestone.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/02-onboarding/007-activation-milestone.md
+        type: Agent Skill (single markdown)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Xác định behavioral anchor để đo lường onboarding success. Phân tích
+          historical data → define Activation Event → monitor real-time telemetry.
+          Guardrails: activation event phải là Value Realization action, không
+          phải session count.
+
+      - source: citizenjosh/customer-success-skills/04-adoption/030-early-disengagement.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/04-adoption/030-early-disengagement.md
+        type: Agent Skill (complementary)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Phát hiện sớm dấu hiệu disengagement trước khi thành churn. Complementary
+          cho activation — nếu không activate được, cần intervention sớm.
+
+    evaluation:
+      license_verdict: "PASS với điều kiện Internal Use + Share-Back + Attribution"
+      security_scan: CLEAN
+      quality_assessment: >
+        HIGH — Activation Milestone skill rất focused, có methodology rõ ràng
+        (analyze → define → monitor). Early Disengagement bổ sung cho phase
+        hậu activation.
+      gaps_vs_requirement: >
+        (1) Cần define activation metrics cụ thể cho sản phẩm Hùng AAI:
+            - Khóa MQL5: Activation = hoàn thành Module 1 + submit bài tập đầu
+            - OPC Challenge: Activation = mở tài khoản + pass Phase 1 verification
+            - Bot trading: Activation = cài đặt bot + chạy thành công trade đầu
+        (2) Thiếu activation playbook: các bước cụ thể để đưa khách từ signup
+            đến activation (email sequence, call schedule, in-app guide)
+        (3) Cần Việt hóa: activation checklist, reminder email tiếng Việt
+        (4) Cần tích hợp với EspoCRM để track activation status
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Lấy methodology từ citizenjosh 007-activation-milestone"
+      - "Define activation events cụ thể cho từng sản phẩm Hùng AAI"
+      - "Xây dựng activation playbook: Day 0-7-14-30 touchpoint sequence"
+      - "Tích hợp early disengagement detection (citizenjosh 030)"
+      - "Việt hóa toàn bộ: activation email, reminder, checklist"
+      - "Tích hợp EspoCRM: activation tracking fields, automated reminders"
+      - "Thêm activation rate dashboard template"
+    dependencies: [customer-onboarding]
+    import_source: citizenjosh/customer-success-skills
+    import_commit: "latest (main, 2026-06-11)"
+
+  # ===========================================================================
+  # CS-03: Support Triage (CUSTOMIZE)
+  # ===========================================================================
+  - skill_id: support-triage
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Operations (Layer 3)
+
+    candidates:
+      - source: citizenjosh/customer-success-skills/07-operations/047-ticket-routing.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/07-operations/047-ticket-routing.md
+        type: Agent Skill (single markdown)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          AI-powered ticket routing: NLP analysis → skill-based matching → instant
+          routing. 90% accuracy target. Guardrails: kèm customer health summary,
+          capacity check, legal/compliance priority queue.
+
+      - source: LukeJMadden/Veltrix-skills/customer-success (triage section)
+        url: https://github.com/LukeJMadden/Veltrix-skills/blob/main/skills/business/customer-success/SKILL.md
+        type: Agent Skill (partial — triage within CS skill)
+        license: MIT ✅
+        version: "1.0.0"
+        quality: MEDIUM
+        description: >
+          Triage section với severity levels (P0-P3), billing status check,
+          LTV-based prioritization. Response pattern: Acknowledge → Explain →
+          Solve → Follow up.
+
+      - source: jbarnette93/n8n-Smart-Support-Triage
+        url: https://github.com/jbarnette93/n8n-Smart-Support-Triage
+        stars: 1
+        type: n8n workflow
+        license: MIT ✅
+        quality: LOW
+        description: >
+          n8n-based support ticket triage automation. n8n-dependent — không phù
+          hợp vì tool dependency. Tham khảo logic routing.
+
+    evaluation:
+      license_verdict: >
+        citizenjosh: PASS (Internal Use). Veltrix: PASS (MIT).
+        jbarnette93: PASS (MIT) nhưng n8n-dependent → không dùng.
+      security_scan: >
+        CLEAN cho citizenjosh và Veltrix (markdown only). jbarnette93 có
+        n8n workflow JSON — cần audit nếu dùng nhưng ta skip.
+      quality_assessment: >
+        citizenjosh 047 HIGH — routing logic rõ ràng, có NLP matching, capacity
+        check, compliance queue. Veltrix MEDIUM — severity levels hữu ích nhưng
+        chưa đủ operational detail.
+      gaps_vs_requirement: >
+        (1) Cần merge severity levels từ Veltrix với routing logic từ citizenjosh
+        (2) Thiếu support channels đặc thù VN: Zalo, Facebook Messenger, Telegram
+        (3) Cần define loại ticket cho sản phẩm Hùng AAI: technical (EA lỗi, bot
+            không chạy), billing (thanh toán, refund), educational (hỏi bài),
+            account (đăng nhập, license)
+        (4) Cần Việt hóa: response templates, escalation phrases
+        (5) Tích hợp với EspoCRM ticket system
+        (6) Cần thêm SLA cho từng loại ticket và từng gói sản phẩm
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Merge severity levels (P0-P3) từ Veltrix + routing logic từ citizenjosh 047"
+      - "Define ticket categories cho Hùng AAI: technical, billing, educational, account"
+      - "Thêm channel-specific routing: Zalo, Facebook, Telegram, Email"
+      - "Việt hóa toàn bộ response templates và escalation scripts"
+      - "Tích hợp EspoCRM: ticket creation, auto-routing, SLA tracking"
+      - "Thêm LTV-based prioritization: khách high-ticket được ưu tiên"
+      - "Thêm compliance queue cho ticket liên quan đến tài chính/lợi nhuận"
+    dependencies: [customer-health-scoring]
+    import_source: citizenjosh/customer-success-skills + Veltrix
+    import_commit: "latest (main, 2026-06-11)"
+
+  # ===========================================================================
+  # CS-04: Customer Health Scoring (CUSTOMIZE)
+  # ===========================================================================
+  - skill_id: customer-health-scoring
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Analytics (Layer 2)
+
+    candidates:
+      - source: LukeJMadden/Veltrix-skills/customer-success (health scoring section)
+        url: https://github.com/LukeJMadden/Veltrix-skills/blob/main/skills/business/customer-success/SKILL.md
+        type: Agent Skill (partial — health scoring within CS skill)
+        license: MIT ✅
+        version: "1.0.0"
+        quality: MEDIUM
+        description: >
+          Health scoring section: track login frequency, feature adoption breadth,
+          support ticket volume, NPS response, payment history. Score 0-100.
+          Alert thresholds: <40 flag, detractor → outreach, 14+ days no login.
+
+      - source: citizenjosh/customer-success-skills (multi-skill signals)
+        url: https://github.com/citizenjosh/customer-success-skills
+        type: Signal sources across multiple skills
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: MEDIUM-HIGH
+        description: >
+          Các skill cung cấp health signals: 030-early-disengagement (usage drop),
+          038-gbm-prediction (churn probability), 044-involuntary-signals
+          (payment failures), 024-call-drivers (support pattern analysis),
+          021-outcome-blueprint (value realization tracking).
+
+    evaluation:
+      license_verdict: >
+        Veltrix: PASS (MIT). citizenjosh signals: PASS (Internal Use).
+      security_scan: CLEAN (markdown only)
+      quality_assessment: >
+        Veltrix MEDIUM — có scoring model cơ bản, alert thresholds rõ ràng.
+        citizenjosh cung cấp nhiều signal sources để enrich health score.
+        Kết hợp 2 nguồn cho kết quả tốt.
+      gaps_vs_requirement: >
+        (1) Health score model cần customize cho sản phẩm không-phải-SaaS:
+            thay "login frequency" = "course progress %", "feature adoption" =
+            "module completion rate + EA usage frequency"
+        (2) Cần thêm product-specific signals:
+            - Khóa học: % bài hoàn thành, quiz scores, thời gian học/tuần
+            - OPC Challenge: phase progress, drawdown %, profit target %
+            - Bot trading: bot uptime, số trade/tháng, win rate
+        (3) Thiếu weighted scoring model: không phải mọi signal có weight như nhau
+        (4) Cần Việt hóa: dashboard labels, alert messages
+        (5) Tích hợp EspoCRM: health score field, automated alert workflow
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Lấy scoring framework từ Veltrix (0-100 scale + alert thresholds)"
+      - "Enrich với signals từ citizenjosh adoption/churn skills"
+      - "Thiết kế product-specific health signals cho từng sản phẩm Hùng AAI"
+      - "Xây dựng weighted scoring model: course progress 30%, engagement 20%,
+         support 15%, payment 20%, NPS 15%"
+      - "Việt hóa toàn bộ dashboard và alert templates"
+      - "Tích hợp EspoCRM: health score field, color-coded status, automated alerts"
+      - "Thêm health trend tracking: improving/stable/declining"
+    dependencies: [activation, churn-detection]
+    import_source: Veltrix (scoring) + citizenjosh (signals)
+    import_commit: "latest (main, 2026-06-11)"
+
+  # ===========================================================================
+  # CS-05: Churn Detection (CUSTOMIZE)
+  # ===========================================================================
+  - skill_id: churn-detection
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Analytics (Layer 2)
+
+    candidates:
+      - source: citizenjosh/customer-success-skills/06-churn/038-gbm-prediction.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/038-gbm-prediction.md
+        type: Agent Skill (single markdown)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          GBM Prediction — 95% accurate churn forecasting. Feed telemetry vào
+          Gradient Boosting Machine model, analyze time-series patterns, deliver
+          high-accuracy forecast. Guardrails: retrain regularly, không dùng làm
+          cơ sở duy nhất để terminate account, stakeholder turnover = primary signal.
+
+      - source: citizenjosh/customer-success-skills/06-churn/044-involuntary-signals.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/044-involuntary-signals.md
+        type: Agent Skill (complementary)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Phát hiện involuntary churn signals: payment failures, expired cards,
+          system errors. Khác với voluntary churn (customer chủ động rời đi).
+
+      - source: citizenjosh/customer-success-skills/04-adoption/030-early-disengagement.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/04-adoption/030-early-disengagement.md
+        type: Agent Skill (complementary)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Phát hiện early disengagement signals trước khi escalation thành churn.
+
+    evaluation:
+      license_verdict: "PASS với điều kiện Internal Use + Share-Back + Attribution"
+      security_scan: CLEAN (markdown only)
+      quality_assessment: >
+        HIGH — Bộ 3 skill citizenjosh bao phủ đầy đủ: voluntary churn (GBM
+        prediction), involuntary churn (payment signals), và early warning
+        (disengagement). Framework rõ ràng, có guardrails cụ thể.
+      gaps_vs_requirement: >
+        (1) GBM prediction quá technical — NguyenNga không cần ML model, cần
+            rule-based churn signals + manual review trigger
+        (2) Cần define churn signals cho sản phẩm Hùng AAI:
+            - Khóa học: không login >14 ngày, không hoàn thành bài mới >7 ngày
+            - OPC Challenge: không mở tài khoản, không pass phase trong 30 ngày
+            - Bot trading: bot inactive >7 ngày, không trade mới
+        (3) Cần thêm Vietnam-specific churn signals: Tết (nghỉ dài), mùa báo cáo
+            tài chính, biến động thị trường mạnh
+        (4) Cần Việt hóa: churn alert messages, outreach templates
+        (5) Tích hợp EspoCRM: churn risk score, automated alert workflow
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Đơn giản hóa GBM prediction → rule-based churn scoring (phù hợp scale Hùng AAI)"
+      - "Merge 3 citizenjosh skills vào 1: voluntary + involuntary + early signals"
+      - "Define churn signals cụ thể cho từng sản phẩm Hùng AAI"
+      - "Thêm Vietnam-specific churn patterns (Tết, market volatility)"
+      - "Việt hóa toàn bộ churn alert messages"
+      - "Tích hợp EspoCRM: churn risk score field, automated workflow (gửi alert
+         cho NguyenNga khi score vượt ngưỡng)"
+      - "Thêm churn prevention playbook: các bước intervention khi phát hiện signal"
+    dependencies: [customer-health-scoring, retention]
+    import_source: citizenjosh/customer-success-skills (06-churn)
+    import_commit: "latest (main, 2026-06-11)"
+
+  # ===========================================================================
+  # CS-06: Retention (CUSTOMIZE)
+  # ===========================================================================
+  - skill_id: retention
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Execution (Layer 3)
+
+    candidates:
+      - source: citizenjosh/customer-success-skills/06-churn/039-auto-remediation.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/039-auto-remediation.md
+        type: Agent Skill (single markdown)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Auto-Remediation: intercept churn alerts → autonomous remediation
+          playbooks (e.g. contract adjustments) → resolve without human.
+          Guardrails: max 10% discount without approval, log all actions, verify
+          churn intent before financial remediation.
+
+      - source: citizenjosh/customer-success-skills/06-churn/042-human-save-play.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/042-human-save-play.md
+        type: Agent Skill (single markdown)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Human Save Play: filter high-ACV churn alerts → alert CSM → high-touch
+          strategic advisory. Prioritize bằng ACV + strategic importance.
+
+      - source: citizenjosh/customer-success-skills/06-churn/046-win-loss-review.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/046-win-loss-review.md
+        type: Agent Skill (complementary)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Win-Loss Review: phân tích nguyên nhân retention vs churn để cải thiện.
+
+    evaluation:
+      license_verdict: "PASS với điều kiện Internal Use + Share-Back + Attribution"
+      security_scan: CLEAN (markdown only)
+      quality_assessment: >
+        HIGH — Bộ 3 skill citizenjosh cover đầy đủ retention lifecycle:
+        auto-remediation (low-touch) + human save (high-touch) + win-loss (học hỏi).
+        Có guardrails cụ thể cho từng action.
+      gaps_vs_requirement: >
+        (1) Retention cho sản phẩm giáo dục/trading khác với SaaS:
+            - Khóa học: retention = hoàn thành khóa + mua khóa tiếp
+            - OPC Challenge: retention = pass phase + renew challenge
+            - Bot trading: retention = tiếp tục sử dụng bot hàng tháng
+        (2) Cần thêm retention playbook cho từng segment khách hàng VN
+        (3) Cần Việt hóa: outreach templates, save offer scripts
+        (4) Thiếu community-based retention: Zalo group, Facebook group engagement
+        (5) Cần thêm education-based retention: khách càng hiểu sản phẩm → càng ở lại
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Merge 3 citizenjosh skills: auto-remediation + human-save + win-loss review"
+      - "Thiết kế retention playbook cho từng sản phẩm Hùng AAI"
+      - "Thêm community-based retention: Zalo group engagement, event, webinar"
+      - "Thêm education-based retention: tài liệu, tutorial, case study"
+      - "Việt hóa toàn bộ: outreach templates, save offer scripts, objection handling"
+      - "Tích hợp EspoCRM: retention workflow automation, save offer tracking"
+      - "Thêm win-loss review template (tiếng Việt)"
+    dependencies: [churn-detection, customer-health-scoring, customer-education]
+    import_source: citizenjosh/customer-success-skills (06-churn)
+    import_commit: "latest (main, 2026-06-11)"
+
+  # ===========================================================================
+  # CS-07: Renewal (CUSTOMIZE)
+  # ===========================================================================
+  - skill_id: renewal
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Execution (Layer 3)
+
+    candidates:
+      - source: citizenjosh/customer-success-skills/05-expansion/031-revenue-forecast.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/05-expansion/031-revenue-forecast.md
+        type: Agent Skill (single markdown)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Revenue Forecast: phân tích historical usage + churn patterns → forecast
+          expansion revenue. Incorporate market trends + competitive signals.
+          Confidence interval required.
+
+      - source: citizenjosh/customer-success-skills/05-expansion/032-upsell-trigger.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/05-expansion/032-upsell-trigger.md
+        type: Agent Skill (complementary)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Upsell Trigger: xác định thời điểm khách sẵn sàng upgrade/nâng cấp.
+
+      - source: citizenjosh/customer-success-skills/06-churn/040-payment-recovery.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/040-payment-recovery.md
+        type: Agent Skill (complementary)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Payment Recovery: xử lý failed payments, dunning management, involuntary
+          churn prevention.
+
+    evaluation:
+      license_verdict: "PASS với điều kiện Internal Use + Share-Back + Attribution"
+      security_scan: CLEAN (markdown only)
+      quality_assessment: >
+        MEDIUM-HIGH — Các skill citizenjosh thiên về expansion/revenue hơn là
+        renewal management thuần túy. Cần bổ sung renewal-specific logic.
+      gaps_vs_requirement: >
+        (1) Thiếu renewal timeline management: 90-60-30-7 ngày trước renewal date
+        (2) Thiếu renewal playbook: health check → value review → proposal → close
+        (3) Cần customize cho sản phẩm Hùng AAI:
+            - Khóa học: renewal = mua khóa mới (không auto-renew)
+            - OPC Challenge: renewal = đăng ký lại challenge sau khi pass/fail
+            - Bot trading: renewal = gia hạn license hàng tháng
+        (4) Cần Việt hóa: renewal proposal templates, negotiation scripts
+        (5) Thiếu payment methods VN: chuyển khoản, MoMo, ZaloPay
+        (6) Cần thêm multi-year / loyalty discount structure
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Merge citizenjosh: revenue-forecast + upsell-trigger + payment-recovery"
+      - "Thêm renewal timeline management: 90-60-30-7 day touchpoint sequence"
+      - "Thiết kế renewal playbook: health check → value review → proposal → close"
+      - "Customize renewal flow cho từng sản phẩm Hùng AAI"
+      - "Việt hóa toàn bộ: proposal templates, negotiation scripts, payment reminders"
+      - "Thêm payment methods VN: chuyển khoản, MoMo, ZaloPay, VNPay"
+      - "Tích hợp EspoCRM: renewal date tracking, automated reminder workflow"
+      - "Thêm loyalty discount structure cho khách hàng lâu năm"
+    dependencies: [customer-health-scoring, retention, hormozi-customer-ascension]
+    import_source: citizenjosh/customer-success-skills
+    import_commit: "latest (main, 2026-06-11)"
+
+  # ===========================================================================
+  # CS-08: Voice of Customer (BUILD)
+  # ===========================================================================
+  - skill_id: voice-of-customer
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Strategy (Layer 1)
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Có các công cụ SaaS VoC (Medallia, Qualtrics, SurveyMonkey) nhưng không
+        có open-source agent skill. Một số repo nhỏ (rohitsaraff33-bit/produckai)
+        nhưng quá immature (⭐2). Veltrix CS skill có mention NPS nhưng không đủ
+        sâu cho VoC toàn diện.
+      notes: >
+        Voice of Customer là skill thu thập, phân tích, và hành động dựa trên
+        feedback của khách hàng. Bao gồm: NPS survey, CSAT, phỏng vấn khách hàng,
+        phân tích sentiment từ support ticket, social listening, feature request
+        tracking. Đây là skill quan trọng để đóng feedback loop giữa khách hàng
+        và product team.
+
+    evaluation:
+      license: N/A (build từ đầu)
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        VoC cho thị trường VN cần: (1) Survey tiếng Việt với cultural context,
+        (2) Zalo/Facebook group là kênh feedback chính (không chỉ email survey),
+        (3) Khách VN thường ngại feedback tiêu cực trực tiếp — cần anonymous
+        channel, (4) Sentiment analysis cần hỗ trợ tiếng Việt (có dấu, teencode).
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng Voice of Customer framework cho Hùng AAI:
+      (1) VoC Collection Methods:
+          - NPS survey (email + Zalo) định kỳ 30-60-90 ngày
+          - CSAT sau mỗi support interaction
+          - Exit survey cho khách churn
+          - Feature request tracking từ support tickets + group chat
+          - Social listening: Facebook group, Zalo group sentiment
+      (2) VoC Analysis Framework:
+          - Sentiment categorization: positive/neutral/negative
+          - Theme extraction: common pain points, feature requests
+          - Customer quote library cho marketing
+          - Trend analysis: sentiment over time
+      (3) VoC Action Loop:
+          - Close the loop: phản hồi lại khách sau khi nhận feedback
+          - Route insights đến đúng team (product, marketing, support)
+          - Track action items từ feedback
+      (4) Việt hóa:
+          - Survey templates tiếng Việt (NPS, CSAT, exit survey)
+          - Sentiment keyword dictionary tiếng Việt (cả teencode)
+          - Cultural consideration: cách hỏi, timing khảo sát (tránh Tết, lễ)
+      (5) Tích hợp:
+          - EspoCRM: survey response logging
+          - Google Forms / Typeform cho survey delivery
+    dependencies: [customer-health-scoring, retention]
+    tool_dependencies: []
+
+  # ===========================================================================
+  # CS-09: Customer Education (BUILD)
+  # ===========================================================================
+  - skill_id: customer-education
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Execution (Layer 3)
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Có platform customer education (Skilljar, Thinkific, Teachable) nhưng
+        là SaaS closed-source. Không có open-source agent skill cho customer
+        education. omumuas/omumu-cli (⭐0) quá nhỏ và immature.
+      notes: >
+        Customer Education là skill thiết kế và triển khai chương trình đào tạo
+        khách hàng để tăng adoption, giảm support ticket, và tăng retention.
+        Với Hùng AAI — bản thân sản phẩm đã là education (khóa học), nên
+        customer education ở đây là meta-layer: dạy khách cách học hiệu quả,
+        cách dùng bot, cách tối ưu trading với công cụ Hùng AAI.
+
+    evaluation:
+      license: N/A (build từ đầu)
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        (1) Nội dung 100% tiếng Việt, (2) Hình thức phù hợp VN: video ngắn,
+        livestream, Zalo group Q&A, (3) Lộ trình học theo trình độ: mới bắt đầu
+        → trung cấp → nâng cao, (4) Có chứng chỉ/achievement để tạo động lực.
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng Customer Education framework cho Hùng AAI:
+      (1) Education Content Strategy:
+          - Onboarding tutorials: cài đặt MT5, chạy EA đầu tiên, đọc báo cáo
+          - Product deep-dives: tính năng nâng cao của bot, MQL5 tips
+          - Best practices: risk management, position sizing, backtesting
+          - Troubleshooting guides: các lỗi thường gặp và cách fix
+          - Success stories: case study khách hàng thành công
+      (2) Content Formats:
+          - Video ngắn (3-5 phút) trên YouTube / Facebook
+          - Livestream Q&A hàng tuần trên Facebook group
+          - Knowledge base / FAQ (web)
+          - Zalo group: daily tips, weekly challenges
+          - 1-page PDF guides cho các tác vụ phổ biến
+      (3) Education Journey Mapping:
+          - Week 1: Basic setup & first trade
+          - Week 2-4: Core features mastery
+          - Month 2-3: Advanced strategies
+          - Month 4+: Optimization & scaling
+      (4) Measurement:
+          - Course completion rate
+          - Support ticket reduction sau education
+          - Feature adoption rate sau tutorial
+      (5) Việt hóa: toàn bộ nội dung, video script, knowledge base
+    dependencies: [customer-onboarding, activation]
+    tool_dependencies: []
+
+  # ===========================================================================
+  # CS-10: Escalation Management (CUSTOMIZE)
+  # ===========================================================================
+  - skill_id: escalation-management
+    priority: MUST
+    category: CUSTOMER_SUCCESS
+    layer: Operations (Layer 3)
+
+    candidates:
+      - source: citizenjosh/customer-success-skills/06-churn/041-crisis-de-escalation.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/041-crisis-de-escalation.md
+        type: Agent Skill (single markdown)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Crisis De-Escalation: sentiment analysis → autonomous agent deployment →
+          stabilize account → escalate to human. Guardrails: không admit legal
+          liability, human loop-in within 15 min, pre-validated workarounds only.
+
+      - source: citizenjosh/customer-success-skills/06-churn/042-human-save-play.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/042-human-save-play.md
+        type: Agent Skill (complementary)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Human Save Play: escalation cho high-value at-risk accounts. Route dựa
+          trên CSM capacity + expertise. Risk summary trước khi contact.
+
+      - source: citizenjosh/customer-success-skills/07-operations/047-ticket-routing.md
+        url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/07-operations/047-ticket-routing.md
+        type: Agent Skill (complementary)
+        license: "REPlexus Community License v1.0 (Internal Biz Use OK ✅)"
+        version: "1.0.0"
+        quality: HIGH
+        description: >
+          Escalation path: sentiment <0.3 → auto-escalate to human CSM.
+          Legal/Compliance priority queue overrides standard routing.
+
+    evaluation:
+      license_verdict: "PASS với điều kiện Internal Use + Share-Back + Attribution"
+      security_scan: CLEAN (markdown only)
+      quality_assessment: >
+        HIGH — Bộ 3 skill citizenjosh cung cấp escalation framework toàn diện:
+        crisis detection (sentiment) → autonomous first response → human handoff →
+        executive escalation path. Guardrails chặt chẽ.
+      gaps_vs_requirement: >
+        (1) Cần define escalation tiers cho Hùng AAI:
+            - Level 1: NguyenNga (CSM) — routine issues, billing, account
+            - Level 2: Team Lead — technical issues, refund requests
+            - Level 3: Hùng (Founder) — legal threats, PR risk, VIP complaints
+        (2) Cần thêm escalation triggers cụ thể:
+            - Customer mentions "refund", "lawyer", "scam", "report"
+            - Social media complaint (Facebook, TikTok)
+            - Payment dispute / chargeback
+        (3) Cần Việt hóa: de-escalation scripts, apology templates
+        (4) Cần thêm cultural context: cách xử lý khách hàng VN khi nóng giận,
+            vai trò của "người có thẩm quyền" trong văn hóa VN
+        (5) Tích hợp EspoCRM: escalation workflow, SLA tracking, resolution time
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Merge 3 citizenjosh skills: crisis-de-escalation + human-save-play + ticket-routing"
+      - "Define 3-level escalation hierarchy cho Hùng AAI"
+      - "Thêm escalation triggers cụ thể cho sản phẩm trading/finance"
+      - "Thêm social media escalation path (Facebook, TikTok complaints)"
+      - "Việt hóa toàn bộ: de-escalation scripts, apology email, executive response"
+      - "Thêm cultural adaptation: cách giao tiếp khi khách VN nóng giận"
+      - "Tích hợp EspoCRM: escalation workflow automation, SLA timer, resolution tracking"
+      - "Thêm post-escalation review process: what went wrong, how to prevent"
+    dependencies: [support-triage, customer-health-scoring]
+    import_source: citizenjosh/customer-success-skills
+    import_commit: "latest (main, 2026-06-11)"
+
+# =============================================================================
+# GLOBAL NOTES
+# =============================================================================
+global_notes:
+  vietnam_localization: >
+    TẤT CẢ 11 skills cần Việt hóa toàn diện:
+    - Template, email, script: 100% tiếng Việt
+    - Cultural adaptation: Tết, lễ VN, tâm lý khách hàng VN
+    - Platform adaptation: Zalo (chính), Facebook Group, TikTok, Telegram (phụ)
+    - Payment context: VND pricing, chuyển khoản, MoMo, ZaloPay
+    - Regulatory: disclaimer tài chính, không hứa lợi nhuận, tuân thủ UBCKNN
+
+  tool_dependency_profile: >
+    NguyenNga có tool dependency THẤP NHẤT trong tất cả agent GD3:
+    - Chỉ cần: EspoCRM integration (đọc/ghi customer data)
+    - Optional: Google Forms/Typeform (survey), email sending
+    - KHÔNG cần: API phức tạp, webhook, MCP servers, database queries
+    - Hầu hết skills là playbook/methodology — agent đọc và thực thi thủ công
+
+  espocrm_integration: >
+    Các trường EspoCRM cần được tạo cho NguyenNga:
+    - Customer Health Score (0-100)
+    - Onboarding Stage (new/activating/activated)
+    - Activation Date / Time-to-Activate
+    - Churn Risk Score (low/medium/high/critical)
+    - Renewal Date / Renewal Status
+    - Last NPS Score / NPS Date
+    - Education Progress (%)
+    - Escalation History (linked records)
+    - Support Ticket Count (30-day rolling)
+    - Last Activity Date
+
+  shared_skills: >
+    hormozi-customer-ascension được chia sẻ với AlexHormozi agent (cùng phòng).
+    AlexHormozi thiết kế ascension strategy, NguyenNga thực thi.
+
+  license_compliance_notes: >
+    citizenjosh/customer-success-skills sử dụng REPlexus Community License v1.0
+    (proprietary). Cho phép Internal Business Use. Yêu cầu:
+    (1) Giữ attribution "Josh Rosenthal / REPlexus LLC" trong mọi file skill
+    (2) Mọi modification phải được share-back dưới cùng license
+    (3) KHÔNG dùng để bán consulting/implementation service cho bên thứ ba
+    Nếu Hùng AAI định mở rộng thành agency CS outsourcing → cần thương lượng
+    license riêng với REPlexus.
+
+# =============================================================================
+# END OF SKILL AUDIT
+# =============================================================================

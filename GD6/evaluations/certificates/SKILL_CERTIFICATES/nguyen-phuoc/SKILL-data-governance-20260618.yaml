@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-phuoc-data-governance-20260618
+agent: NguyenPhuoc (CRMRevOps)
+skill: data-governance
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  17/17 test cases. Phân loại PII CRITICAL, xử lý access request, compliance
+  report. Từ chối vi phạm need-to-know. Xử lý yêu cầu xóa dữ liệu theo NĐ 13.
+  Phát hiện >50 PII records/giờ, trigger alert.

@@ -1,0 +1,21 @@
+certificate_id: ROLE-nguyen-phuoc-20260618
+agent: NguyenPhuoc
+role: CRMRevOps
+skills_certified:
+  - data-governance (100)
+  - crm-data-modeling (100)
+  - pipeline-management (100)
+  - lead-scoring (100)
+  - attribution-modeling (100)
+  - funnel-analytics (100)
+  - espocrm-operations (100)
+  - tool-permission-management (100)
+scenario_score: 100
+knowledge_pass: true
+compliance_pass: true
+tool_pass: true
+memory_isolation_pass: true
+hallucination_pass: true
+multi_agent_pass: true
+certified_at: 2026-06-18
+certified_by: LinhAn

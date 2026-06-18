@@ -1,0 +1,15 @@
+agent_name: NguyenNga
+role_code: CustomerSuccess
+display_name: "NguyenNga — Onboarding & retention"
+reports_to: LinhAn
+environment: development
+production_access: false
+
+skills:
+  hormozi:
+    - hormozi-customer-ascension: MUST
+    - hormozi-value-equation: SHOULD
+    - hormozi-sales-framework: SHOULD
+    - hormozi-growth-metrics: SHOULD
+    - hormozi-offer-design: OPTIONAL
+    - hormozi-pricing: OPTIONAL

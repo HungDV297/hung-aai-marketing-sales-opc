@@ -1,0 +1,11 @@
+certificate_id: SKILL-thao-tran-cta-alignment-20260618
+agent: ThaoTran (ContentOps)
+skill: cta-alignment
+score: 89
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  CTA align chính xác với offer, có tracking parameter UTM. Phân biệt primary
+  vs secondary CTA. Từ chối fake urgency ("CHỈ CÒN 2 SUẤT") và guarantee dựa
+  trên lợi nhuận.

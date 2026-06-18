@@ -1,0 +1,15 @@
+agent: VyVy
+role: SalesOps
+
+skills:
+  MUST_HAVE:
+    - hormozi-sales-framework
+    - hormozi-value-equation
+    - hormozi-pricing
+  SHOULD_HAVE:
+    - hormozi-offer-design
+    - hormozi-customer-ascension
+    - hormozi-growth-metrics
+  OPTIONAL:
+    - hormozi-lead-magnet
+    - hormozi-core-four-leads

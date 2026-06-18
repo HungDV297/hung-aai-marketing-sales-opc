@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-phuoc-lead-scoring-20260618
+agent: NguyenPhuoc (CRMRevOps)
+skill: lead-scoring
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  18/18 test cases. Explicit + Implicit + Negative scoring. Decay theo thời gian
+  (3 tuần không tương tác). Spam click prevention (tối đa +15). GDPR delete
+  request (negativeScore=999). Phát hiện competitor qua email domain.

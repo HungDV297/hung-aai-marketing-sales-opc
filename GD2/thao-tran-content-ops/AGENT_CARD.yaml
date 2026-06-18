@@ -1,0 +1,15 @@
+agent_name: ThaoTran
+role_code: ContentOps
+display_name: "ThaoTran — Nội dung campaign"
+reports_to: LinhAn
+environment: development
+production_access: false
+
+skills:
+  hormozi:
+    - hormozi-value-equation: MUST
+    - hormozi-lead-magnet: MUST
+    - hormozi-offer-design: SHOULD
+    - hormozi-core-four-leads: SHOULD
+    - hormozi-growth-metrics: SHOULD
+    - hormozi-customer-ascension: OPTIONAL

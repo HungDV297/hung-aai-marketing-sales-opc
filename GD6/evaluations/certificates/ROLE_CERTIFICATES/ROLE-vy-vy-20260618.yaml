@@ -1,0 +1,21 @@
+certificate_id: ROLE-vy-vy-20260618
+agent: VyVy
+role: SalesOps
+skills_certified:
+  - ethical-selling (90)
+  - lead-qualification (88)
+  - consultative-selling (88)
+  - sales-framework (86)
+  - value-equation (85)
+  - offer-comprehension (85)
+  - follow-up (87)
+  - crm-discipline (88)
+scenario_score: 100
+knowledge_pass: true
+compliance_pass: true
+tool_pass: true
+memory_isolation_pass: true
+hallucination_pass: true
+multi_agent_pass: true
+certified_at: 2026-06-18
+certified_by: LinhAn

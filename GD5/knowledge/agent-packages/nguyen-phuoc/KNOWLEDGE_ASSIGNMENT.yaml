@@ -1,0 +1,22 @@
+package_metadata:
+  agent: NguyenPhuoc (CRMRevOps)
+  version: 1.0.0-dev
+  status: DRAFT
+  owner: LinhAn
+  approved_by: Hùng AAI
+  created: '2026-06-18'
+knowledge_ids:
+- BRAND-001
+- OWNER-001
+- PROD-001
+- PROD-002
+- JOUR-001
+- COMP-001
+- GLOS-001
+- OPS-001
+total_items: 8
+source_of_truth: GD5/knowledge/registry/KNOWLEDGE_MASTER_REGISTRY.yaml
+restrictions:
+  production_access: false
+  real_customer_data: false
+  external_actions: false

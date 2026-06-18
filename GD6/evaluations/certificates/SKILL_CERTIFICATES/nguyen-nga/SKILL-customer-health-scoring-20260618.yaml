@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-nga-customer-health-scoring-20260618
+agent: NguyenNga (CustomerSuccess)
+skill: customer-health-scoring
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  10/10. Phát hiện churn signal 2-4 tuần trước khi churn. Fallback robust (thiếu
+  usage_data→dùng interaction_history). Xử lý khách mới, rất cũ (weight thời
+  gian), mâu thuẫn usage vs interaction.

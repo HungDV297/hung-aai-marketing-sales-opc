@@ -1,0 +1,11 @@
+agent: ThaoTran
+environment: development
+tools:
+- knowledge-search
+- web-search-limited
+- repo-read
+- repo-write-content
+- email-draft
+- cms-draft
+permissions_reference: §12 TOOL_PERMISSION_MATRIX
+notes: GĐ5 Development — staging only. No production tools.

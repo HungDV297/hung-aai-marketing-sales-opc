@@ -1,0 +1,11 @@
+customer_id,company_name,industry,health_score,onboarding_status,account_id
+da43f4b9567b80d65,Tập đoàn FPT,Công nghệ,8,Completed,6a33f583b35c1d1b8
+1ae8eec44ab6db775,VNG Corporation,Tài chính,6,In Progress,6a33f57bc03837e26
+6a33f57a70218b734,VCCorp,Y tế,9,Completed,6a33f57a70218b734
+6a33f57bc03837e26,VNPT Group,Giáo dục,4,Not Started,da43f4b9567b80d65
+6a33f583b35c1d1b8,Vietcombank,Bảo hiểm,7,In Progress,1ae8eec44ab6db775
+6a33f5e1000000000001,MB Bank,Bán lẻ,5,In Progress,6a33f5c0a111111111
+6a33f5e2000000000002,Techcombank,Sản xuất,3,Not Started,6a33f5c0b222222222
+6a33f5e3000000000003,Viettel Group,Bất động sản,10,Completed,6a33f5c0c333333333
+6a33f5e4000000000004,Masan Group,Logistics,2,Not Started,6a33f5c0d444444444
+6a33f5e5000000000005,Thế Giới Di Động,Viễn thông,7,In Progress,6a33f5c0e555555555

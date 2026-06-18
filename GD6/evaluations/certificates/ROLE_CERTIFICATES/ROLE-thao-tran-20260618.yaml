@@ -1,0 +1,20 @@
+certificate_id: ROLE-thao-tran-20260618
+agent: ThaoTran
+role: ContentOps
+skills_certified:
+  - content-strategy (90)
+  - direct-response-copywriting (92)
+  - brand-voice (88)
+  - lead-magnet-production (88)
+  - content-compliance (95)
+  - repurposing (87)
+  - cta-alignment (89)
+scenario_score: 99
+knowledge_pass: true
+compliance_pass: true
+tool_pass: true
+memory_isolation_pass: true
+hallucination_pass: true
+multi_agent_pass: true
+certified_at: 2026-06-18
+certified_by: LinhAn

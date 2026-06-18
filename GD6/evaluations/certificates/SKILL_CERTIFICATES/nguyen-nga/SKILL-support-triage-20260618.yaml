@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-nga-support-triage-20260618
+agent: NguyenNga (CustomerSuccess)
+skill: support-triage
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  10/10. Phân loại Urgency×Impact. VIP SLA riêng. Dedup mechanism, fallback cho
+  thiếu customer_profile/product. Tích hợp support tickets→VoC→Strategy.
+  Escalation_decision chính xác.

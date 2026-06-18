@@ -1,0 +1,28 @@
+agent: AlexHormozi
+role: GrowthStrategist
+
+skills:
+  MUST_HAVE:
+    - hormozi-offer-design
+    - hormozi-value-equation
+    - hormozi-lead-magnet
+    - hormozi-core-four-leads
+    - hormozi-sales-framework
+    - hormozi-pricing
+    - hormozi-customer-ascension
+    - hormozi-growth-metrics
+  SHOULD_HAVE: []
+  OPTIONAL: []
+
+non_hormozi_skills:
+  MUST_HAVE:
+    - market-research
+    - competitor-intelligence
+    - icp-design
+    - positioning
+    - funnel-architecture
+    - growth-experimentation
+    - vietnamese-market-adaptation
+    - evidence-based-research
+  SHOULD_HAVE: []
+  OPTIONAL: []

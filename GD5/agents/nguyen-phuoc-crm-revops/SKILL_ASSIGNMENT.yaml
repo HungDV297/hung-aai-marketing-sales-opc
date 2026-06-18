@@ -1,0 +1,13 @@
+agent: NguyenPhuoc
+environment: development
+skills:
+- data-governance
+- crm-data-modeling
+- espocrm-operations
+- lead-scoring
+- funnel-analytics
+- funnel-pipeline-design
+- hormozi-growth-metrics
+total: 7
+source: GD4/skills/
+status: ASSIGNED

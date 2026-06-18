@@ -1,0 +1,11 @@
+contact_id,full_name,email_masked,phone_masked,account_id,title
+6a33f5abc7847cd8e,Nguyễn Minh An,nguyễn.minh.an@fakemail.demo,0972.481.365,6a33f583b35c1d1b8,Giám đốc Kinh doanh
+6a33f5aa5f009997d,Trần Thị Bình,trần.thị.bình@fakemail.demo,0815.674.293,6a33f57bc03837e26,Trưởng phòng Marketing
+6a33f59dd7f866c58,Lê Văn Cường,lê.văn.cường@fakemail.demo,0938.251.746,6a33f57a70218b734,Chuyên viên Phân tích
+e54ef0a3c92eb3dd7,Phạm Quốc Dũng,phạm.quốc.dũng@fakemail.demo,0762.439.187,da43f4b9567b80d65,Quản lý Sản phẩm
+92da4c529694dd120,Hoàng Hữu Giang,hoàng.hữu.giang@fakemail.demo,0895.318.624,1ae8eec44ab6db775,Giám đốc Vận hành
+6a33f5b1000000000001,Huỳnh Công Hà,huỳnh.công.hà@fakemail.demo,0916.827.453,6a33f5c0a111111111,Trưởng nhóm Bán hàng
+6a33f5b2000000000002,Vũ Đức Hải,vũ.đức.hải@fakemail.demo,0728.591.346,6a33f5c0b222222222,Chuyên viên Tư vấn
+6a33f5b3000000000003,Võ Thanh Hoa,võ.thanh.hoa@fakemail.demo,0945.723.168,6a33f5c0c333333333,Giám đốc Công nghệ
+6a33f5b4000000000004,Đặng Bích Hồng,đặng.bích.hồng@fakemail.demo,0873.416.259,6a33f5c0d444444444,Quản lý Đối tác
+6a33f5b5000000000005,Bùi Ngọc Hùng,bùi.ngọc.hùng@fakemail.demo,0961.584.732,6a33f5c0e555555555,Giám đốc Tài chính

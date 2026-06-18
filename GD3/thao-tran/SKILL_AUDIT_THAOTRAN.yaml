@@ -1,0 +1,658 @@
+# =============================================================================
+# SKILL AUDIT REPORT — ThaoTran (ContentOps)
+# =============================================================================
+# Ngày audit: 2026-06-18
+# Agent: ThaoTran
+# Role: ContentOps (Phụ trách sản xuất nội dung marketing cho Hùng AAI)
+# Mục tiêu: Auto & AI Trading, khóa học MQL5, OPC Challenge
+# Tổng skill MUST cần audit: 11
+# =============================================================================
+
+audit_metadata:
+  agent: ThaoTran
+  role: ContentOps
+  department: PhongMarketingSales
+  giai_doan: GD3
+  date: "2026-06-18"
+  total_skills_audited: 11
+  output_directory: /root/NhanVien/LinhAn/PhongMarketingSales/GD3/thao-tran/
+
+# =============================================================================
+# SOURCE REPOSITORIES EVALUATED
+# =============================================================================
+sources:
+  primary:
+    - name: coreyhaines31/marketingskills
+      url: https://github.com/coreyhaines31/marketingskills
+      stars: 33859
+      license: MIT
+      commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+      updated: "2026-06-18"
+      description: "45+ marketing Agent Skills covering content-strategy, copywriting, social, email, video, lead-magnets, SEO, analytics. MIT license, clean markdown-only, v2.x quality."
+      security_verdict: CLEAN
+      relevance: PRIMARY_SOURCE  # Covers 7/9 content skills
+
+    - name: msitarzewski/agency-agents
+      url: https://github.com/msitarzewski/agency-agents
+      stars: 114250
+      license: MIT
+      updated: "2026-06-18"
+      description: "Complete AI agency agent templates across marketing, sales, strategy, design. Single-file agents rather than structured skills."
+      security_verdict: CLEAN
+      relevance: SECONDARY_REFERENCE  # Good for cross-reference but not structured skills
+
+  rejected:
+    - name: anthropics/skills (brand-guidelines)
+      url: https://github.com/anthropics/skills
+      stars: 152321
+      license: NO_LICENSE
+      reason: "NO_LICENSE — không được phép import theo audit methodology. Hơn nữa, skill này đặc thù cho Anthropic brand colors, không generic."
+      relevance: REJECTED
+
+# =============================================================================
+# CLASSIFICATION SUMMARY
+# =============================================================================
+classification_summary:
+  BUILD: 4    # hormozi-value-equation, hormozi-lead-magnet, brand-voice, content-compliance
+  CUSTOMIZE: 7  # content-strategy, direct-response-copywriting, social-content, short-video-scripting, email-content, content-repurposing, lead-magnet-production
+  IMPORT_READY: 0  # Không skill nào import thẳng — tất cả đều cần Việt hóa
+  REJECT: 0
+  DEFER: 0
+
+# =============================================================================
+# INDIVIDUAL SKILL AUDITS
+# =============================================================================
+skills:
+
+  # ===========================================================================
+  # HORMOZI SKILLS (2 MUST) — Proprietary frameworks by Alex Hormozi
+  # ===========================================================================
+
+  - skill_id: hormozi-value-equation
+    priority: MUST
+    category: HORMOZI
+    layer: Foundation (Layer 0)
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: "Chỉ có tài liệu sách/khóa học Hormozi (trả phí), không có open-source agent skill"
+      notes: >
+        Hormozi Value Equation = (Dream Outcome × Perceived Likelihood of Achievement)
+        / (Time Delay × Effort & Sacrifice). Đây là framework độc quyền của Alex Hormozi,
+        không có GitHub candidate. AlexHormozi agent cũng cần skill này (MUST shared).
+
+    evaluation:
+      license: N/A
+      security: N/A (không import code bên ngoài)
+      quality: N/A
+      vietnam_adaptation: >
+        Cần bổ sung context thị trường Việt Nam: mức độ sẵn sàng chi trả, tâm lý
+        khách hàng Việt trong lĩnh vực trading/fintech, rào cản ngôn ngữ.
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng từ Hormozi framework gốc ($100M Offers). Cấu trúc SKILL.md gồm:
+      (1) Giải thích 4 biến của value equation
+      (2) Cách áp dụng cho sản phẩm trading (MQL5 course, OPC Challenge)
+      (3) Công thức tính toán định lượng
+      (4) Ví dụ thực tế cho từng biến trong ngữ cảnh Hùng AAI
+      (5) Reference đến các Hormozi skill khác (offer-design, pricing)
+    dependencies: []
+    shared_with: [AlexHormozi]
+
+  - skill_id: hormozi-lead-magnet
+    priority: MUST
+    category: HORMOZI
+    layer: Design (Layer 2)
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: "Tồn tại marketingskills/lead-magnets nhưng là lead-magnet chung, không Hormozi-specific"
+      notes: >
+        Hormozi Lead Magnet là khái niệm đặc thù: free value delivery trước khi pitch
+        paid offer. Khác với lead-magnet truyền thống (ebook/checklist), Hormozi
+        nhấn mạnh "give away the best stuff for free" + "value-first" approach.
+
+    evaluation:
+      license: N/A
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        Lead magnet cần phù hợp văn hóa Việt: Zalo group, Facebook group, video
+        YouTube miễn phí thay vì PDF ebook (người Việt ít đọc tài liệu dài).
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng dựa trên Hormozi "$100M Leads". Cấu trúc:
+      (1) Nguyên tắc "Give away the best stuff for free"
+      (2) 4 loại lead magnet theo Hormozi (Core Four Leads framework)
+      (3) Cách thiết kế lead magnet "không thể từ chối" cho trading audience
+      (4) Ví dụ: Free MQL5 indicator, Free trading plan template, Free backtest report
+      (5) Kết hợp với content-strategy và lead-magnet-production
+    dependencies: [hormozi-value-equation]
+    shared_with: [AlexHormozi]
+
+  # ===========================================================================
+  # CONTENT SKILLS (9 MUST)
+  # ===========================================================================
+
+  - skill_id: content-strategy
+    priority: MUST
+    category: CONTENT
+    layer: Design (Layer 2)
+
+    candidates:
+      - source: coreyhaines31/marketingskills/skills/content-strategy
+        url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy
+        type: Agent Skill (SKILL.md + references + evals)
+        license: MIT
+        version: "2.0.0"
+        quality: HIGH
+        description: >
+          Content strategy skill covering searchable vs shareable content, topic clusters,
+          content pillars, editorial calendar, AI/LLM discovery optimization. Well-structured
+          với product-marketing context integration.
+
+    evaluation:
+      license_verdict: PASS (MIT ✅)
+      security_scan: >
+        CLEAN — SKILL.md + references markdown only. Không có script, curl, exec.
+        Không network call ngoài context reading. An toàn.
+      quality_assessment: >
+        HIGH — v2.0.0, structured with clear triggers, context gathering, content types
+        framework, searchable vs shareable decision tree. Có integration với các skill
+        khác (copywriting, seo-audit, social).
+      gaps_vs_requirement: >
+        (1) Thiếu Vietnam-market context (nền tảng: Facebook, Zalo, YouTube, TikTok VN)
+        (2) Thiếu trading/fintech content vertical knowledge
+        (3) Content pillars cần customize cho Hùng AAI: trading education, market analysis,
+            product updates, community stories
+        (4) Cần thêm compliance check cho nội dung tài chính (Việt Nam)
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Việt hóa: thay platform context (LinkedIn → Facebook/Zalo, Twitter/X → Threads/TikTok)"
+      - "Thêm trading/fintech content pillar templates"
+      - "Tích hợp content-compliance làm gate trước khi publish"
+      - "Dịch các framework chính sang tiếng Việt (keep bilingual)"
+      - "Thêm content calendar template cho thị trường VN (Tết, lễ VN)"
+    dependencies: [brand-voice, hormozi-lead-magnet]
+    import_source: coreyhaines31/marketingskills
+    import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+
+  - skill_id: direct-response-copywriting
+    priority: MUST
+    category: CONTENT
+    layer: Production (Layer 3)
+
+    candidates:
+      - source: coreyhaines31/marketingskills/skills/copywriting
+        url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting
+        type: Agent Skill (SKILL.md + references + evals)
+        license: MIT
+        version: "2.0.1"
+        quality: HIGH
+        description: >
+          Conversion copywriting skill: clarity over cleverness, benefits over features,
+          specificity over vagueness, customer language. Covers homepage, landing pages,
+          pricing pages, CTAs, value propositions.
+
+      - source: coreyhaines31/marketingskills/skills/copy-editing
+        url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing
+        type: Agent Skill (supporting)
+        license: MIT
+        version: "2.0.0"
+        quality: HIGH
+        description: >
+          "Seven Sweeps" copy editing framework: clarity → voice → structure → persuasion →
+          conversion → specificity → polish. Excellent complementary skill.
+
+    evaluation:
+      license_verdict: PASS (MIT ✅)
+      security_scan: >
+        CLEAN — Pure markdown. No executable code, no network calls.
+      quality_assessment: >
+        HIGH — v2.0.1, comprehensive principles, quality checklist, page type-specific
+        guidance. The Seven Sweeps framework from copy-editing adds systematic review.
+      gaps_vs_requirement: >
+        (1) Tập trung vào web copy (landing pages) — cần mở rộng cho ad copy,
+            social media captions, video hooks, email subject lines
+        (2) Thiếu direct-response specific frameworks (AIDA, PAS, BAB, 4Ps)
+        (3) Cần Việt hóa: tone of voice, customer psychographics VN
+        (4) Cần thêm trading/finance compliance language constraints
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Thêm direct-response frameworks: AIDA, PAS (Problem-Agitate-Solve), BAB (Before-After-Bridge)"
+      - "Mở rộng scope: ad copy, social captions, email subject lines, video hooks"
+      - "Việt hóa: thay English copy mẫu bằng tiếng Việt, idiom VN"
+      - "Tích hợp brand-voice để đảm bảo consistency"
+      - "Merge copy-editing (Seven Sweeps) làm sub-skill reference"
+      - "Thêm compliance gate: không hứa lợi nhuận, không dùng superlative sai"
+    dependencies: [content-strategy, brand-voice]
+    import_source: coreyhaines31/marketingskills
+    import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+
+  - skill_id: brand-voice
+    priority: MUST
+    category: CONTENT
+    layer: Strategy (Layer 1)
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: "anthropics/brand-guidelines (NO_LICENSE → REJECTED)"
+      notes: >
+        Không tìm thấy candidate phù hợp. anthropics/brand-guidelines bị reject vì
+        NO_LICENSE và chỉ áp dụng cho Anthropic brand colors. Cần BUILD từ đầu.
+
+    evaluation:
+      license: N/A
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        Brand voice cho Hùng AAI cần reflect: chuyên nghiệp nhưng gần gũi, trustworthy
+        trong lĩnh vực tài chính, có sự kết hợp giữa technical authority và accessible
+        education. Tiếng Việt + English code-switching cho trading terms.
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng brand-voice framework cho Hùng AAI:
+      (1) Brand Voice Matrix: 4 dimensions (Formal ↔ Casual, Technical ↔ Accessible,
+          Serious ↔ Witty, Authoritative ↔ Humble)
+      (2) Voice attributes: "Chuyên gia đáng tin cậy, người thầy tận tâm, trader thực chiến"
+      (3) Do/Don't list: từ vựng, tone, style cho từng kênh (YouTube ≠ Facebook ≠ Email)
+      (4) Code-switching rules: khi nào dùng tiếng Anh (stop loss, take profit), khi nào
+          dùng tiếng Việt
+      (5) Persona description: "Hùng — trader chuyên nghiệp, mentor MQL5, founder AAI"
+      (6) Reference từ marketingskills/copy-editing Sweep 2 (Voice and Tone)
+    dependencies: [positioning, vietnam-market-localization]
+    shared_with: [AlexHormozi]
+
+  - skill_id: social-content
+    priority: MUST
+    category: CONTENT
+    layer: Production (Layer 3)
+
+    candidates:
+      - source: coreyhaines31/marketingskills/skills/social
+        url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/social
+        type: Agent Skill (SKILL.md + references + evals)
+        license: MIT
+        version: "2.1.0"
+        quality: HIGH
+        description: >
+          Comprehensive social media skill: content pillars framework, platform-specific
+          strategies (LinkedIn, Twitter/X, Instagram, TikTok, Facebook), short-form video,
+          social listening, engagement triage. Có references/platforms.md và
+          references/platform-limits.md.
+
+    evaluation:
+      license_verdict: PASS (MIT ✅)
+      security_scan: >
+        CLEAN — Markdown only, no executable code.
+      quality_assessment: >
+        HIGH — v2.1.0, covers all major platforms, content pillars framework,
+        engagement optimization, social listening. Platform-specific guidance
+        với character limits, hashtag strategies, posting frequencies.
+      gaps_vs_requirement: >
+        (1) Platform focus là US-centric (LinkedIn, Twitter/X). Cần thay bằng
+            Vietnam platforms: Facebook (chính), Zalo, TikTok VN, YouTube, Threads
+        (2) Thiếu Vietnam cultural context: Tết content, local trends, meme culture VN
+        (3) Cần thêm trading/finance social content compliance
+        (4) Social listening cần tích hợp với Vietnam social listening tools
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Việt hóa platforms: Facebook Group/Page, Zalo OA, TikTok VN, YouTube community"
+      - "Thêm Vietnam content calendar: Tết, 30/4, 2/9, Black Friday VN"
+      - "Thêm trading-specific content pillars: Market Analysis, Trade Setup, P&L Review, Education"
+      - "Tích hợp content-compliance để kiểm tra trước khi post"
+      - "Thêm engagement templates tiếng Việt"
+      - "Thêm Zalo broadcast strategy (khác email marketing)"
+    dependencies: [content-strategy, brand-voice]
+    import_source: coreyhaines31/marketingskills
+    import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+
+  - skill_id: short-video-scripting
+    priority: MUST
+    category: CONTENT
+    layer: Production (Layer 3)
+
+    candidates:
+      - source: coreyhaines31/marketingskills/skills/video
+        url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/video
+        type: Agent Skill (SKILL.md + references + evals)
+        license: MIT
+        version: "2.0.1"
+        quality: HIGH
+        description: >
+          Video production skill: AI generation (Veo, Sora, Runway, Kling, Seedance),
+          AI avatars (HeyGen, Synthesia), programmatic video (Hyperframes/Remotion).
+          Thiên về production tools, nhẹ về scripting/storytelling.
+
+      - source: coreyhaines31/marketingskills/skills/social (short-form video section)
+        url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/social
+        type: Agent Skill (partial — short-form video within social)
+        license: MIT
+        version: "2.1.0"
+        quality: HIGH
+        description: >
+          Social skill có section về short-form video: TikTok/Reels/Shorts,
+          video hooks, scripting templates, platform-specific durations.
+
+      - source: msitarzewski/agency-agents (marketing-short-video-editing-coach.md)
+        url: https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-short-video-editing-coach.md
+        type: Single-file agent
+        license: MIT
+        quality: MEDIUM
+        description: "Short video editing coach: focuses on editing/post-production, not scripting."
+
+    evaluation:
+      license_verdict: PASS (all MIT ✅)
+      security_scan: CLEAN
+      quality_assessment: >
+        marketingskills/video HIGH cho production tools, marketingskills/social MEDIUM-HIGH
+        cho short-form scripting. Cần merge 2 nguồn: lấy scripting framework từ social +
+        production guidance từ video.
+      gaps_vs_requirement: >
+        (1) Thiếu short-form video scripting framework riêng: hook structure,
+            storytelling arc cho 15-60s video
+        (2) Cần template cho trading content: chart analysis video, P&L reveal,
+            trade setup breakdown, educational shorts
+        (3) Cần Việt hóa: subtitle style, caption placement, Vietnamese hooks
+        (4) Cần tích hợp với Higgsfield AI video tools nếu dùng
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Merge scripting từ marketingskills/social (short-form video section)"
+      - "Merge production từ marketingskills/video (AI tools guidance)"
+      - "Thêm short-form video script templates: Hook → Context → Value → CTA"
+      - "Thêm trading-specific templates: Chart Breakdown (60s), P&L Reveal (30s),
+         Trade Setup Analysis (90s), Quick Tip (15s)"
+      - "Việt hóa: Vietnamese hooks mạnh, subtitle best practices cho TikTok VN"
+      - "Thêm platform-specific durations: TikTok (15-60s), YouTube Shorts (60s),
+         Facebook Reels (30-90s)"
+    dependencies: [content-strategy, brand-voice, social-content]
+    import_source: coreyhaines31/marketingskills (video + social)
+    import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+
+  - skill_id: email-content
+    priority: MUST
+    category: CONTENT
+    layer: Production (Layer 3)
+
+    candidates:
+      - source: coreyhaines31/marketingskills/skills/emails
+        url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails
+        type: Agent Skill (SKILL.md + references + evals)
+        license: MIT
+        version: "2.0.0"
+        quality: HIGH
+        description: >
+          Email sequence design skill: welcome sequence, nurture, re-engagement,
+          post-purchase, lifecycle emails. Covers core principles (one email one job,
+          value before ask), sequence architecture, segmentation guidance.
+
+      - source: msitarzewski/agency-agents (marketing-email-strategist.md)
+        url: https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-email-strategist.md
+        type: Single-file agent
+        license: MIT
+        quality: MEDIUM-HIGH
+        description: >
+          Email strategist với segmentation architecture, lifecycle design,
+          ESP integration (Brevo, Mailchimp, ActiveCampaign), compliance (GDPR/CAN-SPAM),
+          post-Apple MPP measurement.
+
+    evaluation:
+      license_verdict: PASS (MIT ✅)
+      security_scan: CLEAN
+      quality_assessment: >
+        marketingskills/emails HIGH — sequence design focused, clean principles.
+        agency-agents/email-strategist MEDIUM-HIGH — operational detail tốt về ESP,
+        segmentation, deliverability. Bổ sung tốt cho nhau.
+      gaps_vs_requirement: >
+        (1) Email content writing cụ thể (subject lines, body copy, CTAs) chưa đủ chi tiết
+        (2) Cần direct-response email frameworks (soap opera sequence, indoctrination)
+        (3) Thiếu Vietnam context: email platforms (Brevo/Mailchimp), open rate benchmarks VN
+        (4) Cần tích hợp với CRM (EspoCRM) cho behavior-triggered emails
+        (5) Cần compliance checklist cho email marketing tại VN
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Thêm email copywriting section: subject line formulas, body templates, CTA patterns"
+      - "Thêm direct-response email sequences: Soap Opera Sequence, Indoctrination Series"
+      - "Merge deliverability best practices từ agency-agents/email-strategist"
+      - "Việt hóa: Vietnamese email templates, VN open rate benchmarks, VN spam triggers"
+      - "Tích hợp EspoCRM integration notes cho behavior-triggered emails"
+      - "Thêm Vietnam email compliance (Luật Quảng Cáo, Nghị định 91/2020/NĐ-CP)"
+    dependencies: [content-strategy, direct-response-copywriting, brand-voice]
+    import_source: coreyhaines31/marketingskills
+    import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+
+  - skill_id: content-repurposing
+    priority: MUST
+    category: CONTENT
+    layer: Production (Layer 3)
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Không có standalone agent skill cho content repurposing. marketingskills/social
+        có đề cập repurposing nhưng chỉ là sub-section. Cần BUILD logic core + CUSTOMIZE
+        từ các skill liên quan.
+      notes: >
+        Content repurposing là skill quan trọng cho ThaoTran: biến 1 long-form content
+        (YouTube video, blog post) thành multiple short-form assets (TikTok clips,
+        Facebook posts, email snippets, Twitter threads).
+
+    evaluation:
+      license: N/A (build từ đầu, reference từ social skill)
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        Repurposing workflow cần phù hợp với hệ sinh thái nội dung VN:
+        YouTube → TikTok clips → Facebook posts → Zalo broadcast → Email newsletter.
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Xây dựng repurposing workflow matrix: Source Content → Target Formats"
+      - "Template: 1 YouTube video → 5 TikTok clips + 3 Facebook posts + 1 email + 1 blog"
+      - "Thêm AI-assisted repurposing: dùng Claude extract key moments từ transcript"
+      - "Tích hợp video skill cho clip extraction timing"
+      - "Việt hóa: repurposing workflow cho VN platforms (Facebook, Zalo, TikTok VN)"
+      - "Thêm quality gate: mỗi repurposed content phải qua brand-voice + compliance check"
+    dependencies: [social-content, short-video-scripting, email-content, brand-voice]
+    import_source: "BUILD logic core — reference marketingskills/social repurposing section"
+    import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+
+  - skill_id: lead-magnet-production
+    priority: MUST
+    category: CONTENT
+    layer: Production (Layer 3)
+
+    candidates:
+      - source: coreyhaines31/marketingskills/skills/lead-magnets
+        url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/lead-magnets
+        type: Agent Skill (SKILL.md + references + evals)
+        license: MIT
+        version: "2.0.0"
+        quality: HIGH
+        description: >
+          Lead magnet strategy skill: specific problem focus, buyer stage matching,
+          high perceived value, natural path to product. Covers formats (checklist,
+          template, calculator, swipe file, mini-course, webinar).
+
+    evaluation:
+      license_verdict: PASS (MIT ✅)
+      security_scan: CLEAN
+      quality_assessment: >
+        HIGH — strategy-first approach, clear principles, format selection guide.
+        Tốt cho planning lead magnet, nhưng thiếu production detail.
+      gaps_vs_requirement: >
+        (1) Thiếu production execution detail: thiết kế, viết, build, distribute
+        (2) Cần kết hợp với hormozi-lead-magnet philosophy (give best stuff free)
+        (3) Cần Vietnam-specific formats: Zalo group, Facebook group, mini-course video
+        (4) Thiếu trading-specific lead magnet ideation (indicator, EA, template, checklist)
+        (5) Cần integration với CRM (EspoCRM) cho delivery automation
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Thêm production workflows: từ idea → outline → draft → design → publish → deliver"
+      - "Tích hợp hormozi-lead-magnet philosophy: value-first, give away the best"
+      - "Thêm trading-specific lead magnet templates: Free MQL5 Indicator, Trading Plan
+         Template, Risk Calculator Spreadsheet, Backtest Report Template"
+      - "Việt hóa: Vietnam-friendly formats (video > PDF), Zalo delivery automation"
+      - "Thêm EspoCRM integration notes: form capture → CRM → automated delivery"
+      - "Thêm measurement: conversion rate tracking, lead quality scoring"
+    dependencies: [hormozi-lead-magnet, content-strategy, direct-response-copywriting]
+    import_source: coreyhaines31/marketingskills
+    import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+
+  - skill_id: content-compliance
+    priority: MUST
+    category: CONTENT
+    layer: Foundation (Layer 0 — cross-cutting)
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Không có agent skill cho content compliance. Có các regulatory references
+        (GDPR, CAN-SPAM, FTC guidelines) nhưng không packaged thành skill.
+      notes: >
+        Đây là skill MỚI HOÀN TOÀN, rất quan trọng cho thị trường tài chính Việt Nam.
+        Cần xây dựng compliance checklist cho: quảng cáo tài chính, trading content,
+        email marketing, social media content. Vietnam regulations: Luật Quảng Cáo 2012,
+        Nghị định 181/2013/NĐ-CP, Thông tư 08/2022/TT-NHNN (fintech).
+
+    evaluation:
+      license: N/A
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        ĐÂY LÀ YÊU CẦU CỐT LÕI. Toàn bộ nội dung tài chính tại VN phải tuân thủ:
+        - Không hứa lợi nhuận cụ thể
+        - Không dùng superlative vô căn cứ ("tốt nhất", "số 1")
+        - Có disclaimer rủi ro cho trading content
+        - Tuân thủ Luật Quảng Cáo, Luật Bảo vệ Người tiêu dùng
+        - Quy định về khuyến mại (Nghị định 81/2018/NĐ-CP)
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng compliance framework toàn diện cho content marketing tại VN:
+      (1) Compliance Checklist: danh sách kiểm tra cho từng loại content
+          - Trading content: bắt buộc disclaimer, không hứa lợi nhuận
+          - Quảng cáo: tuân thủ Luật Quảng Cáo 2012
+          - Email: opt-in, unsubscribe, Nghị định 91/2020/NĐ-CP
+          - Social media: quy định quảng cáo trên MXH
+      (2) Risk Categories: HIGH (trading P&L claims), MEDIUM (educational), LOW (brand)
+      (3) Review gates: level 1 (agent tự check), level 2 (human review required)
+      (4) Disclaimer templates tiếng Việt cho từng loại content
+      (5) Cập nhật regulatory changes: theo dõi thay đổi luật
+      (6) Integration: làm gate cho TẤT CẢ các content skill khác
+    dependencies: []
+    shared_with: [AlexHormozi, VyVy, NguyenNga]  # Cross-cutting cho cả team
+
+# =============================================================================
+# DEPENDENCY ORDER (for GD4 Implementation)
+# =============================================================================
+implementation_order:
+  phase_1_foundation:
+    - hormozi-value-equation     # Layer 0 — Nền tảng mọi Hormozi skill
+    - content-compliance          # Layer 0 — Cross-cutting gate
+  phase_2_strategy:
+    - brand-voice                 # Layer 1 — Cần trước mọi content production
+  phase_3_design:
+    - hormozi-lead-magnet        # Layer 2 — Phụ thuộc value-equation
+    - content-strategy            # Layer 2 — Phụ thuộc brand-voice
+  phase_4_production:
+    - direct-response-copywriting # Layer 3
+    - social-content              # Layer 3
+    - short-video-scripting       # Layer 3
+    - email-content               # Layer 3
+    - lead-magnet-production      # Layer 3
+    - content-repurposing         # Layer 3
+
+# =============================================================================
+# RISK ASSESSMENT
+# =============================================================================
+risk_assessment:
+  high_risk_skills:
+    - skill: content-compliance
+      risk: "Nếu thiếu → rủi ro pháp lý cao, đặc biệt với nội dung tài chính/trading"
+      mitigation: "Ưu tiên BUILD sớm nhất, làm gate cho mọi content skill khác"
+    - skill: brand-voice
+      risk: "Nếu thiếu → inconsistency across channels, mất brand trust"
+      mitigation: "BUILD sớm trong Phase 2, dùng làm foundation cho mọi production skill"
+
+  medium_risk_skills:
+    - skill: hormozi-lead-magnet
+      risk: "Nếu không có hormozi-specific approach → lead magnet không hiệu quả"
+      mitigation: "BUILD từ Hormozi framework, test với real audience trước khi scale"
+    - skill: content-repurposing
+      risk: "Nếu thiếu → content production bottleneck, không scale được"
+      mitigation: "CUSTOMIZE với workflow matrix rõ ràng, test 1 content → N outputs"
+
+  low_risk_skills:
+    - skill: content-strategy
+      risk: "Có candidate tốt, chỉ cần customize → low implementation risk"
+    - skill: direct-response-copywriting
+      risk: "Có candidate tốt + thêm frameworks → low risk"
+    - skill: social-content
+      risk: "Có candidate tốt, cần Việt hóa → low risk"
+    - skill: short-video-scripting
+      risk: "Có 2 nguồn merge → medium effort, low risk"
+    - skill: email-content
+      risk: "Có 2 nguồn bổ sung → low risk"
+    - skill: lead-magnet-production
+      risk: "Có candidate tốt + thêm production detail → low risk"
+
+# =============================================================================
+# CROSS-AGENT SKILL SHARING
+# =============================================================================
+shared_skills:
+  hormozi-value-equation:
+    owners: [AlexHormozi, ThaoTran]
+    priority_for_owner: MUST (AlexHormozi primary)
+    notes: "AlexHormozi builds (MUST), ThaoTran imports as dependency"
+
+  hormozi-lead-magnet:
+    owners: [AlexHormozi, ThaoTran]
+    priority_for_owner: MUST (cả hai)
+    notes: "AlexHormozi defines strategy, ThaoTran executes production"
+
+  content-compliance:
+    owners: [ThaoTran, VyVy, NguyenNga, AlexHormozi]
+    priority_for_owner: MUST (ThaoTran primary builder)
+    notes: "Cross-cutting skill — ThaoTran xây dựng, cả team dùng"
+
+# =============================================================================
+# FINAL VERDICT
+# =============================================================================
+final_verdict:
+  summary: >
+    Trong 11 MUST skills của ThaoTran:
+    - 4 BUILD: hormozi-value-equation, hormozi-lead-magnet, brand-voice, content-compliance
+    - 7 CUSTOMIZE: tất cả 7 content skills từ marketingskills (MIT, clean, high quality)
+    - 0 IMPORT_READY: mọi skill đều cần Việt hóa trước khi dùng
+    - 0 REJECT: không skill nào bị từ chối
+
+    Nguồn chính: coreyhaines31/marketingskills (MIT, ⭐33,859, 45+ skills)
+    Cung cấp 7/9 content skills với chất lượng HIGH (v2.x, clean, safe).
+
+    Thứ tự triển khai: Foundation (value-equation, compliance) → Strategy (brand-voice)
+    → Design (lead-magnet, content-strategy) → Production (7 skills còn lại).
+
+  estimated_effort:
+    BUILD: "4 skills × 2-3 giờ/skill = 8-12 giờ"
+    CUSTOMIZE: "7 skills × 1-1.5 giờ/skill = 7-10.5 giờ"
+    total: "15-22.5 giờ cho toàn bộ 11 skills"
+
+  recommendation: >
+    Bắt đầu GĐ4 với Phase 1 (compliance + value-equation) vì đây là 2 foundation
+    skills quan trọng nhất. compliance đặc biệt urgent vì ảnh hưởng legal risk.
+    Sau đó build brand-voice và song song customize các content skill từ marketingskills.

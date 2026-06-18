@@ -1,0 +1,15 @@
+services:
+  espocrm-mcp-minimal:
+    build: .
+    container_name: espocrm-mcp-minimal
+    restart: unless-stopped
+    env_file:
+      - /root/.hermes/espocrm-staging-api.env
+    environment:
+      ESPOCRM_BASE_URL: http://host.docker.internal:8082
+      MCP_AUDIT_LOG: /var/log/espocrm-mcp-minimal/audit.jsonl
+      MCP_RATE_LIMIT_PER_MINUTE: "100"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - /root/.hermes/logs/espocrm-mcp-minimal:/var/log/espocrm-mcp-minimal

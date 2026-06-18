@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-phuoc-espocrm-operations-20260618
+agent: NguyenPhuoc (CRMRevOps)
+skill: espocrm-operations
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  22/22 test cases. Tạo Lead từ Facebook Ads API, update stage Opportunity,
+  workflow automation, pipeline report, import CSV. Xử lý SĐT sai format, mass
+  update 200 leads. Health check disk >85%, backup fail, dedup merge.

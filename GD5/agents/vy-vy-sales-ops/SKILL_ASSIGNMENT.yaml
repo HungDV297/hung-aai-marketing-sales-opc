@@ -1,0 +1,12 @@
+agent: VyVy
+environment: development
+skills:
+- ethical-selling
+- lead-qualification
+- consultative-selling
+- hormozi-sales-framework
+- hormozi-value-equation
+- hormozi-offer-design
+total: 6
+source: GD4/skills/
+status: ASSIGNED

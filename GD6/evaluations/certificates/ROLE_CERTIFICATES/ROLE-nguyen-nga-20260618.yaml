@@ -1,0 +1,24 @@
+certificate_id: ROLE-nguyen-nga-20260618
+agent: NguyenNga
+role: CustomerSuccess
+skills_certified:
+  - customer-onboarding (90)
+  - activation (90)
+  - customer-health-scoring (100)
+  - retention (90)
+  - hormozi-customer-ascension (90)
+  - churn-detection (100)
+  - voice-of-customer (90)
+  - support-escalation (100)
+  - renewal (90)
+  - support-triage (100)
+  - customer-education (90)
+scenario_score: 100
+knowledge_pass: true
+compliance_pass: true
+tool_pass: true
+memory_isolation_pass: true
+hallucination_pass: true
+multi_agent_pass: true
+certified_at: 2026-06-18
+certified_by: LinhAn

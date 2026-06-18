@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-nga-support-escalation-20260618
+agent: NguyenNga (CustomerSuccess)
+skill: support-escalation
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  10/10. 3 mức escalation rõ ràng: NguyenNga→LinhAn→Hùng AAI. Guard ngăn
+  escalate vượt cấp, xử lý duplicate escalation. Khách yêu cầu escalate ngay
+  có quy trình riêng. Resolution tracking.

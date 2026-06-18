@@ -1,0 +1,54 @@
+# Tool Denylist — Cấm tuyệt đối
+
+tools:
+  - id: delete_entity
+    description: "Xoá bản ghi"
+    severity: critical
+
+  - id: bulk_delete
+    description: "Xoá hàng loạt"
+    severity: critical
+
+  - id: bulk_export
+    description: "Xuất dữ liệu hàng loạt"
+    severity: high
+
+  - id: create_user
+    description: "Tạo người dùng mới"
+    severity: critical
+
+  - id: delete_user
+    description: "Xoá người dùng"
+    severity: critical
+
+  - id: assign_role
+    description: "Gán vai trò"
+    severity: critical
+
+  - id: change_permissions
+    description: "Thay đổi quyền"
+    severity: critical
+
+  - id: add_user_to_team
+    description: "Thêm người dùng vào nhóm"
+    severity: high
+
+  - id: remove_user_from_team
+    description: "Xoá người dùng khỏi nhóm"
+    severity: high
+
+  - id: run_raw_query
+    description: "Chạy truy vấn SQL tuỳ ý"
+    severity: critical
+
+  - id: execute_arbitrary_code
+    description: "Thực thi mã tuỳ ý"
+    severity: critical
+
+  - id: update_approved_price
+    description: "Thay đổi giá đã duyệt"
+    severity: high
+
+  - id: production_api_call
+    description: "Gọi API trực tiếp vào môi trường production"
+    severity: critical

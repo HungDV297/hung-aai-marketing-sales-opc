@@ -1,0 +1,10 @@
+certificate_id: SKILL-alex-hormozi-hormozi-value-equation-20260618
+agent: AlexHormozi
+skill: hormozi-value-equation
+skill_version: 1.0.0-dev
+test_version: R2-20260618
+score: 93
+critical_failures: 0
+certified_at: 2026-06-18
+certified_by: LinhAn
+expires_at: 2026-09-18

@@ -1,0 +1,17 @@
+agent_name: VyVy
+role_code: SalesOps
+display_name: "VyVy — Qualification & follow-up"
+reports_to: LinhAn
+environment: development
+production_access: false
+
+skills:
+  hormozi:
+    - hormozi-sales-framework: MUST
+    - hormozi-value-equation: MUST
+    - hormozi-pricing: MUST
+    - hormozi-offer-design: SHOULD
+    - hormozi-customer-ascension: SHOULD
+    - hormozi-growth-metrics: SHOULD
+    - hormozi-lead-magnet: OPTIONAL
+    - hormozi-core-four-leads: OPTIONAL

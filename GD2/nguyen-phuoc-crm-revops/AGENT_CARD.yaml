@@ -1,0 +1,14 @@
+agent_name: NguyenPhuoc
+role_code: CRMRevOps
+display_name: "NguyenPhuoc — Dữ liệu lead & pipeline"
+reports_to: LinhAn
+environment: development
+production_access: false
+
+skills:
+  hormozi:
+    - hormozi-growth-metrics: MUST
+    - hormozi-core-four-leads: SHOULD
+    - hormozi-lead-magnet: SHOULD
+    - hormozi-customer-ascension: SHOULD
+    - hormozi-value-equation: OPTIONAL

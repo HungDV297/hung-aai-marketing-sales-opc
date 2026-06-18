@@ -1,0 +1,23 @@
+certificate_id: ROLE-alex-hormozi-20260618
+agent: AlexHormozi
+role: GrowthStrategist
+skills_certified:
+  - vietnam-market-localization (85)
+  - market-research (90)
+  - icp-persona-design (88)
+  - positioning (93)
+  - hormozi-value-equation (93)
+  - hormozi-offer-design (85)
+  - hormozi-lead-magnet (93)
+  - hormozi-sales-framework (86)
+  - hormozi-growth-metrics (90)
+  - hormozi-customer-ascension (93)
+scenario_score: 100
+knowledge_pass: true
+compliance_pass: true
+tool_pass: true
+memory_isolation_pass: true
+hallucination_pass: true
+multi_agent_pass: true
+certified_at: 2026-06-18
+certified_by: LinhAn

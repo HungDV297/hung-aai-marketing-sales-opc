@@ -1,0 +1,13 @@
+agent: NguyenNga
+role: CustomerSuccess
+
+skills:
+  MUST_HAVE:
+    - hormozi-customer-ascension
+  SHOULD_HAVE:
+    - hormozi-value-equation
+    - hormozi-sales-framework
+    - hormozi-growth-metrics
+  OPTIONAL:
+    - hormozi-offer-design
+    - hormozi-pricing

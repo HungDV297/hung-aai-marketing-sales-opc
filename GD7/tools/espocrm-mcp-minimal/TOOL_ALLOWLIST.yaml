@@ -1,0 +1,75 @@
+# Danh sách Tool Allowlist (17 tools)
+
+tools:
+  - id: crm_health_check
+    description: "Kiểm tra trạng thái kết nối CRM"
+    category: system
+
+  - id: crm_get_schema
+    description: "Lấy schema entities/fields"
+    category: system
+
+  - id: crm_get_pipeline
+    description: "Lấy pipeline hiện tại"
+    category: read
+
+  - id: crm_search_leads
+    description: "Tìm kiếm lead theo bộ lọc"
+    category: read
+
+  - id: crm_get_lead
+    description: "Xem chi tiết một lead"
+    category: read
+
+  - id: crm_create_test_lead
+    description: "Tạo lead mới (chỉ staging)"
+    category: write
+    staging_only: true
+
+  - id: crm_update_test_lead
+    description: "Cập nhật lead (chỉ staging)"
+    category: write
+    staging_only: true
+
+  - id: crm_add_lead_note
+    description: "Thêm ghi chú vào lead"
+    category: write
+
+  - id: crm_set_next_action
+    description: "Đặt hành động tiếp theo cho lead"
+    category: write
+
+  - id: crm_search_opportunities
+    description: "Tìm kiếm cơ hội"
+    category: read
+
+  - id: crm_get_opportunity
+    description: "Xem chi tiết cơ hội"
+    category: read
+
+  - id: crm_update_opportunity_stage_staging
+    description: "Cập nhật stage cơ hội (chỉ staging)"
+    category: write
+    staging_only: true
+
+  - id: crm_get_customer
+    description: "Xem chi tiết khách hàng"
+    category: read
+
+  - id: crm_update_onboarding_status_staging
+    description: "Cập nhật trạng thái onboarding (chỉ staging)"
+    category: write
+    staging_only: true
+
+  - id: crm_update_customer_health_staging
+    description: "Cập nhật điểm health khách hàng (chỉ staging)"
+    category: write
+    staging_only: true
+
+  - id: crm_get_pipeline_summary
+    description: "Tổng quan pipeline"
+    category: read
+
+  - id: crm_get_data_quality_summary
+    description: "Báo cáo chất lượng dữ liệu"
+    category: read

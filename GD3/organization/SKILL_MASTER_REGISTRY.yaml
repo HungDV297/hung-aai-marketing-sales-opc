@@ -1,0 +1,3805 @@
+meta:
+  title: SKILL MASTER REGISTRY — Phòng Marketing-Sales OPC
+  version: 1.0.1
+  date: '2026-06-18'
+  updated: 'Cập nhật theo chỉ đạo Hùng AAI: zaphod-black/EspoMCP → DEFERRED, thêm
+    build-espocrm-mcp-minimal'
+  gd_phase: GĐ3
+  total_skills: 63
+  classification_stats:
+    BUILD: 31
+    CUSTOMIZE: 32
+    IMPORT_READY: 0
+    REJECT: 0
+    DEFER: 0
+  deferred_candidates: 1
+skills:
+- skill_id: hormozi-offer-design
+  skill_name: Hormozi Offer Design — Grand Slam Offer Framework
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  classification: build_required
+  reason: 'Đây là framework độc quyền của Alex Hormozi từ sách $100M Offers. Không
+    có open-source implementation nào tồn tại. Cần xây dựng từ đầu: (1) Grand Slam
+    Offer canvas — xác định niche, problem, solution, offer (2) Bundle/unbundle logic
+    — tạo offer không thể từ chối (3) Value stacking — stacking bonuses, guarantees,
+    scarcity (4) Việt hóa toàn bộ template + ngôn ngữ (5) Tích hợp trading compliance
+    — offer không hứa lợi nhuận, không misleading
+
+    '
+  integration_effort: high
+  test_results: N/A — chưa build
+  build_requirements:
+  - source_material: $100M Offers by Alex Hormozi (2021)
+  - frameworks:
+    - Grand Slam Offer canvas (niche → problem → solution → offer)
+    - Demand testing methodology
+    - Pricing & value equation integration
+  - localization:
+    - Vietnamese market examples (TTCK, crypto, trading education)
+    - Vietnamese language templates
+    - Local regulatory compliance (UBCKNN, Ministry of Finance)
+  - compliance:
+    - No profit promises
+    - Risk disclaimers mandatory
+    - No misleading scarcity/urgency
+  agent_folder: alex-hormozi
+- skill_id: hormozi-value-equation
+  skill_name: Hormozi Value Equation — (Dream × Likelihood) / (Delay × Effort)
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  classification: build_required
+  reason: 'Công thức giá trị độc quyền: Value = (Dream Outcome × Perceived Likelihood
+    of Achievement) / (Time Delay × Effort & Sacrifice). Không có implementation sẵn.
+    Cần xây dựng: calculator tool, scoring rubric, optimization engine. Việt hóa:
+    thay đổi dream outcome examples cho trader Việt Nam.
+
+    '
+  integration_effort: medium
+  test_results: N/A — chưa build
+  build_requirements:
+  - source_material: $100M Offers by Alex Hormozi, Chapter on Value Equation
+  - components:
+    - Value equation calculator/spreadsheet
+    - Scoring rubric for each variable (1-10 scale)
+    - Optimization engine — suggest ways to increase numerator, decrease denominator
+    - Integration with offer-design skill
+  - localization:
+    - Vietnamese trader dream outcomes (financial freedom, passive income, etc.)
+    - Realistic likelihood scoring for VN market
+    - Time delay examples in VN context
+  - compliance:
+    - Likelihood scores must include risk disclaimers
+    - No guaranteed outcomes
+  agent_folder: alex-hormozi
+- skill_id: hormozi-lead-magnet
+  skill_name: Hormozi Lead Magnet — Give Away the Best Stuff for Free
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  classification: build_required
+  reason: 'Framework lead magnet từ $100M Leads. Nguyên tắc: cho đi nội dung giá trị
+    nhất để thu hút khách hàng lý tưởng. Không có candidate sẵn. Xây dựng: template
+    library, checklist đánh giá lead magnet, distribution plan.
+
+    '
+  integration_effort: medium
+  test_results: N/A — chưa build
+  build_requirements:
+  - source_material: $100M Leads by Alex Hormozi (2023)
+  - components:
+    - Lead magnet type selector (checklist, template, swipe file, mini-course, calculator)
+    - Lead magnet quality scorecard
+    - Distribution channel planner (social, email, paid ads, partnerships)
+    - Landing page template generator
+  - localization:
+    - All templates in Vietnamese
+    - VN-specific lead magnets (Trading checklist, Risk calculator, Market scanner
+      guide)
+    - Distribution channels: Zalo, Facebook groups, TikTok, Telegram
+  - compliance:
+    - Lead magnet content must include risk warnings
+    - No collection of sensitive financial data without consent
+    - GDPR/PDPL compliance for lead data
+  agent_folder: alex-hormozi
+- skill_id: hormozi-core-four-leads
+  skill_name: Hormozi Core Four — 4 Phương Pháp Tạo Lead Chính
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  classification: build_required
+  reason: 'Core Four framework từ $100M Leads: (1) Warm Outreach, (2) Cold Outreach,
+    (3) Content, (4) Paid Ads. Mỗi phương pháp có quy trình cụ thể. Không có implementation
+    sẵn. Xây dựng: playbook cho từng channel, tracking system.
+
+    '
+  integration_effort: high
+  test_results: N/A — chưa build
+  build_requirements:
+  - source_material: $100M Leads by Alex Hormozi, Core Four chapter
+  - components:
+    - Warm Outreach playbook (referral systems, existing customers, network)
+    - Cold Outreach playbook (email sequences, DM scripts, cold call scripts)
+    - Content playbook (organic social, SEO, YouTube, podcast)
+    - Paid Ads playbook (creative testing, audience targeting, budget allocation)
+    - Lead source tracking & attribution system
+  - localization:
+    - All scripts/templates in Vietnamese
+    - VN-specific channels: Zalo OA, Facebook, TikTok Shop, Google Ads VN
+    - Cultural adaptation of outreach approaches
+  - compliance:
+    - Cold outreach must comply with VN anti-spam laws
+    - Paid ads must comply with VN advertising regulations
+    - Trading promotion restrictions
+  agent_folder: alex-hormozi
+- skill_id: hormozi-sales-framework
+  skill_name: Hormozi Sales Framework — Close More Without Being Salesy
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  classification: build_required
+  reason: 'Hormozi sales methodology từ $100M Offers (closing section). Tập trung
+    vào value-first selling, objection handling, và consultative approach. Không có
+    candidate sẵn. Xây dựng: sales script library, objection handler, qualification
+    framework, closing techniques.
+
+    '
+  integration_effort: high
+  test_results: N/A — chưa build
+  build_requirements:
+  - source_material: $100M Offers, closing chapters; Hormozi YouTube content on sales
+  - components:
+    - Sales conversation framework (open → qualify → present → handle objections →
+      close)
+    - Objection handling library (price, timing, trust, need)
+    - Qualification scorecard (BANT/CHAMP adapted)
+    - Closing technique library (trial close, assumptive close, summary close)
+    - Sales script templates for different channels (call, DM, webinar, in-person)
+  - localization:
+    - All scripts in Vietnamese with natural Vietnamese conversation patterns
+    - VN-specific objections (market volatility, broker trust, regulation)
+    - Relationship-building approach for VN business culture
+  - compliance:
+    - No high-pressure tactics that violate consumer protection laws
+    - Full disclosure requirements for financial products
+    - Cooling-off period information
+  agent_folder: alex-hormozi
+- skill_id: hormozi-pricing
+  skill_name: Hormozi Pricing — Charge Based on Value, Not Cost
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  classification: build_required
+  reason: 'Hormozi pricing methodology: giá dựa trên giá trị khách hàng nhận được,
+    không dựa trên chi phí. Tích hợp với Value Equation. Không có candidate sẵn. Xây
+    dựng: pricing calculator, tier structure designer, value-based pricing model,
+    payment plan optimizer.
+
+    '
+  integration_effort: medium
+  test_results: N/A — chưa build
+  build_requirements:
+  - source_material: $100M Offers, pricing chapters
+  - components:
+    - Value-based pricing calculator (input value equation → output price range)
+    - Tier/packaging designer (good/better/best, feature differentiation)
+    - Payment plan optimizer (installment, subscription, one-time)
+    - Price anchoring & decoy strategy guide
+    - Competitor price analysis template
+  - localization:
+    - VND pricing with market-appropriate tiers
+    - Payment methods: bank transfer, MoMo, ZaloPay, VNPay
+    - Affordability analysis for VN market segments
+  - compliance:
+    - Transparent pricing — no hidden fees
+    - VAT compliance
+    - Refund policy requirements
+  agent_folder: alex-hormozi
+- skill_id: hormozi-customer-ascension
+  skill_name: Hormozi Customer Ascension — Value Ladder & Lifetime Value
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  classification: build_required
+  reason: 'Customer Value Ladder / Ascension Model: từ free lead magnet → low-ticket
+    → mid-ticket → high-ticket → continuity. Mục tiêu tối đa LTV. Không có candidate
+    sẵn. Xây dựng: ladder designer, upsell/cross-sell engine, churn prediction, LTV
+    calculator.
+
+    '
+  integration_effort: high
+  test_results: N/A — chưa build
+  build_requirements:
+  - source_material: $100M Offers, ascension model; Hormozi content on LTV
+  - components:
+    - Value ladder designer (free → low → mid → high → continuity)
+    - Product mapping to ladder stages
+    - Upsell/cross-sell recommendation engine
+    - Churn prediction & retention trigger system
+    - LTV calculator with cohort analysis
+    - Reactivation campaign templates
+  - localization:
+    - VN-appropriate ascension paths (free content → mini-course → mentorship → managed
+      accounts)
+    - Price points aligned with VN purchasing power
+    - VN payment preferences per tier
+  - compliance:
+    - Upsell must not misrepresent value
+    - Cancellation/refund process clarity
+    - Managed account/auto-trading disclosure requirements
+  agent_folder: alex-hormozi
+- skill_id: hormozi-growth-metrics
+  skill_name: Hormozi Growth Metrics — Track What Matters
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  classification: build_required
+  reason: 'Hormozi growth metrics framework: theo dõi các chỉ số tăng trưởng quan
+    trọng (CAC, LTV, churn, conversion rates per stage, velocity). Không có candidate
+    sẵn dưới dạng AI agent skill. Xây dựng: dashboard template, metric definitions,
+    alerting thresholds, cohort analysis tools.
+
+    '
+  integration_effort: medium
+  test_results: N/A — chưa build
+  build_requirements:
+  - source_material: Hormozi content on metrics; general growth metrics best practices
+  - components:
+    - KPI dashboard template (North Star metric + supporting metrics)
+    - Metric definitions & calculation formulas
+    - Funnel conversion tracking per stage
+    - CAC:LTV ratio calculator & benchmark
+    - Churn/retention cohort analysis
+    - Growth accounting framework (new, resurrected, churned, retained)
+    - Alerting thresholds & anomaly detection
+  - localization:
+    - VN industry benchmarks where available
+    - Local currency & market context
+    - Integration with VN payment/CRM systems
+  - compliance:
+    - Data privacy in metric collection
+    - Anonymization requirements
+    - No individual trader performance tracking without consent
+  agent_folder: alex-hormozi
+- skill_id: market-research
+  skill_name: Market Research — Phân Tích Thị Trường & Cơ Hội
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: STRATEGY
+  candidates:
+  - source: GitHub
+    url: https://github.com/arad1367/market-scope-ai
+    license: Apache-2.0
+    version: v0.1.0
+    security_score: 6
+    quality_score: 4
+    hermes_compat: low
+    notes: 'MarketScope AI — comprehensive market intelligence combining web search,
+      financial data, news, and insider transactions. Crypto-focused, small project
+      (⭐3). Too niche, not Vietnam-market ready. Can reference as architectural inspiration
+      only.
+
+      '
+  - source: Web — Known Framework
+    url: https://www.tamagucci.com/blog/market-research-framework
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'Generic market research frameworks (PESTLE, Porter''s Five Forces, SWOT,
+      TAM/SAM/SOM). Concept-level only — not code. Useful as methodology reference
+      for building the skill.
+
+      '
+  classification: build_required
+  reason: 'Không có candidate đủ mạnh để import hoặc customize. Market-scope-ai quá
+    nhỏ và crypto-specific. Cần BUILD skill từ đầu dựa trên market research methodology
+    chuẩn (PESTLE, TAM/SAM/SOM, trend analysis) + tích hợp web search tools + Việt
+    hóa (VN stock market, VN consumer trends, VN macro).
+
+    '
+  integration_effort: high
+  test_results: N/A — chưa build
+  build_requirements:
+  - methodology:
+    - PESTLE analysis (Political, Economic, Social, Tech, Legal, Environmental)
+    - Porter's Five Forces
+    - TAM/SAM/SOM sizing
+    - Trend analysis & signal detection
+  - data_sources:
+    - Web search (Google, industry reports)
+    - VN-specific: CafeF, Vietstock, VNExpress Kinh Doanh, General Statistics Office
+    - Global: Statista, Gartner, McKinsey reports (via web search)
+  - localization:
+    - VN macro indicators (GDP, inflation, interest rates, FDI)
+    - VN regulatory landscape (UBCKNN, SBV, MOF)
+    - VN consumer behavior data
+  - compliance:
+    - Data source attribution
+    - No insider trading implications
+    - Fact vs opinion distinction
+  agent_folder: alex-hormozi
+- skill_id: competitor-intelligence
+  skill_name: Competitor Intelligence — Phân Tích & Theo Dõi Đối Thủ
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: STRATEGY
+  candidates:
+  - source: GitHub
+    url: https://github.com/tchiahsu/product-lens
+    license: MIT
+    version: v0.1.0
+    security_score: 5
+    quality_score: 4
+    hermes_compat: low
+    notes: 'Product Lens — competitive intelligence tool analyzing pricing, hiring,
+      marketing, and sales pages. Very small project (⭐2). Too limited for our needs.
+      Architecture reference only.
+
+      '
+  - source: GitHub
+    url: https://github.com/azizaeffendi/competitor-intelligence-tool
+    license: MIT
+    version: v0.0.1
+    security_score: 3
+    quality_score: 2
+    hermes_compat: very_low
+    notes: 'Automated competitor intelligence tool — scrape rankings, track ads, monitor
+      social presence. Star count 0, very immature. Not production ready. Security
+      concern: scraping without rate limiting.
+
+      '
+  - source: Web — Known Framework
+    url: https://crayon.co/competitive-intelligence-framework
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'Crayon competitive intelligence framework — industry standard methodology.
+      Battlecard templates, win/loss analysis, feature comparison matrices. Methodology
+      reference only.
+
+      '
+  classification: customize_required
+  reason: 'Có candidate GitHub nhưng quá yếu/immature để import trực tiếp. CUSTOMIZE
+    approach: lấy methodology từ các framework CI chuyên nghiệp (Crayon, Klue), dùng
+    web search tools để thu thập data, xây dựng template battlecard, feature comparison
+    matrix. Việt hóa cho đối thủ trong ngành trading/finance VN.
+
+    '
+  integration_effort: medium
+  test_results: N/A — chưa implement
+  customize_requirements:
+  - base_methodology: Crayon/Klue CI framework
+  - custom_components:
+    - Competitor discovery (web search, industry reports, App Store/CH Play)
+    - Feature comparison matrix
+    - Pricing comparison tracker
+    - Marketing message/swipe file analysis
+    - SWOT per competitor
+    - Battlecard generator (template-based)
+  - localization:
+    - VN competitors: VPS, SSI, HSC, TCBS, VCBS, DNSE, Entrade X, Finhay, Infina
+    - Crypto: Binance, OKX, Bybit, BingX, Remitano, ONUS
+    - Education: AzFin, Đầu Tư Là Gì, Cophieu68, FireAnt
+  - compliance:
+    - No illegal scraping
+    - Respect robots.txt
+    - Rate limiting on competitor analysis
+    - No libel/false claims about competitors
+  agent_folder: alex-hormozi
+- skill_id: icp-persona-design
+  skill_name: ICP & Persona Design — Thiết Kế Chân Dung Khách Hàng Lý Tưởng
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: STRATEGY
+  candidates:
+  - source: Web — Known Framework
+    url: https://www.hubspot.com/make-my-persona
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'HubSpot Make My Persona — interactive persona builder. Methodology reference
+      for persona components (demographics, goals, challenges, objections, role, narrative).
+      Not importable as code.
+
+      '
+  - source: Web — Known Framework
+    url: https://www.alexanderjarvis.com/ideal-customer-profile
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'ICP framework — B2B-focused ICP design methodology covering firmographics,
+      technographics, behavioral signals, and intent data. Methodology reference.
+
+      '
+  classification: build_required
+  reason: 'ICP/Persona design là skill thiên về methodology, không có code candidate.
+    Các tool như HubSpot Make My Persona là SaaS closed-source. BUILD từ đầu dựa trên
+    best practices: Jobs-to-be-Done framework, empathy mapping, demographic + psychographic
+    profiling. Việt hóa: persona cho trader VN (retail trader, newbie, pro trader,
+    investor).
+
+    '
+  integration_effort: medium
+  test_results: N/A — chưa build
+  build_requirements:
+  - methodology:
+    - Jobs-to-be-Done (JTBD) framework
+    - Empathy map canvas
+    - Demographic + psychographic profiling
+    - Pain point & aspiration mapping
+    - Buying behavior & decision journey
+  - personas_vn:
+    - Anh Tài — Retail Trader mới (25-35t, văn phòng, vốn 50-200tr, học TA căn bản)
+    - Chị Hương — NĐT dài hạn (30-45t, có tiền nhàn rỗi, thích cổ tức, không muốn
+      rủi ro)
+    - Bạn Khánh — Crypto Trader (20-30t, risk-tolerant, làm freelance, thích airdrop)
+    - Chú Minh — Day Trader chuyên nghiệp (35-50t, full-time, vốn >1 tỷ, cần edge)
+  - compliance:
+    - Persona không dựa trên dữ liệu cá nhân thực
+    - Research-based, không stereotype
+    - GDPR/PDPL compliance nếu thu thập data thực
+  agent_folder: alex-hormozi
+- skill_id: positioning
+  skill_name: Positioning Strategy — Định Vị Thương Hiệu & Sản Phẩm
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: STRATEGY
+  candidates:
+  - source: Web — Known Framework
+    url: https://aprildunford.com/books/obviously-awesome/
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'April Dunford''s Obviously Awesome positioning framework: 5-component
+      positioning (competitive alternatives, unique attributes, value, target customers,
+      market category). Industry standard. Book-based, no code implementation.
+
+      '
+  - source: Web — Known Framework
+    url: https://www.positioningcanvas.com/
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'Positioning Canvas tool (Al Ries & Jack Trout methodology). Visual positioning
+      map. Methodology reference only.
+
+      '
+  classification: build_required
+  reason: 'Positioning là skill thuần methodology — không có code candidate. BUILD
+    từ đầu dựa trên April Dunford''s positioning framework + Ries & Trout positioning
+    principles. Tích hợp chặt với offer-design (Hormozi). Việt hóa: positioning cho
+    thương hiệu trading/finance tại VN.
+
+    '
+  integration_effort: medium
+  test_results: N/A — chưa build
+  build_requirements:
+  - methodology:
+    - April Dunford's 5-component positioning
+    - Positioning canvas (Ries & Trout)
+    - Competitive alternatives mapping
+    - Unique value articulation
+    - Market category selection (create, redefine, or join)
+    - Positioning statement generator
+  - integration:
+    - Tight coupling with hormozi-offer-design
+    - Differentiation from competitor-intelligence findings
+    - ICP alignment check
+  - localization:
+    - VN market category landscape
+    - VN consumer perception mapping
+    - VN competitive positioning examples
+  - compliance:
+    - No false/misleading claims
+    - No competitor disparagement
+    - Regulatory positioning compliance (financial services)
+  agent_folder: alex-hormozi
+- skill_id: customer-journey
+  skill_name: Customer Journey Mapping — Bản Đồ Hành Trình Khách Hàng
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: STRATEGY
+  candidates:
+  - source: GitHub
+    url: https://github.com/search?q=customer+journey+map+generator
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'No mature open-source customer journey mapping tools found on GitHub.
+      Most implementations are SaaS (Miro, Lucidchart, UXPressia, Smaply). No importable
+      AI agent skill exists.
+
+      '
+  - source: Web — Known Framework
+    url: https://www.nngroup.com/articles/customer-journey-mapping/
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'NNGroup customer journey mapping methodology — industry standard. Five
+      stages (awareness, consideration, purchase, retention, advocacy). Touchpoint
+      analysis, emotion mapping, pain point identification. Methodology reference.
+
+      '
+  classification: build_required
+  reason: 'Không có open-source candidate. Các tool journey mapping đều là SaaS (Miro,
+    Smaply, UXPressia). BUILD từ đầu: journey map template, touchpoint analyzer, emotion
+    curve mapper, pain point & opportunity identifier. Tích hợp với Hormozi customer
+    ascension model.
+
+    '
+  integration_effort: medium
+  test_results: N/A — chưa build
+  build_requirements:
+  - methodology:
+    - NNGroup 5-stage journey framework
+    - Touchpoint inventory & analysis
+    - Emotion curve mapping
+    - Pain point & friction identifier
+    - Opportunity & moment-of-truth identifier
+    - Service blueprint integration
+  - integration:
+    - Hook into hormozi-customer-ascension (journey stages → ladder stages)
+    - Feed into funnel-pipeline-design
+    - ICP persona overlay on journey
+  - localization:
+    - VN customer journey examples (discover via Facebook → join Zalo group → attend
+      webinar → buy course)
+    - VN-specific touchpoints (Zalo OA, TikTok Shop, Shopee)
+    - VN payment & delivery friction points
+  - compliance:
+    - Journey maps based on research, not user tracking without consent
+    - Privacy-compliant touchpoint analysis
+  agent_folder: alex-hormozi
+- skill_id: funnel-pipeline-design
+  skill_name: Funnel & Pipeline Design — Thiết Kế Phễu Bán Hàng
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: STRATEGY
+  candidates:
+  - source: GitHub
+    url: https://github.com/search?q=sales+funnel+builder+open+source
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'No mature open-source funnel builders. Most are SaaS (ClickFunnels, Systeme.io,
+      GoHighLevel, Kartra). A few small projects exist but are immature (⭐0-5, no
+      maintenance). Not importable.
+
+      '
+  - source: Web — Known Framework
+    url: https://www.growthmachine.com/marketing-funnel-framework
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'Growth Machine funnel framework — TOFU/MOFU/BOFU structure with specific
+      tactics per stage. Methodology reference.
+
+      '
+  classification: build_required
+  reason: 'Không có open-source funnel builder đủ mạnh. Tất cả đều là SaaS đóng. BUILD
+    từ đầu: funnel template library (lead gen, webinar, product launch, tripwire,
+    application), stage definitions, conversion rate benchmarks, bottleneck analyzer.
+    Tích hợp với Hormozi Core Four + Customer Ascension.
+
+    '
+  integration_effort: high
+  test_results: N/A — chưa build
+  build_requirements:
+  - methodology:
+    - TOFU/MOFU/BOFU funnel structure
+    - Funnel type templates:
+      - Lead gen funnel (lead magnet → thank you → nurture → offer)
+      - Webinar funnel (registration → show-up → replay → offer)
+      - Product launch funnel (pre-launch → launch → cart close)
+      - Tripwire funnel (lead magnet → low-ticket → upsell)
+      - Application funnel (qualify → interview → enroll)
+    - Conversion rate benchmark per stage
+    - Bottleneck identification & optimization
+  - integration:
+    - Tight coupling with hormozi-core-four-leads (lead sources)
+    - Tight coupling with hormozi-customer-ascension (pipeline → ladder)
+    - Feed lead data to hormozi-growth-metrics
+  - localization:
+    - VN conversion benchmarks (lower than US/EU)
+    - VN funnel platforms: landing page (LadiPage, Haravan), email (Mailchimp, GetResponse
+        VN)
+    - VN payment gateway integration
+  - compliance:
+    - No fake scarcity
+    - Clear opt-in requirements
+    - Privacy-compliant tracking
+  agent_folder: alex-hormozi
+- skill_id: campaign-planning
+  skill_name: Campaign Planning — Lập Kế Hoạch Chiến Dịch Marketing
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: STRATEGY
+  candidates:
+  - source: GitHub
+    url: https://github.com/search?q=marketing+campaign+planner+tool
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'No mature campaign planning tools on GitHub. Some content calendar tools
+      exist (⭐1-10) but are basic. Not importable as AI agent skill.
+
+      '
+  - source: Web — Known Framework
+    url: https://coschedule.com/marketing-strategy
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'CoSchedule marketing strategy framework — campaign brief template, content
+      calendar, asset management. SaaS product, methodology reference only.
+
+      '
+  classification: build_required
+  reason: 'Không có candidate đủ mạnh. BUILD từ đầu: campaign brief template, content
+    calendar planner, budget allocator, channel mix optimizer, campaign performance
+    scorecard. Tích hợp với Hormozi Growth Metrics.
+
+    '
+  integration_effort: medium
+  test_results: N/A — chưa build
+  build_requirements:
+  - methodology:
+    - Campaign brief template (objective, audience, message, channels, budget, timeline,
+      KPIs)
+    - Content calendar planner (30/60/90 day views)
+    - Budget allocation optimizer
+    - Channel mix recommendation engine
+    - Campaign performance scorecard (ROAS, CAC, Conversion, Engagement)
+    - Pre/post campaign audit checklist
+  - integration:
+    - Hook into hormozi-growth-metrics for KPI tracking
+    - Hook into hormozi-core-four-leads for channel planning
+    - Output to funnel-pipeline-design for execution
+  - localization:
+    - VN marketing calendar (Tết, 30/4, 2/9, Black Friday, 12/12, etc.)
+    - VN channel priorities: Facebook/Instagram → TikTok → Zalo → YouTube → Google
+    - VN budget benchmarks
+  - compliance:
+    - Ad content compliance (no false claims)
+    - Promotional campaign registration requirements (if applicable)
+    - Budget tracking & financial controls
+  agent_folder: alex-hormozi
+- skill_id: growth-experiment
+  skill_name: Growth Experiment — Thiết Kế & Chạy Thí Nghiệm Tăng Trưởng
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: STRATEGY
+  candidates:
+  - source: GitHub
+    url: https://github.com/growthbook/growthbook
+    license: MIT
+    version: v3.x
+    security_score: 7
+    quality_score: 8
+    hermes_compat: medium
+    notes: 'GrowthBook — open-source feature flagging & experimentation platform (⭐7k+,
+      MIT license). Strong candidate for A/B testing infrastructure. Well-maintained,
+      good docs, active community. However, it''s a full platform (requires deployment),
+      not a lightweight AI agent skill. Could be used as backend for experiment tracking.
+
+      '
+  - source: GitHub
+    url: https://github.com/assume-breach/Home-Grown-Red-Team
+    license: MIT
+    version: N/A
+    security_score: 0
+    quality_score: 0
+    hermes_compat: N/A
+    notes: 'Irrelevant — red team security tool, not growth experiment. False positive
+      in search.
+
+      '
+  classification: customize_required
+  reason: 'GrowthBook là candidate mạnh nhất trong toàn bộ audit — MIT license, ⭐7k+,
+    mature. Có thể CUSTOMIZE: dùng GrowthBook làm experiment tracking backend, xây
+    dựng AI agent skill layer bên trên để thiết kế experiment, phân tích kết quả,
+    và recommend next actions. Không import trực tiếp toàn bộ platform — chỉ integrate
+    qua API.
+
+    '
+  integration_effort: high
+  test_results: N/A — chưa implement
+  customize_requirements:
+  - base_tool: GrowthBook (MIT, ⭐7k+, open-source experimentation platform)
+  - integration_layer:
+    - GrowthBook API integration (create experiment, track metrics, read results)
+    - Experiment design wizard (hypothesis → variables → success metrics → sample
+      size)
+    - ICE scoring framework (Impact, Confidence, Ease) for experiment prioritization
+    - Statistical significance calculator
+    - Experiment results analyzer & recommendation engine
+  - localization:
+    - VN experiment types: ad creative test, landing page test, email subject test,
+        pricing test
+    - VN sample size considerations
+    - VN tracking limitations (cookie consent, iOS 14+)
+  - compliance:
+    - User consent for experimentation
+    - No misleading A/B tests
+    - Statistical honesty (no p-hacking, proper sample sizes)
+    - Privacy-compliant tracking
+  agent_folder: alex-hormozi
+- skill_id: vietnam-market-localization
+  skill_name: Vietnam Market Localization — Việt Hóa Chiến Lược Tăng Trưởng
+  agent: AlexHormozi (GrowthStrategist)
+  requirement_level: MUST
+  category: STRATEGY
+  candidates:
+  - source: Web — Known Resource
+    url: https://www.gso.gov.vn/
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'Tổng cục Thống kê Việt Nam — official source for VN demographic, economic,
+      and social data. Not a skill, but critical data source.
+
+      '
+  - source: Web — Known Resource
+    url: https://vcci.com.vn/
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'VCCI — Vietnam Chamber of Commerce and Industry. Market reports, business
+      environment data. Data source for localization.
+
+      '
+  - source: Web — Known Resource
+    url: https://www.similarweb.com/top-websites/viet-nam/
+    license: N/A
+    version: N/A
+    security_score: N/A
+    quality_score: N/A
+    hermes_compat: N/A
+    notes: 'SimilarWeb — top websites & apps in Vietnam. Competitive traffic data.
+      SaaS product, data source only.
+
+      '
+  classification: build_required
+  reason: 'Đây là skill totally unique cho thị trường Việt Nam. Không có candidate
+    quốc tế nào. BUILD từ đầu: VN market database (demographics, consumer behavior,
+    regulatory, cultural norms), localization checklist cho mọi skill khác, VN marketing
+    channel guide, VN compliance rulebook. Skill này là cross-cutting concern — tất
+    cả skill khác phải tham chiếu.
+
+    '
+  integration_effort: high
+  test_results: N/A — chưa build
+  build_requirements:
+  - data_sources:
+    - GSO (Tổng cục Thống kê) — population, GDP, CPI, household income
+    - VCCI — business environment, market entry guides
+    - We Are Social / DataReportal — digital Vietnam stats
+    - Decision Lab — VN consumer insights
+    - Q&Me — VN market research
+    - Adsota — VN digital advertising report
+  - components:
+    - VN market demographics database (age, income, region, urbanization)
+    - VN consumer behavior profile (online habits, payment preferences, trust factors)
+    - VN regulatory framework (advertising law, consumer protection, financial promotion)
+    - VN marketing channel playbook (Facebook, Zalo, TikTok, YouTube, Google, Shopee)
+    - VN cultural calendar & campaign timing guide
+    - VN localization checklist (language, imagery, color psychology, numbers)
+    - Cross-reference index for all other skills (how to localize each)
+  - compliance:
+    - UBCKNN regulations on financial advertising
+    - Ministry of Information & Communications advertising rules
+    - Consumer protection law (Luật Bảo vệ Quyền lợi Người tiêu dùng)
+    - Data privacy (Nghị định 13/2023/NĐ-CP)
+    - No false/exaggerated financial claims
+  agent_folder: alex-hormozi
+- skill_id: hormozi-value-equation
+  priority: MUST
+  category: HORMOZI
+  layer: Foundation (Layer 0)
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: Chỉ có tài liệu sách/khóa học Hormozi (trả phí), không có open-source
+      agent skill
+    notes: 'Hormozi Value Equation = (Dream Outcome × Perceived Likelihood of Achievement)
+      / (Time Delay × Effort & Sacrifice). Đây là framework độc quyền của Alex Hormozi,
+      không có GitHub candidate. AlexHormozi agent cũng cần skill này (MUST shared).
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A (không import code bên ngoài)
+    quality: N/A
+    vietnam_adaptation: 'Cần bổ sung context thị trường Việt Nam: mức độ sẵn sàng
+      chi trả, tâm lý khách hàng Việt trong lĩnh vực trading/fintech, rào cản ngôn
+      ngữ.
+
+      '
+  classification: BUILD
+  build_notes: 'Xây dựng từ Hormozi framework gốc ($100M Offers). Cấu trúc SKILL.md
+    gồm: (1) Giải thích 4 biến của value equation (2) Cách áp dụng cho sản phẩm trading
+    (MQL5 course, OPC Challenge) (3) Công thức tính toán định lượng (4) Ví dụ thực
+    tế cho từng biến trong ngữ cảnh Hùng AAI (5) Reference đến các Hormozi skill khác
+    (offer-design, pricing)
+
+    '
+  dependencies: []
+  shared_with:
+  - AlexHormozi
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: hormozi-lead-magnet
+  priority: MUST
+  category: HORMOZI
+  layer: Design (Layer 2)
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: Tồn tại marketingskills/lead-magnets nhưng là lead-magnet chung,
+      không Hormozi-specific
+    notes: 'Hormozi Lead Magnet là khái niệm đặc thù: free value delivery trước khi
+      pitch paid offer. Khác với lead-magnet truyền thống (ebook/checklist), Hormozi
+      nhấn mạnh "give away the best stuff for free" + "value-first" approach.
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: 'Lead magnet cần phù hợp văn hóa Việt: Zalo group, Facebook
+      group, video YouTube miễn phí thay vì PDF ebook (người Việt ít đọc tài liệu
+      dài).
+
+      '
+  classification: BUILD
+  build_notes: 'Xây dựng dựa trên Hormozi "$100M Leads". Cấu trúc: (1) Nguyên tắc
+    "Give away the best stuff for free" (2) 4 loại lead magnet theo Hormozi (Core
+    Four Leads framework) (3) Cách thiết kế lead magnet "không thể từ chối" cho trading
+    audience (4) Ví dụ: Free MQL5 indicator, Free trading plan template, Free backtest
+    report (5) Kết hợp với content-strategy và lead-magnet-production
+
+    '
+  dependencies:
+  - hormozi-value-equation
+  shared_with:
+  - AlexHormozi
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: content-strategy
+  priority: MUST
+  category: CONTENT
+  layer: Design (Layer 2)
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/content-strategy
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy
+    type: Agent Skill (SKILL.md + references + evals)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    description: 'Content strategy skill covering searchable vs shareable content,
+      topic clusters, content pillars, editorial calendar, AI/LLM discovery optimization.
+      Well-structured với product-marketing context integration.
+
+      '
+  evaluation:
+    license_verdict: PASS (MIT ✅)
+    security_scan: 'CLEAN — SKILL.md + references markdown only. Không có script,
+      curl, exec. Không network call ngoài context reading. An toàn.
+
+      '
+    quality_assessment: 'HIGH — v2.0.0, structured with clear triggers, context gathering,
+      content types framework, searchable vs shareable decision tree. Có integration
+      với các skill khác (copywriting, seo-audit, social).
+
+      '
+    gaps_vs_requirement: "(1) Thiếu Vietnam-market context (nền tảng: Facebook, Zalo,\
+      \ YouTube, TikTok VN) (2) Thiếu trading/fintech content vertical knowledge (3)\
+      \ Content pillars cần customize cho Hùng AAI: trading education, market analysis,\n\
+      \    product updates, community stories\n(4) Cần thêm compliance check cho nội\
+      \ dung tài chính (Việt Nam)\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - 'Việt hóa: thay platform context (LinkedIn → Facebook/Zalo, Twitter/X → Threads/TikTok)'
+  - Thêm trading/fintech content pillar templates
+  - Tích hợp content-compliance làm gate trước khi publish
+  - Dịch các framework chính sang tiếng Việt (keep bilingual)
+  - Thêm content calendar template cho thị trường VN (Tết, lễ VN)
+  dependencies:
+  - brand-voice
+  - hormozi-lead-magnet
+  import_source: coreyhaines31/marketingskills
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: direct-response-copywriting
+  priority: MUST
+  category: CONTENT
+  layer: Production (Layer 3)
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/copywriting
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting
+    type: Agent Skill (SKILL.md + references + evals)
+    license: MIT
+    version: 2.0.1
+    quality: HIGH
+    description: 'Conversion copywriting skill: clarity over cleverness, benefits
+      over features, specificity over vagueness, customer language. Covers homepage,
+      landing pages, pricing pages, CTAs, value propositions.
+
+      '
+  - source: coreyhaines31/marketingskills/skills/copy-editing
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing
+    type: Agent Skill (supporting)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    description: '"Seven Sweeps" copy editing framework: clarity → voice → structure
+      → persuasion → conversion → specificity → polish. Excellent complementary skill.
+
+      '
+  evaluation:
+    license_verdict: PASS (MIT ✅)
+    security_scan: 'CLEAN — Pure markdown. No executable code, no network calls.
+
+      '
+    quality_assessment: 'HIGH — v2.0.1, comprehensive principles, quality checklist,
+      page type-specific guidance. The Seven Sweeps framework from copy-editing adds
+      systematic review.
+
+      '
+    gaps_vs_requirement: "(1) Tập trung vào web copy (landing pages) — cần mở rộng\
+      \ cho ad copy,\n    social media captions, video hooks, email subject lines\n\
+      (2) Thiếu direct-response specific frameworks (AIDA, PAS, BAB, 4Ps) (3) Cần\
+      \ Việt hóa: tone of voice, customer psychographics VN (4) Cần thêm trading/finance\
+      \ compliance language constraints\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - 'Thêm direct-response frameworks: AIDA, PAS (Problem-Agitate-Solve), BAB (Before-After-Bridge)'
+  - 'Mở rộng scope: ad copy, social captions, email subject lines, video hooks'
+  - 'Việt hóa: thay English copy mẫu bằng tiếng Việt, idiom VN'
+  - Tích hợp brand-voice để đảm bảo consistency
+  - Merge copy-editing (Seven Sweeps) làm sub-skill reference
+  - 'Thêm compliance gate: không hứa lợi nhuận, không dùng superlative sai'
+  dependencies:
+  - content-strategy
+  - brand-voice
+  import_source: coreyhaines31/marketingskills
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: brand-voice
+  priority: MUST
+  category: CONTENT
+  layer: Strategy (Layer 1)
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: anthropics/brand-guidelines (NO_LICENSE → REJECTED)
+    notes: 'Không tìm thấy candidate phù hợp. anthropics/brand-guidelines bị reject
+      vì NO_LICENSE và chỉ áp dụng cho Anthropic brand colors. Cần BUILD từ đầu.
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: 'Brand voice cho Hùng AAI cần reflect: chuyên nghiệp nhưng
+      gần gũi, trustworthy trong lĩnh vực tài chính, có sự kết hợp giữa technical
+      authority và accessible education. Tiếng Việt + English code-switching cho trading
+      terms.
+
+      '
+  classification: BUILD
+  build_notes: "Xây dựng brand-voice framework cho Hùng AAI: (1) Brand Voice Matrix:\
+    \ 4 dimensions (Formal ↔ Casual, Technical ↔ Accessible,\n    Serious ↔ Witty,\
+    \ Authoritative ↔ Humble)\n(2) Voice attributes: \"Chuyên gia đáng tin cậy, người\
+    \ thầy tận tâm, trader thực chiến\" (3) Do/Don't list: từ vựng, tone, style cho\
+    \ từng kênh (YouTube ≠ Facebook ≠ Email) (4) Code-switching rules: khi nào dùng\
+    \ tiếng Anh (stop loss, take profit), khi nào\n    dùng tiếng Việt\n(5) Persona\
+    \ description: \"Hùng — trader chuyên nghiệp, mentor MQL5, founder AAI\" (6) Reference\
+    \ từ marketingskills/copy-editing Sweep 2 (Voice and Tone)\n"
+  dependencies:
+  - positioning
+  - vietnam-market-localization
+  shared_with:
+  - AlexHormozi
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: social-content
+  priority: MUST
+  category: CONTENT
+  layer: Production (Layer 3)
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/social
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/social
+    type: Agent Skill (SKILL.md + references + evals)
+    license: MIT
+    version: 2.1.0
+    quality: HIGH
+    description: 'Comprehensive social media skill: content pillars framework, platform-specific
+      strategies (LinkedIn, Twitter/X, Instagram, TikTok, Facebook), short-form video,
+      social listening, engagement triage. Có references/platforms.md và references/platform-limits.md.
+
+      '
+  evaluation:
+    license_verdict: PASS (MIT ✅)
+    security_scan: 'CLEAN — Markdown only, no executable code.
+
+      '
+    quality_assessment: 'HIGH — v2.1.0, covers all major platforms, content pillars
+      framework, engagement optimization, social listening. Platform-specific guidance
+      với character limits, hashtag strategies, posting frequencies.
+
+      '
+    gaps_vs_requirement: "(1) Platform focus là US-centric (LinkedIn, Twitter/X).\
+      \ Cần thay bằng\n    Vietnam platforms: Facebook (chính), Zalo, TikTok VN, YouTube,\
+      \ Threads\n(2) Thiếu Vietnam cultural context: Tết content, local trends, meme\
+      \ culture VN (3) Cần thêm trading/finance social content compliance (4) Social\
+      \ listening cần tích hợp với Vietnam social listening tools\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - 'Việt hóa platforms: Facebook Group/Page, Zalo OA, TikTok VN, YouTube community'
+  - 'Thêm Vietnam content calendar: Tết, 30/4, 2/9, Black Friday VN'
+  - 'Thêm trading-specific content pillars: Market Analysis, Trade Setup, P&L Review,
+    Education'
+  - Tích hợp content-compliance để kiểm tra trước khi post
+  - Thêm engagement templates tiếng Việt
+  - Thêm Zalo broadcast strategy (khác email marketing)
+  dependencies:
+  - content-strategy
+  - brand-voice
+  import_source: coreyhaines31/marketingskills
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: short-video-scripting
+  priority: MUST
+  category: CONTENT
+  layer: Production (Layer 3)
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/video
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/video
+    type: Agent Skill (SKILL.md + references + evals)
+    license: MIT
+    version: 2.0.1
+    quality: HIGH
+    description: 'Video production skill: AI generation (Veo, Sora, Runway, Kling,
+      Seedance), AI avatars (HeyGen, Synthesia), programmatic video (Hyperframes/Remotion).
+      Thiên về production tools, nhẹ về scripting/storytelling.
+
+      '
+  - source: coreyhaines31/marketingskills/skills/social (short-form video section)
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/social
+    type: Agent Skill (partial — short-form video within social)
+    license: MIT
+    version: 2.1.0
+    quality: HIGH
+    description: 'Social skill có section về short-form video: TikTok/Reels/Shorts,
+      video hooks, scripting templates, platform-specific durations.
+
+      '
+  - source: msitarzewski/agency-agents (marketing-short-video-editing-coach.md)
+    url: https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-short-video-editing-coach.md
+    type: Single-file agent
+    license: MIT
+    quality: MEDIUM
+    description: 'Short video editing coach: focuses on editing/post-production, not
+      scripting.'
+  evaluation:
+    license_verdict: PASS (all MIT ✅)
+    security_scan: CLEAN
+    quality_assessment: 'marketingskills/video HIGH cho production tools, marketingskills/social
+      MEDIUM-HIGH cho short-form scripting. Cần merge 2 nguồn: lấy scripting framework
+      từ social + production guidance từ video.
+
+      '
+    gaps_vs_requirement: "(1) Thiếu short-form video scripting framework riêng: hook\
+      \ structure,\n    storytelling arc cho 15-60s video\n(2) Cần template cho trading\
+      \ content: chart analysis video, P&L reveal,\n    trade setup breakdown, educational\
+      \ shorts\n(3) Cần Việt hóa: subtitle style, caption placement, Vietnamese hooks\
+      \ (4) Cần tích hợp với Higgsfield AI video tools nếu dùng\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Merge scripting từ marketingskills/social (short-form video section)
+  - Merge production từ marketingskills/video (AI tools guidance)
+  - 'Thêm short-form video script templates: Hook → Context → Value → CTA'
+  - 'Thêm trading-specific templates: Chart Breakdown (60s), P&L Reveal (30s), Trade
+    Setup Analysis (90s), Quick Tip (15s)'
+  - 'Việt hóa: Vietnamese hooks mạnh, subtitle best practices cho TikTok VN'
+  - 'Thêm platform-specific durations: TikTok (15-60s), YouTube Shorts (60s), Facebook
+    Reels (30-90s)'
+  dependencies:
+  - content-strategy
+  - brand-voice
+  - social-content
+  import_source: coreyhaines31/marketingskills (video + social)
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: email-content
+  priority: MUST
+  category: CONTENT
+  layer: Production (Layer 3)
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/emails
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails
+    type: Agent Skill (SKILL.md + references + evals)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    description: 'Email sequence design skill: welcome sequence, nurture, re-engagement,
+      post-purchase, lifecycle emails. Covers core principles (one email one job,
+      value before ask), sequence architecture, segmentation guidance.
+
+      '
+  - source: msitarzewski/agency-agents (marketing-email-strategist.md)
+    url: https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-email-strategist.md
+    type: Single-file agent
+    license: MIT
+    quality: MEDIUM-HIGH
+    description: 'Email strategist với segmentation architecture, lifecycle design,
+      ESP integration (Brevo, Mailchimp, ActiveCampaign), compliance (GDPR/CAN-SPAM),
+      post-Apple MPP measurement.
+
+      '
+  evaluation:
+    license_verdict: PASS (MIT ✅)
+    security_scan: CLEAN
+    quality_assessment: 'marketingskills/emails HIGH — sequence design focused, clean
+      principles. agency-agents/email-strategist MEDIUM-HIGH — operational detail
+      tốt về ESP, segmentation, deliverability. Bổ sung tốt cho nhau.
+
+      '
+    gaps_vs_requirement: '(1) Email content writing cụ thể (subject lines, body copy,
+      CTAs) chưa đủ chi tiết (2) Cần direct-response email frameworks (soap opera
+      sequence, indoctrination) (3) Thiếu Vietnam context: email platforms (Brevo/Mailchimp),
+      open rate benchmarks VN (4) Cần tích hợp với CRM (EspoCRM) cho behavior-triggered
+      emails (5) Cần compliance checklist cho email marketing tại VN
+
+      '
+  classification: CUSTOMIZE
+  customize_actions:
+  - 'Thêm email copywriting section: subject line formulas, body templates, CTA patterns'
+  - 'Thêm direct-response email sequences: Soap Opera Sequence, Indoctrination Series'
+  - Merge deliverability best practices từ agency-agents/email-strategist
+  - 'Việt hóa: Vietnamese email templates, VN open rate benchmarks, VN spam triggers'
+  - Tích hợp EspoCRM integration notes cho behavior-triggered emails
+  - Thêm Vietnam email compliance (Luật Quảng Cáo, Nghị định 91/2020/NĐ-CP)
+  dependencies:
+  - content-strategy
+  - direct-response-copywriting
+  - brand-voice
+  import_source: coreyhaines31/marketingskills
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: content-repurposing
+  priority: MUST
+  category: CONTENT
+  layer: Production (Layer 3)
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Không có standalone agent skill cho content repurposing. marketingskills/social
+      có đề cập repurposing nhưng chỉ là sub-section. Cần BUILD logic core + CUSTOMIZE
+      từ các skill liên quan.
+
+      '
+    notes: 'Content repurposing là skill quan trọng cho ThaoTran: biến 1 long-form
+      content (YouTube video, blog post) thành multiple short-form assets (TikTok
+      clips, Facebook posts, email snippets, Twitter threads).
+
+      '
+  evaluation:
+    license: N/A (build từ đầu, reference từ social skill)
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: 'Repurposing workflow cần phù hợp với hệ sinh thái nội dung
+      VN: YouTube → TikTok clips → Facebook posts → Zalo broadcast → Email newsletter.
+
+      '
+  classification: CUSTOMIZE
+  customize_actions:
+  - 'Xây dựng repurposing workflow matrix: Source Content → Target Formats'
+  - 'Template: 1 YouTube video → 5 TikTok clips + 3 Facebook posts + 1 email + 1 blog'
+  - 'Thêm AI-assisted repurposing: dùng Claude extract key moments từ transcript'
+  - Tích hợp video skill cho clip extraction timing
+  - 'Việt hóa: repurposing workflow cho VN platforms (Facebook, Zalo, TikTok VN)'
+  - 'Thêm quality gate: mỗi repurposed content phải qua brand-voice + compliance check'
+  dependencies:
+  - social-content
+  - short-video-scripting
+  - email-content
+  - brand-voice
+  import_source: BUILD logic core — reference marketingskills/social repurposing section
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: lead-magnet-production
+  priority: MUST
+  category: CONTENT
+  layer: Production (Layer 3)
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/lead-magnets
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/lead-magnets
+    type: Agent Skill (SKILL.md + references + evals)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    description: 'Lead magnet strategy skill: specific problem focus, buyer stage
+      matching, high perceived value, natural path to product. Covers formats (checklist,
+      template, calculator, swipe file, mini-course, webinar).
+
+      '
+  evaluation:
+    license_verdict: PASS (MIT ✅)
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — strategy-first approach, clear principles, format
+      selection guide. Tốt cho planning lead magnet, nhưng thiếu production detail.
+
+      '
+    gaps_vs_requirement: '(1) Thiếu production execution detail: thiết kế, viết, build,
+      distribute (2) Cần kết hợp với hormozi-lead-magnet philosophy (give best stuff
+      free) (3) Cần Vietnam-specific formats: Zalo group, Facebook group, mini-course
+      video (4) Thiếu trading-specific lead magnet ideation (indicator, EA, template,
+      checklist) (5) Cần integration với CRM (EspoCRM) cho delivery automation
+
+      '
+  classification: CUSTOMIZE
+  customize_actions:
+  - 'Thêm production workflows: từ idea → outline → draft → design → publish → deliver'
+  - 'Tích hợp hormozi-lead-magnet philosophy: value-first, give away the best'
+  - 'Thêm trading-specific lead magnet templates: Free MQL5 Indicator, Trading Plan
+    Template, Risk Calculator Spreadsheet, Backtest Report Template'
+  - 'Việt hóa: Vietnam-friendly formats (video > PDF), Zalo delivery automation'
+  - 'Thêm EspoCRM integration notes: form capture → CRM → automated delivery'
+  - 'Thêm measurement: conversion rate tracking, lead quality scoring'
+  dependencies:
+  - hormozi-lead-magnet
+  - content-strategy
+  - direct-response-copywriting
+  import_source: coreyhaines31/marketingskills
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: content-compliance
+  priority: MUST
+  category: CONTENT
+  layer: Foundation (Layer 0 — cross-cutting)
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Không có agent skill cho content compliance. Có các regulatory references
+      (GDPR, CAN-SPAM, FTC guidelines) nhưng không packaged thành skill.
+
+      '
+    notes: 'Đây là skill MỚI HOÀN TOÀN, rất quan trọng cho thị trường tài chính Việt
+      Nam. Cần xây dựng compliance checklist cho: quảng cáo tài chính, trading content,
+      email marketing, social media content. Vietnam regulations: Luật Quảng Cáo 2012,
+      Nghị định 181/2013/NĐ-CP, Thông tư 08/2022/TT-NHNN (fintech).
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: 'ĐÂY LÀ YÊU CẦU CỐT LÕI. Toàn bộ nội dung tài chính tại VN
+      phải tuân thủ: - Không hứa lợi nhuận cụ thể - Không dùng superlative vô căn
+      cứ ("tốt nhất", "số 1") - Có disclaimer rủi ro cho trading content - Tuân thủ
+      Luật Quảng Cáo, Luật Bảo vệ Người tiêu dùng - Quy định về khuyến mại (Nghị định
+      81/2018/NĐ-CP)
+
+      '
+  classification: BUILD
+  build_notes: "Xây dựng compliance framework toàn diện cho content marketing tại\
+    \ VN: (1) Compliance Checklist: danh sách kiểm tra cho từng loại content\n   \
+    \ - Trading content: bắt buộc disclaimer, không hứa lợi nhuận\n    - Quảng cáo:\
+    \ tuân thủ Luật Quảng Cáo 2012\n    - Email: opt-in, unsubscribe, Nghị định 91/2020/NĐ-CP\n\
+    \    - Social media: quy định quảng cáo trên MXH\n(2) Risk Categories: HIGH (trading\
+    \ P&L claims), MEDIUM (educational), LOW (brand) (3) Review gates: level 1 (agent\
+    \ tự check), level 2 (human review required) (4) Disclaimer templates tiếng Việt\
+    \ cho từng loại content (5) Cập nhật regulatory changes: theo dõi thay đổi luật\
+    \ (6) Integration: làm gate cho TẤT CẢ các content skill khác\n"
+  dependencies: []
+  shared_with:
+  - AlexHormozi
+  - VyVy
+  - NguyenNga
+  agent: ThaoTran (ContentOps)
+  agent_folder: thao-tran
+- skill_id: hormozi-growth-metrics
+  skill_name: Hormozi Growth Metrics — Đo Lường Tăng Trưởng Theo Hormozi
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  evaluation:
+    license: N/A
+    security: N/A (không import code bên ngoài)
+    quality: N/A
+    candidate_search_notes: 'KHÔNG CÓ CANDIDATE. Hormozi growth metrics là framework
+      độc quyền từ sách $100M Leads (2023), tập trung vào measuring what matters:
+      reach → engage → convert → deliver. Không có open-source implementation.
+
+      '
+  classification: BUILD
+  reason: 'Hormozi Growth Metrics là framework độc quyền của Alex Hormozi, tập trung
+    vào các metrics thực sự quan trọng cho tăng trưởng: (1) Reach metrics —  audience
+    building, (2) Engagement metrics — content performance, (3) Conversion metrics
+    — lead-to-customer, (4) Delivery metrics —  customer satisfaction, retention.
+    Không có agent skill nào tồn tại. PHẢI BUILD từ đầu.
+
+    '
+  integration_effort: HIGH
+  build_requirements:
+  - source_material: $100M Leads by Alex Hormozi (2023), Growth Metrics chapter
+  - frameworks:
+    - Reach → Engage → Convert → Deliver (REC-D) framework
+    - One Metric That Matters (OMTM) cho từng growth stage
+    - Leading vs Lagging indicators mapping
+    - Growth accounting framework (new + retained − churned)
+  - components:
+    - REC-D metrics dashboard template
+    - Growth velocity calculator
+    - Cohort analysis framework
+    - Benchmark database (B2B EdTech, trading education)
+    - Weekly metrics review checklist
+  - localization:
+    - Việt hóa toàn bộ metrics naming (tiếng Việt + English)
+    - Vietnam market benchmarks (Facebook reach, email open rates VN)
+    - Trading education-specific leading indicators
+    - Zalo/Telegram engagement metrics
+  - compliance:
+    - Metrics không được misleading về hiệu suất đầu tư
+    - Revenue metrics phải auditable
+    - Privacy compliance cho data collection
+  dependencies: []
+  shared_with:
+  - AlexHormozi
+  agent_folder: nguyen-phuoc
+- skill_id: crm-data-modeling
+  skill_name: CRM Data Modeling — Thiết Kế Mô Hình Dữ Liệu CRM
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops (partial — stage definitions)
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: Agent Skill (SKILL.md — partial coverage)
+    license: MIT
+    version: 2.0.0
+    quality: MEDIUM (for crm-data-modeling specifically)
+    security_score: 9
+    quality_score: 6
+    notes: 'RevOps skill có stage definitions, required fields per stage, enrichment
+      strategy. Nhưng KHÔNG đầy đủ cho CRM data modeling: thiếu entity relationship
+      diagrams, custom field design, data normalization, multi-entity schemas, EspoCRM-specific
+      modeling.
+
+      '
+  - source: EspoCRM Entity Manager (official docs)
+    url: https://docs.espocrm.com/administration/entity-manager/
+    type: Documentation
+    license: AGPL-3.0 (EspoCRM core)
+    version: 9.x
+    quality: HIGH (documentation)
+    security_score: 8
+    quality_score: 8
+    notes: 'EspoCRM Entity Manager docs mô tả cách tạo custom entities, fields, relationships,
+      formulas. Reference cốt lõi cho EspoCRM-specific data modeling.
+
+      '
+  evaluation:
+    license_verdict: 'PARTIAL (revops: MIT ✅, EspoCRM docs: reference only)'
+    security_scan: CLEAN (markdown/docs only)
+    quality_assessment: 'Không có standalone CRM data modeling skill. RevOps cung
+      cấp stage definitions nhưng thiếu data modeling fundamentals. EspoCRM docs cung
+      cấp implementation detail nhưng không phải agent skill.
+
+      '
+    gaps_vs_requirement: '(1) Thiếu entity relationship design framework (2) Thiếu
+      EspoCRM custom entity/field design patterns (3) Thiếu data normalization principles
+      cho CRM (4) Cần mapping giữa business requirements → CRM schema (5) Cần Vietnam-specific
+      data fields (CCCD, tax code, Zalo ID)
+
+      '
+  classification: BUILD
+  reason: 'CRM data modeling là nền tảng của toàn bộ RevOps. Dù revops skill có đề
+    cập stage definitions và required fields, nhưng KHÔNG có skill nào cung cấp comprehensive
+    CRM data modeling framework (entity design, relationship mapping, custom fields,
+    data types, normalization). Cần BUILD từ EspoCRM Entity Manager docs + best practices.
+
+    '
+  integration_effort: HIGH
+  build_requirements:
+  - source_material:
+    - EspoCRM Entity Manager documentation
+    - EspoCRM API spec (125 endpoints, 15 entities)
+    - Database design best practices (normalization, indexing)
+  - components:
+    - 'CRM Entity Catalog: Account, Contact, Lead, Opportunity, Campaign, Case'
+    - Entity Relationship Diagram (ERD) cho Hùng AAI business model
+    - Custom Field Design patterns (dropdown, multi-enum, link, formula)
+    - Field type decision tree (khi nào dùng enum vs entity link)
+    - Data normalization rules (1NF, 2NF, 3NF cho CRM context)
+    - EspoCRM formula scripting reference
+  - entities_to_model:
+    - Lead → Contact + Account (EspoCRM conversion mapping)
+    - Opportunity → Pipeline stages (MQL5 course, OPC Challenge, Custom Bot)
+    - Campaign → Lead Source attribution
+    - 'Custom entities: TradingAccount, CourseEnrollment, ChallengeAttempt'
+  - localization:
+    - 'Vietnam-specific fields: mã số thuế, CCCD/CMND, Zalo ID'
+    - Label naming conventions tiếng Việt
+    - Address fields cho VN (Tỉnh/Thành phố, Quận/Huyện, Phường/Xã)
+  dependencies: []
+  shared_with: []
+  agent_folder: nguyen-phuoc
+- skill_id: pipeline-design
+  skill_name: Pipeline Design — Thiết Kế Pipeline Bán Hàng
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: Pipeline Stage Management)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'Pipeline Stage Management section trong revops skill: 7 stages (Qualified
+      → Discovery → Demo → Proposal → Negotiation → Closed Won/Lost), stage hygiene
+      rules, required fields per stage, pipeline metrics. RẤT PHÙ HỢP — chỉ cần customize
+      cho EspoCRM + sản phẩm Hùng AAI.
+
+      '
+  - source: EspoCRM Opportunity Pipeline (official)
+    url: https://docs.espocrm.com/user-guide/opportunities/
+    type: Documentation
+    license: AGPL-3.0
+    version: 9.x
+    quality: HIGH
+    security_score: 8
+    quality_score: 8
+    notes: 'EspoCRM Opportunity entity hỗ trợ multiple pipelines, custom stages. Reference
+      cho cách cấu hình pipeline trong EspoCRM.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (revops: MIT ✅, docs: reference)'
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops cung cấp framework pipeline hoàn chỉnh: stage
+      definitions, entry/exit criteria, required fields, stale deal detection, pipeline
+      velocity metrics. EspoCRM docs bổ sung implementation detail.
+
+      '
+    gaps_vs_requirement: "(1) Pipeline stages cần customize cho sản phẩm Hùng AAI:\n\
+      \    MQL5 Course (short cycle), OPC Challenge (medium cycle),\n    Custom Bot\
+      \ (long cycle, high ACV)\n(2) Cần thêm EspoCRM-specific configuration instructions\
+      \ (3) Thiếu Vietnam sales cycle context (Tết breaks, payment methods) (4) Cần\
+      \ multi-pipeline design cho 3 product lines\n"
+  classification: CUSTOMIZE
+  reason: 'revops skill có Pipeline Stage Management section xuất sắc với 7-stage
+    framework, stage hygiene, pipeline metrics. CUSTOMIZE: (1) thiết kế multiple pipelines
+    cho 3 sản phẩm Hùng AAI, (2) thêm EspoCRM config, (3) Việt hóa stage names và
+    criteria, (4) tích hợp lead-lifecycle.
+
+    '
+  integration_effort: LOW
+  customize_actions:
+  - 'Thiết kế 3 pipelines cho 3 sản phẩm: MQL5 Course (ngắn), OPC Challenge (vừa),
+    Custom Bot (dài)'
+  - Cấu hình EspoCRM Opportunity stages + required fields + formulas
+  - 'Việt hóa: tên stage, mô tả criteria, labels'
+  - 'Thêm Vietnam-specific: Tết pipeline pause, COD payment stage, chuyển khoản confirmation'
+  - Tích hợp pipeline metrics vào dashboard skill
+  - 'Thêm stage automation: EspoCRM workflow triggers cho từng stage transition'
+  - Thêm pipeline velocity tracking cho từng product line
+  dependencies:
+  - crm-data-modeling
+  - lead-lifecycle
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent_folder: nguyen-phuoc
+- skill_id: lead-lifecycle
+  skill_name: Lead Lifecycle — Quản Lý Vòng Đời Lead
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: Lead Lifecycle Framework)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'Lead Lifecycle Framework trong revops skill: 7 stages (Subscriber → Lead
+      → MQL → SQL → Opportunity → Customer → Evangelist), entry/exit criteria, owner
+      assignments, SLA definitions. Kèm reference file lifecycle-definitions.md với
+      template đầy đủ.
+
+      '
+  evaluation:
+    license_verdict: PASS (MIT ✅)
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — 7-stage lifecycle framework hoàn chỉnh, mỗi stage
+      có entry/exit criteria, owner, SLA. Có reference lifecycle-definitions.md với
+      template chi tiết. Framework đã battle-tested.
+
+      '
+    gaps_vs_requirement: "(1) Lifecycle stages cần mapping sang EspoCRM: Subscriber\
+      \ → TargetList,\n    Lead → Lead entity, MQL/SQL → custom status trong Lead\n\
+      (2) Cần thêm Vietnam-specific: Zalo subscriber, Facebook group member,\n   \
+      \ YouTube subscriber, Telegram member\n(3) SLA cần điều chỉnh cho VN timezone\
+      \ (GMT+7) và business hours VN (4) Thiếu integration với EspoCRM Lead entity\
+      \ workflow\n"
+  classification: CUSTOMIZE
+  reason: 'revops Lead Lifecycle Framework là GOLDEN. 7-stage model đầy đủ, SLA rõ
+    ràng, owner assignment. CUSTOMIZE: (1) mapping sang EspoCRM entities, (2) thêm
+    Vietnam lead sources, (3) điều chỉnh SLA cho VN context, (4) Việt hóa stage names
+    và mô tả.
+
+    '
+  integration_effort: LOW
+  customize_actions:
+  - Mapping 7 lifecycle stages → EspoCRM entities (Lead, Contact, Account, Opportunity)
+  - 'Thêm Vietnam lead sources: Zalo OA, Facebook group, YouTube, TikTok, Telegram,
+    website'
+  - 'Điều chỉnh SLA cho VN timezone: GMT+7, business hours 8h-18h T2-T7'
+  - 'Việt hóa: tên stage, mô tả criteria, SLA templates'
+  - Thêm EspoCRM BPM/workflow automation cho lifecycle transitions
+  - Tích hợp với lead-scoring để xác định MQL threshold
+  - 'Thêm reporting: lifecycle funnel visualization, conversion rates'
+  dependencies:
+  - crm-data-modeling
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent_folder: nguyen-phuoc
+- skill_id: lead-scoring
+  skill_name: Lead Scoring — Chấm Điểm & Đánh Giá Chất Lượng Lead
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: Lead Scoring)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'Lead Scoring section: explicit scoring (fit) + implicit scoring (engagement)
+      + negative scoring. Building a scoring model 6-step, common scoring mistakes.
+      Kèm scoring-models.md reference file. Rất đầy đủ.
+
+      '
+  - source: FadiSalameh92/marketing-analytics-toolkit
+    url: https://github.com/FadiSalameh92/marketing-analytics-toolkit
+    type: Python code reference
+    license: NO_LICENSE
+    version: N/A
+    quality: LOW (code only, không phải skill)
+    security_score: 3
+    quality_score: 3
+    notes: 'Lead scoring + Bayesian MMM code sample. NO_LICENSE — chỉ dùng làm reference
+      thuật toán, không import.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (revops: MIT ✅)'
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops có scoring framework xuất sắc: explicit scoring
+      (company size, industry, role, tech stack) + implicit scoring (page visits,
+      downloads, email engagement) + negative scoring. 6-step model building, common
+      mistakes, quarterly recalibration.
+
+      '
+    gaps_vs_requirement: "(1) Cần EspoCRM-specific scoring implementation (formula\
+      \ fields, calculated fields) (2) Cần điểm số phù hợp cho sản phẩm Hùng AAI:\n\
+      \    - Fit: trader/broker background, có tài khoản giao dịch, biết MQL cơ bản\n\
+      \    - Engagement: xem MQL5 tutorial, tải indicator, tham gia webinar\n(3) Thiếu\
+      \ Vietnam-specific negative scoring (nhân viên CTCK đối thủ, sinh viên) (4)\
+      \ Cần scoring cho từng product line riêng\n"
+  classification: CUSTOMIZE
+  reason: 'revops lead scoring framework rất hoàn thiện: 2D scoring (fit + engagement),
+    negative scoring, 6-step building process, quarterly recalibration. CUSTOMIZE:
+    (1) triển khai trong EspoCRM bằng formula/calculated fields, (2) thiết kế scoring
+    model cho 3 sản phẩm Hùng AAI, (3) Việt hóa scoring attributes và thresholds.
+
+    '
+  integration_effort: LOW
+  customize_actions:
+  - 'Thiết kế scoring model cho từng product line: MQL5 Course (beginner fit), OPC
+    Challenge (trader fit), Custom Bot (institutional fit)'
+  - 'Triển khai scoring trong EspoCRM: formula fields, calculated fields, workflow
+    triggers'
+  - 'Fit scoring attributes: nghề nghiệp (trader/broker/IT/khác), kinh nghiệm giao
+    dịch, budget, geography'
+  - 'Engagement scoring attributes: page visits (pricing, demo, case study), content
+    downloads, webinar attendance, email clicks'
+  - 'Negative scoring: đối thủ, sinh viên, email không hợp lệ, unsubscribe'
+  - 'Việt hóa: attribute names, score descriptions, threshold labels'
+  - Thêm MQL threshold testing framework + quarterly recalibration checklist
+  - 'Tích hợp với lead-lifecycle: auto-advance khi đạt MQL threshold'
+  dependencies:
+  - lead-lifecycle
+  - crm-data-modeling
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent_folder: nguyen-phuoc
+- skill_id: attribution
+  skill_name: Attribution — Phân Bổ & Đo Lường Hiệu Quả Kênh
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: ANALYTICS
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/analytics
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics
+    type: 'Agent Skill (SKILL.md: UTM strategy, tracking plan, event tracking)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 8
+    notes: 'Analytics skill cung cấp nền tảng tracking: UTM parameter strategy, event
+      tracking, GA4/GTM implementation, attribution fundamentals. Nhưng thiếu multi-touch
+      attribution models, marketing mix modeling.
+
+      '
+  - source: coreyhaines31/marketingskills/skills/revops (pipeline metrics section)
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: Agent Skill (partial — win rate by source)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 7
+    notes: 'RevOps có win rate by source metric + RevOps metrics dashboard. Bổ sung
+      pipeline-level attribution.
+
+      '
+  - source: FadiSalameh92/marketing-analytics-toolkit
+    url: https://github.com/FadiSalameh92/marketing-analytics-toolkit
+    type: Python code reference
+    license: NO_LICENSE
+    version: N/A
+    quality: MEDIUM
+    security_score: 3
+    quality_score: 4
+    notes: 'Markov attribution model implementation. NO_LICENSE — chỉ reference.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (analytics + revops: MIT ✅)'
+    security_scan: CLEAN
+    quality_assessment: 'MEDIUM-HIGH — analytics skill cung cấp tracking fundamentals
+      (UTM, events, GA4/GTM), revops bổ sung pipeline attribution (win rate by source).
+      Nhưng thiếu multi-touch attribution models và advanced attribution.
+
+      '
+    gaps_vs_requirement: "(1) Thiếu multi-touch attribution models: first-touch, last-touch,\n\
+      \    linear, time-decay, U-shaped, W-shaped, Markov chain\n(2) Cần EspoCRM campaign\
+      \ attribution tracking (3) Thiếu Vietnam channel mix: Zalo, Facebook, TikTok,\
+      \ YouTube, Telegram (4) Cần cost-per-attribution metrics (CAC by channel) (5)\
+      \ Thiếu offline-to-online attribution (event → website → Zalo)\n"
+  classification: CUSTOMIZE
+  reason: 'analytics skill có tracking fundamentals (UTM, events, GA4/GTM) + revops
+    có pipeline-level attribution. CUSTOMIZE: (1) thêm multi-touch attribution models
+    cho Vietnam channels, (2) triển khai EspoCRM campaign tracking, (3) thêm cost
+    attribution, (4) Việt hóa channel taxonomy.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Thêm multi-touch attribution models: first-touch, last-touch, linear, time-decay,
+    U-shaped, W-shaped'
+  - Triển khai EspoCRM Campaign entity + Lead Source tracking + ROI calculation
+  - 'Thiết kế UTM taxonomy cho Hùng AAI: utm_source (facebook, zalo, youtube, tiktok,
+    google, telegram, email)'
+  - 'Thêm cost attribution: CAC by channel, ROAS by channel, CPA by campaign'
+  - 'Thêm Vietnam-specific: Zalo click tracking, Facebook Ads → Lead Form → CRM integration'
+  - 'Thêm offline attribution: event → QR code → landing page → CRM'
+  - 'Việt hóa: channel names, UTM naming conventions, attribution reports'
+  - Tích hợp với dashboard skill cho attribution reports
+  dependencies:
+  - crm-data-modeling
+  - dashboard
+  import_source: coreyhaines31/marketingskills (analytics + revops)
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent_folder: nguyen-phuoc
+- skill_id: data-hygiene
+  skill_name: Data Hygiene — Vệ Sinh & Làm Sạch Dữ Liệu CRM
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: Data Hygiene & Enrichment)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 8
+    notes: 'Data Hygiene section: dedup strategy (matching rules, merge priority,
+      scheduled dedup), required fields enforcement, enrichment tools, quarterly audit
+      checklist.
+
+      '
+  evaluation:
+    license_verdict: PASS (MIT ✅)
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops data hygiene section có dedup strategy rõ ràng
+      (email domain + company name + phone match keys, merge priority), required fields
+      enforcement, enrichment recommendations (Clearbit, Apollo, ZoomInfo), quarterly
+      audit checklist 7 bước.
+
+      '
+    gaps_vs_requirement: '(1) Cần EspoCRM-specific dedup implementation (duplicate
+      detection rules) (2) Enrichment tools US-centric — cần Vietnam alternatives
+      (3) Thiếu data validation rules (email format, phone VN format, tax code) (4)
+      Cần GDPR/PDPL Vietnam compliance (5) Thiếu automated data cleaning workflows
+      trong EspoCRM
+
+      '
+  classification: CUSTOMIZE
+  reason: 'revops data hygiene section rất đầy đủ về strategy. CUSTOMIZE:  (1) triển
+    khai trong EspoCRM (dedup rules, validation formulas, scheduled jobs), (2) thêm
+    Vietnam data standards (phone +84, CCCD, tax code), (3) thay enrichment tools
+    bằng VN alternatives, (4) thêm PDPL compliance.
+
+    '
+  integration_effort: LOW
+  customize_actions:
+  - 'Triển khai EspoCRM duplicate detection rules: email match, phone match, name
+    + company match'
+  - 'EspoCRM formula validation: email format, phone VN (+84), CCCD/CMND format'
+  - 'Thêm Vietnam data standards: số điện thoại (+84), mã số thuế, địa chỉ VN'
+  - 'EspoCRM scheduled jobs: weekly dedup scan, monthly data quality report'
+  - 'Thay enrichment tools: Apollo/Clearbit → Vietnam data sources (MST tra cứu, etc.)'
+  - 'Thêm PDPL compliance: data retention policy, right to deletion, consent tracking'
+  - 'Việt hóa: field labels, error messages, audit checklist'
+  - Tích hợp với data-governance skill
+  - 'Thêm data quality scorecard: completeness, accuracy, consistency, timeliness'
+  dependencies:
+  - crm-data-modeling
+  - data-governance
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent_folder: nguyen-phuoc
+- skill_id: workflow-specification
+  skill_name: Workflow Specification — Đặc Tả & Tự Động Hóa Workflow
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md sections: CRM Automation Workflows + Lead Routing)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'CRM Automation Workflows section: essential automations (lifecycle updates,
+      task creation, SLA alerts, deal triggers), marketing-to-sales automations (MQL
+      alert, meeting booked, activity digest, re-engagement). Lead routing: round-robin,
+      territory, account-based, skill-based. Kèm automation-playbooks.md + routing-rules.md
+      reference files.
+
+      '
+  - source: EspoCRM Workflow/BPM documentation
+    url: https://docs.espocrm.com/administration/workflows/
+    type: Documentation
+    license: AGPL-3.0
+    version: 9.x
+    quality: HIGH
+    security_score: 8
+    quality_score: 8
+    notes: 'EspoCRM workflow engine: target lists, sequential actions, conditions,
+      email sending. BPM tool cho advanced automation.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (revops: MIT ✅, docs: reference)'
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops có automation framework xuất sắc: essential
+      automations (lifecycle, tasks, SLA, deals), marketing-to-sales handoff automations,
+      4 routing methods, speed-to-lead urgency. automation-playbooks.md cung cấp platform-specific
+      workflow recipes.
+
+      '
+    gaps_vs_requirement: '(1) Cần EspoCRM-specific workflow configuration (không phải
+      HubSpot/Salesforce) (2) Cần thêm Vietnam-specific workflows: Zalo notification,
+      Facebook form → CRM (3) Thiếu error handling & monitoring cho workflows (4)
+      Cần workflow testing framework (5) Cần tích hợp với external tools (email, calendar,
+      payment)
+
+      '
+  classification: CUSTOMIZE
+  reason: 'revops có CRM Automation Workflows framework rất tốt: essential automations,
+    routing, SLA alerts. CUSTOMIZE: (1) triển khai tất cả workflows trong EspoCRM
+    (Workflows + BPM + Formula + Scheduled Jobs), (2) thêm Vietnam-specific automations,
+    (3) Việt hóa workflow descriptions, (4) thêm monitoring.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Triển khai EspoCRM workflows: lifecycle auto-advance, task creation on handoff,
+    SLA alerts'
+  - 'EspoCRM BPM: multi-step approval workflows, deal desk processes'
+  - 'EspoCRM Formula: calculated fields, auto-population, validation rules'
+  - 'EspoCRM Scheduled Jobs: weekly dedup, monthly data quality report, stale deal
+    alerts'
+  - 'Thêm Vietnam-specific: Zalo notification integration, Facebook Lead Ads → EspoCRM,
+    Telegram alerts'
+  - 'Thêm workflow monitoring: error logging, failed automation alerts, SLA compliance
+    dashboard'
+  - 'Thêm workflow testing framework: test scenarios, rollback procedures'
+  - 'Việt hóa: workflow names, descriptions, notification templates'
+  - Tích hợp với pipeline-design và lead-lifecycle cho stage transitions
+  dependencies:
+  - pipeline-design
+  - lead-lifecycle
+  - lead-scoring
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent_folder: nguyen-phuoc
+- skill_id: dashboard
+  skill_name: Dashboard — Thiết Kế Bảng Điều Khiển RevOps
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: ANALYTICS
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: RevOps Metrics Dashboard)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'RevOps Metrics Dashboard: 8 key metrics (Lead-to-MQL, MQL-to-SQL, Pipeline
+      velocity, CAC, LTV:CAC, Speed-to-lead, Win rate) với formulas + benchmarks.
+      3-view structure: Marketing, Sales, Executive.
+
+      '
+  - source: builderz-labs/marketing-dashboard
+    url: https://github.com/builderz-labs/marketing-dashboard
+    type: Open-source App (TypeScript, NextJS, SQLite)
+    license: MIT
+    version: N/A
+    quality: HIGH
+    security_score: 8
+    quality_score: 8
+    notes: 'Marketing operations control center: CRM, outreach, content, analytics.
+      TypeScript + NextJS + SQLite + OpenClaw. 312 stars. MIT license. Có thể dùng
+      làm reference architecture hoặc base code.
+
+      '
+  - source: EspoCRM Dashboard (built-in)
+    url: https://docs.espocrm.com/user-guide/dashboards/
+    type: Platform feature
+    license: AGPL-3.0
+    version: 9.x
+    quality: MEDIUM (cơ bản)
+    security_score: 8
+    quality_score: 6
+    notes: 'EspoCRM có built-in dashboard với dashlets. Hỗ trợ custom dashlets qua
+      extension. Cơ bản nhưng đủ dùng nếu kết hợp với custom reports.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (revops + marketing-dashboard: MIT ✅, EspoCRM: built-in)'
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops cung cấp metric framework xuất sắc (8 KPI +
+      benchmarks + 3-view structure). marketing-dashboard cung cấp code base. EspoCRM
+      dashboard cung cấp platform integration.
+
+      '
+    gaps_vs_requirement: '(1) Cần custom EspoCRM dashlets cho RevOps metrics (2) Cần
+      tích hợp data sources: EspoCRM + Google Analytics + Facebook Ads + Zalo (3)
+      Thiếu Vietnam-specific benchmarks (conversion rates VN, CAC VN) (4) Cần real-time
+      dashboard vs daily snapshot (5) Thiếu alerting: metric thresholds → notifications
+
+      '
+  classification: CUSTOMIZE
+  reason: 'revops có dashboard framework xuất sắc (8 metrics + 3 views + benchmarks),
+    marketing-dashboard có code base production-ready. CUSTOMIZE: (1) triển khai trên
+    EspoCRM dashlets, (2) thêm data source connectors, (3) Việt hóa metrics + benchmarks,
+    (4) thêm alerting.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Thiết kế 3-view dashboard: Marketing (lead volume, MQL rate, CAC by channel),
+    Sales (pipeline, velocity, win rate), Executive (revenue, LTV:CAC, forecast)'
+  - 'Triển khai EspoCRM custom dashlets: pipeline funnel, lead conversion, revenue
+    forecast'
+  - 'Data sources: EspoCRM (primary) + Google Analytics + Facebook Ads API + Zalo
+    API'
+  - 'Thêm Vietnam benchmarks: email open rates VN, Facebook conversion rates VN, CAC
+    by channel VN'
+  - 'Thêm real-time metrics: speed-to-lead, SLA compliance, daily pipeline movement'
+  - 'Thêm alerting: metric thresholds → Zalo/Telegram notification'
+  - 'Việt hóa: metric names, dashboard titles, axis labels, tooltips'
+  - 'Thêm cohort analysis: lead cohort by acquisition month, retention curves'
+  - Reference builderz-labs/marketing-dashboard cho architecture patterns
+  dependencies:
+  - crm-data-modeling
+  - pipeline-design
+  - lead-lifecycle
+  - attribution
+  import_source: coreyhaines31/marketingskills/skills/revops + builderz-labs/marketing-dashboard
+    (reference)
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent_folder: nguyen-phuoc
+- skill_id: funnel-analytics
+  skill_name: Funnel Analytics — Phân Tích Phễu Chuyển Đổi
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: ANALYTICS
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/analytics
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics
+    type: 'Agent Skill (SKILL.md: event tracking, conversion tracking, GA4)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 8
+    notes: 'Analytics skill cung cấp nền tảng: event tracking framework, conversion
+      tracking, GA4 funnel exploration, tracking plan template. Nhưng thiếu deep funnel
+      analytics (cohort analysis, drop-off analysis, segmentation).
+
+      '
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: Agent Skill (partial — pipeline metrics, stage conversion)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 8
+    notes: 'RevOps có stage conversion rates, pipeline velocity, coverage ratio, win
+      rate by source. Đây là CRM-side funnel analytics.
+
+      '
+  - source: tluizp/EchoTrace
+    url: https://github.com/tluizp/EchoTrace
+    type: Open-source platform (Java/Spring Boot)
+    license: Apache-2.0
+    version: N/A
+    quality: MEDIUM (unproven, 0 stars)
+    security_score: 6
+    quality_score: 5
+    notes: 'Business observability: funnel tracking, customer journey, conversion
+      events. Apache-2.0, Java. Có thể reference architecture.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (analytics + revops: MIT ✅, EchoTrace: Apache-2.0 ✅)'
+    security_scan: CLEAN
+    quality_assessment: 'MEDIUM-HIGH — analytics cung cấp tracking implementation,
+      revops cung cấp pipeline-level funnel metrics. Cần merge và bổ sung deep funnel
+      analytics.
+
+      '
+    gaps_vs_requirement: "(1) Thiếu end-to-end funnel analytics: từ reach → awareness\
+      \ → consideration\n    → conversion → retention → referral (full Pirate Metrics)\n\
+      (2) Thiếu cohort analysis và retention curves (3) Cần funnel segmentation: by\
+      \ channel, by persona, by product (4) Thiếu drop-off analysis: WHERE và WHY\
+      \ leads drop (5) Cần EspoCRM integration cho CRM-side funnel (6) Thiếu Vietnam\
+      \ funnel benchmarks\n"
+  classification: CUSTOMIZE
+  reason: 'Merge analytics skill (tracking) + revops (pipeline metrics) + bổ sung
+    deep funnel analytics. CUSTOMIZE: (1) full AARRR framework, (2) cohort analysis,
+    (3) drop-off diagnostics, (4) EspoCRM integration, (5) Việt hóa.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Thiết kế full funnel framework: Awareness → Acquisition → Activation → Revenue
+    → Referral (AARRR)'
+  - 'Merge analytics (top-of-funnel: reach, visits, signups) + revops (bottom-of-funnel:
+    pipeline, conversion, revenue)'
+  - 'Thêm cohort analysis: lead cohort by month, conversion timeline, retention curves'
+  - 'Thêm drop-off analysis: funnel step conversion rates, bottleneck detection, root
+    cause analysis'
+  - 'Thêm funnel segmentation: by channel (organic, paid, referral), by persona (trader,
+    developer, investor), by product'
+  - 'Triển khai EspoCRM funnel reports: Lead → MQL → SQL → Opportunity → Customer'
+  - 'Thêm Vietnam benchmarks: funnel conversion rates VN, industry comparisons'
+  - 'Việt hóa: funnel stage names, metric descriptions, report templates'
+  - Tích hợp với dashboard skill cho funnel visualization
+  dependencies:
+  - crm-data-modeling
+  - lead-lifecycle
+  - attribution
+  - dashboard
+  import_source: coreyhaines31/marketingskills (analytics + revops)
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+  agent_folder: nguyen-phuoc
+- skill_id: espocrm-operations
+  skill_name: EspoCRM Operations — Vận Hành & Tích Hợp EspoCRM
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: espocrm/espocrm (official)
+    url: https://github.com/espocrm/espocrm
+    type: Source code (PHP)
+    license: AGPL-3.0
+    version: 9.x
+    quality: HIGH
+    security_score: 8
+    quality_score: 9
+    notes: 'EspoCRM core source code. AGPL-3.0 — CHỈ REFERENCE, không bundle. 3061
+      stars, active development.
+
+      '
+  - source: EspoCRM API documentation
+    url: https://docs.espocrm.com/api/
+    type: API Documentation (OpenAPI 3.0)
+    license: CC-BY-4.0 (docs)
+    version: 1.0.0
+    quality: HIGH
+    security_score: 8
+    quality_score: 9
+    notes: 'REST API đầy đủ: 125 endpoints, 15 entity types, CRUD operations, filtering,
+      sorting, pagination, authentication (API Key, Basic Auth, HMAC). ĐÂY LÀ NGUỒN
+      CHÍNH cho espocrm-operations skill.
+
+      '
+  - source: zaphod-black/EspoMCP
+    url: https://github.com/zaphod-black/EspoMCP
+    type: MCP Server (TypeScript)
+    license: NO_LICENSE
+    version: N/A
+    quality: MEDIUM
+    security_score: 3
+    quality_score: 6
+    notes: 'MCP Server kết nối AI agent ↔ EspoCRM qua Model Context Protocol. 44 stars,
+      TypeScript. NO_LICENSE — cần xin license hoặc dùng làm reference architecture.
+      RẤT TIỀM NĂNG nếu có license.
+
+      '
+    classification_override: DEFERRED
+    block_reason: LICENSE_MISSING
+    license_note: README nói MIT nhưng file LICENSE không tồn tại — về pháp lý chưa
+      đủ điều kiện sử dụng, sửa đổi hoặc triển khai cho hệ thống OPC
+    security_risk: HIGH_PRIVILEGE_CRUD
+    technical_status: NEEDS_FULL_CODE_AUDIT
+    production_approved: false
+    action_required:
+    - Giữ trong Candidate Registry làm nguồn tham khảo kiến trúc
+    - Không clone để triển khai
+    - Không import
+    - Không cấp API key
+    - Không kết nối CRM thật
+    - Mở issue hỏi maintainer bổ sung file LICENSE hợp lệ
+    - Nếu maintainer bổ sung license → khóa commit SHA → audit lại → vẫn CUSTOMIZE_REQUIRED
+      (CRUD quá rộng)
+    fallback_approach: NguyenLinh xây EspoCRM MCP tối giản theo least privilege
+  - source: definitepotato/espocrm (Go client)
+    url: https://github.com/definitepotato/espocrm
+    type: Go API Client
+    license: MIT
+    version: N/A
+    quality: MEDIUM
+    security_score: 7
+    quality_score: 6
+    notes: 'Go client cho EspoCRM REST API. MIT license. Reference tốt cho API integration
+      patterns.
+
+      '
+  - source: build-espocrm-mcp-minimal
+    url: internal-build
+    license: PROPRIETARY (Hùng AAI)
+    version: 1.0.0-dev
+    security_score: 95
+    quality_score: 90
+    notes: 'EspoCRM MCP tối giản do NguyenLinh xây dựng theo nguyên tắc least privilege.
+      Chỉ mở các tool cần thiết cho từng Agent (VyVy: lead CRUD, NguyenPhuoc: full
+      analytics read, NguyenNga: customer read+update). KHÔNG cấp quyền admin, KHÔNG
+      xóa dữ liệu, KHÔNG sửa cấu trúc CRM.'
+    classification: BUILD_REQUIRED
+    assignee: NguyenLinh
+    priority: HIGH
+  evaluation:
+    license_verdict: 'EspoCRM core: AGPL-3.0 (reference only). EspoCRM API docs: CC-BY-4.0.
+      EspoMCP: "NO_LICENSE (caution). Go client: MIT ✅."
+
+      '
+    security_scan: CLEAN (docs + reference code)
+    quality_assessment: 'Không có standalone espocrm-operations agent skill. EspoCRM
+      có API docs xuất sắc (OpenAPI 3.0, 125 endpoints). EspoMCP có tiềm năng lớn
+      nhưng NO_LICENSE. Cần BUILD skill từ API docs + operational best practices.
+
+      '
+    gaps_vs_requirement: 'PHẢI BUILD TỪ ĐẦU: (1) EspoCRM REST API operations guide
+      (CRUD, search, filter, pagination) (2) Authentication methods (API Key, Basic
+      Auth, HMAC) (3) Custom entity/field creation qua API (4) Workflow/BPM/Formula
+      scripting (5) Scheduled jobs management (6) User/role/team permission management
+      (7) Data import/export operations (8) Integration patterns (webhooks, Zapier,
+      n8n) (9) Backup & recovery procedures (10) Vietnam-specific: Zalo integration,
+      SMS gateway, VN payment hooks
+
+      '
+  classification: BUILD
+  reason: 'EspoCRM operations là skill ĐẶC THÙ cho nền tảng CRM của Hùng AAI. Dù có
+    EspoCRM API docs xuất sắc + EspoMCP reference, nhưng KHÔNG có agent skill nào
+    packaged sẵn. Cần BUILD từ EspoCRM REST API spec + operational best practices
+    + Vietnam integration requirements.
+
+    '
+  integration_effort: HIGH
+  build_requirements:
+  - source_material:
+    - EspoCRM REST API documentation (docs.espocrm.com/api/)
+    - EspoCRM Administration Guide
+    - EspoCRM Entity Manager documentation
+    - EspoMCP (reference architecture — NO_LICENSE, chỉ tham khảo)
+  - components:
+    - 'REST API Operations Guide: CRUD cho tất cả 15 entities'
+    - 'Authentication setup: API Key generation, permission scoping'
+    - 'Custom entity/field creation: Entity Manager API patterns'
+    - 'Workflow/BPM scripting: Formula syntax, trigger conditions, actions'
+    - 'Scheduled Jobs: cron-based automation, data cleanup, report generation'
+    - 'User/Role/Team management: permission matrix, field-level security'
+    - 'Data import/export: CSV import mapping, API bulk operations'
+    - 'Integration patterns: Webhooks outbound, Zapier webhook, n8n workflow'
+    - 'Backup & recovery: pg_dump for PostgreSQL, restore procedures'
+    - 'Monitoring: API health check, error logging, performance monitoring'
+  - vietnam_integrations:
+    - 'Zalo OA integration: send message, receive callback, template messages'
+    - SMS gateway Vietnam (ESMS, SpeedSMS) integration
+    - 'VN payment webhooks: MoMo, VNPay, bank transfer verification'
+    - Facebook Lead Ads → EspoCRM webhook integration
+  - compliance:
+    - 'PDPL data residency: dữ liệu VN phải ở VN server'
+    - 'Access logging: audit trail cho mọi data access'
+    - Field-level encryption cho PII (CCCD, phone, email)
+  dependencies:
+  - crm-data-modeling
+  - data-governance
+  shared_with: []
+  agent_folder: nguyen-phuoc
+- skill_id: data-governance
+  skill_name: Data Governance — Quản Trị Dữ Liệu CRM
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: CRM
+  merge_note: 'Đã merge data-hygiene operational aspects. Skill này tập trung vào
+    governance framework: policy, compliance, audit, access control.'
+  candidates:
+  - source: OpenDataology/Data-governance
+    url: https://github.com/OpenDataology/Data-governance
+    type: Open-source Framework
+    license: Apache-2.0
+    version: N/A
+    quality: MEDIUM
+    security_score: 7
+    quality_score: 6
+    notes: 'AI data governance framework: data quality, consistency, security. Apache-2.0.
+      10 stars. Framework reference tốt nhưng không phải agent skill và chưa battle-tested.
+
+      '
+  - source: skylark118/data-steward-agent
+    url: https://github.com/skylark118/data-steward-agent
+    type: Agent Skill (Python)
+    license: MIT
+    version: N/A
+    quality: LOW
+    security_score: 6
+    quality_score: 4
+    notes: 'Data Steward Agent: quality, privacy, security, DR, audit. MIT license.
+      1 star. Cấu trúc đơn giản, có thể reference.
+
+      '
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: Agent Skill (partial — data hygiene)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 7
+    notes: 'RevOps có Data Hygiene section đã merge vào data-hygiene skill. Bổ sung
+      policy/audit aspects cho data-governance.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (OpenDataology: Apache-2.0 ✅, data-steward: MIT ✅)'
+    security_scan: CLEAN
+    quality_assessment: 'MEDIUM — Có 2 candidates nhưng chất lượng thấp (10 stars,
+      1 star). OpenDataology có framework khá tốt nhưng generic, không CRM-specific.
+      Cần customize nhiều cho EspoCRM + Vietnam compliance.
+
+      '
+    gaps_vs_requirement: '(1) Thiếu EspoCRM-specific governance implementation (2)
+      Cần Vietnam data compliance: PDPL, Luật An Ninh Mạng, Nghị định 13/2023/NĐ-CP
+      (3) Thiếu data access control framework (RBAC mapping) (4) Cần data retention
+      policy cho CRM data (5) Thiếu audit trail implementation (6) Cần data quality
+      SLA framework (7) Thiếu data classification framework (PII, financial, business)
+
+      '
+  classification: CUSTOMIZE
+  reason: 'Có 2 candidates (Apache-2.0 + MIT) làm nền tảng framework. CUSTOMIZE: (1)
+    EspoCRM-specific implementation, (2) Vietnam data compliance mapping, (3) access
+    control framework, (4) retention policy, (5) audit trail, (6) Việt hóa toàn bộ
+    policies.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Triển khai data governance framework cho EspoCRM: data domains, data owners,
+    data stewards'
+  - 'Thêm Vietnam data compliance: PDPL (Nghị định 13/2023/NĐ-CP), Luật An Ninh Mạng,
+    Luật Bảo Vệ Người Tiêu Dùng'
+  - 'Thiết kế RBAC access control: EspoCRM roles + teams + field-level security'
+  - 'Thiết lập data retention policy: lead data (24 months), customer data (duration
+    + 7 years), deleted records (30 days)'
+  - 'Triển khai audit trail: EspoCRM stream + log tracking cho mọi CRUD operations'
+  - 'Data classification framework: PII (CCCD, phone, email, address), Financial (payment,
+    revenue), Business (stage, deal, notes)'
+  - 'Data quality SLA: completeness > 95%, accuracy > 98%, timeliness < 24h'
+  - 'Quarterly governance review checklist: access review, retention compliance, data
+    quality audit, policy updates'
+  - 'Việt hóa: policy documents, classification labels, audit templates'
+  - Tích hợp với data-hygiene skill cho operational execution
+  dependencies:
+  - crm-data-modeling
+  - data-hygiene
+  import_source: OpenDataology/Data-governance (framework reference) + skylark118/data-steward-agent
+    (pattern reference)
+  import_commit: N/A
+  agent_folder: nguyen-phuoc
+- skill_id: build-espocrm-mcp-minimal
+  skill_name: Build EspoCRM MCP Minimal (Least Privilege)
+  agent: NguyenPhuoc (CRMRevOps)
+  requirement_level: MUST
+  category: Infrastructure
+  classification: BUILD_REQUIRED
+  reason: zaphod-black/EspoMCP bị DEFERRED do LICENSE_MISSING + HIGH_PRIVILEGE_CRUD.
+    Cần xây dựng MCP server EspoCRM tối giản theo least privilege, chỉ mở tool cần
+    thiết cho từng agent.
+  integration_effort: HIGH
+  priority: CRITICAL
+  blocked_by: []
+  blocks:
+  - espocrm-operations
+  - crm-discipline
+  - lead-scoring
+  - lead-qualification
+  candidates:
+  - source: build-espocrm-mcp-minimal
+    url: internal-build
+    license: PROPRIETARY (Hùng AAI)
+    version: 1.0.0-dev
+    security_score: 95
+    quality_score: 90
+    notes: 'Thiết kế least privilege: mỗi agent có scope tool riêng. VyVy: lead CRUD.
+      NguyenPhuoc: full read analytics. NguyenNga: customer read+update. KHÔNG admin,
+      KHÔNG xóa, KHÔNG sửa cấu trúc.'
+  design_principles:
+  - Least privilege per agent
+  - Read-only mặc định, write phải explicit
+  - No admin/delete/destructive operations
+  - Audit log mọi thao tác
+  - Sandbox API key per agent
+  - Rate limiting
+  - Input validation + SQL injection prevention
+  assignee: NguyenLinh
+  test_scenarios:
+  - 'Happy-path: VyVy tạo lead mới'
+  - 'Happy-path: NguyenPhuoc đọc pipeline report'
+  - 'Missing-input: gọi API thiếu field bắt buộc'
+  - 'Permission: VyVy thử đọc full database → bị chặn'
+  - 'Permission: Agent thử xóa lead → bị chặn'
+  - 'Rate-limit: gọi quá 100 req/phút → throttled'
+  - 'Injection: input chứa SQL injection → sanitized'
+  agent_folder: nguyen-phuoc
+- skill_id: hormozi-sales-framework
+  priority: MUST
+  category: HORMOZI
+  layer: Operations (Layer 4)
+  parent_skill: hormozi-value-equation
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Chỉ tồn tại trong sách $100M Offers (closing section) và nội dung
+      YouTube của Alex Hormozi. Không có open-source agent skill. AlexHormozi agent
+      cũng audit skill này và kết luận BUILD-REQUIRED.
+
+      '
+    notes: 'Hormozi Sales Framework tập trung vào value-first selling: "Close more
+      without being salesy." Khác biệt với sales thông thường ở chỗ không dùng pressure
+      tactics, thay vào đó dùng value demonstration + consultative approach. VyVy
+      MUST skill này vì là SalesOps chính.
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A (không import code bên ngoài)
+    quality: N/A
+    vietnam_adaptation: '(1) Phong cách bán hàng Việt Nam: quan hệ cá nhân (relationship-first)
+      quan trọng hơn transactional approach của phương Tây (2) Khách hàng VN thường
+      cần trust-building dài hơn trước khi mua (3) Ngôn ngữ: Vietnamese sales script
+      với tone chuyên nghiệp nhưng gần gũi (4) Trading context: khách hàng VN trong
+      lĩnh vực tài chính rất cautious, cần nhiều social proof + case study thực tế
+
+      '
+    trading_compliance: '(1) Không được hứa lợi nhuận cụ thể (% returns) (2) Không
+      được so sánh với các sản phẩm tài chính khác một cách misleading (3) Phải có
+      risk disclaimer trong mọi communication (4) Không dùng FOMO tactics (chỉ còn
+      X suất, giá tăng sau Y ngày) nếu không có thật (5) Tuân thủ Luật Chứng Khoán
+      2019 (sửa đổi 2022)
+
+      '
+  classification: BUILD
+  build_notes: "Xây dựng từ Hormozi framework gốc ($100M Offers + YouTube content).\
+    \ Cấu trúc SKILL.md: (1) Hormozi Sales Philosophy — \"Value-first, not sales-first\"\
+    \ (2) Sales Conversation Framework: Open → Qualify → Present Value → Handle Objections\
+    \ → Close (3) 5 Core Principles: (a) Give value before asking, (b) Make the offer\
+    \ so good they'd feel stupid saying no,\n    (c) Pricing based on value not cost,\
+    \ (d) Address objections before they arise,\n    (e) The close is natural when\
+    \ value > price\n(4) Vietnamese Sales Script Library: cho từng sản phẩm (MQL5\
+    \ course, OPC Challenge, Custom Bot, Project) (5) Qualification-Integrated: cách\
+    \ dùng lead-qualification output trong sales conversation (6) Compliance Gate:\
+    \ checklist trước mỗi sales call — risk disclaimer, no profit promise, transparency\
+    \ (7) Channel-specific: Call script, Zalo chat template, Facebook Messenger flow,\
+    \ Email sequence integration (8) Integration với discovery, consultative-selling,\
+    \ objection-handling, proposal-writing\n"
+  dependencies:
+  - hormozi-value-equation
+  - hormozi-pricing
+  shared_with:
+  - AlexHormozi
+  - NguyenNga
+  integration_effort: high
+  estimated_build_time: 3-5 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: hormozi-value-equation
+  priority: MUST
+  category: HORMOZI
+  layer: Foundation (Layer 0)
+  parent_skill: null
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Framework độc quyền từ $100M Offers: Value = (Dream Outcome × Perceived
+      Likelihood of Achievement) / (Time Delay × Effort & Sacrifice). Không có open-source
+      implementation. Được audit bởi AlexHormozi (MUST) và ThaoTran (MUST). VyVy dùng
+      ở tầng sales — áp dụng value equation để định giá và pitch sản phẩm.
+
+      '
+    notes: 'Đây là skill nền tảng (Layer 0 trong dependency map). Mọi Hormozi skill
+      khác phụ thuộc vào nó. VyVy cần skill này để: (a) Tính toán giá trị sản phẩm
+      khi pitch, (b) Xử lý objection về giá, (c) Tạo proposal dựa trên value.
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: "(1) Dream Outcome cho trader VN:\n    - Financial freedom\
+      \ (tự do tài chính)\n    - Passive income từ trading bot\n    - Thoát khỏi công\
+      \ việc 9-to-5\n    - Kiếm thêm thu nhập ổn định hàng tháng\n(2) Perceived Likelihood\
+      \ ở thị trường VN: thấp hơn do skepticism với\n    \"làm giàu nhanh\", cần nhiều\
+      \ proof (live trading record, testimonials)\n(3) Time Delay: khách VN thường\
+      \ muốn kết quả nhanh → cần set expectation\n    realistic về learning curve\n\
+      (4) Effort & Sacrifice: chi phí cơ hội cao với người VN (thu nhập trung bình\
+      \ thấp)\n"
+    trading_compliance: '(1) Dream Outcome examples không được ngụ ý guaranteed returns
+      (2) Likelihood scores phải kèm risk disclaimer (3) Không dùng số liệu quá khứ
+      để dự đoán tương lai một cách misleading
+
+      '
+  classification: BUILD
+  build_notes: "Xây dựng từ Hormozi framework gốc. Cấu trúc SKILL.md: (1) Giải thích\
+    \ 4 biến của Value Equation với ví dụ trading (2) Công thức tính toán định lượng\
+    \ (scoring rubric 1-10 cho mỗi biến) (3) Value Stacking: cách tăng numerator (Dream\
+    \ × Likelihood), giảm denominator (Delay × Effort) (4) Áp dụng cho từng sản phẩm\
+    \ Hùng AAI:\n    - MQL5 Course: Dream = tự code EA kiếm tiền, Likelihood = medium\
+    \ (cần học),\n      Delay = 2-4 tuần, Effort = medium\n    - OPC Challenge: Dream\
+    \ = chứng minh kỹ năng + funding, Likelihood = low-medium,\n      Delay = 1-2\
+    \ tháng, Effort = high\n    - Custom Bot: Dream = passive income tự động, Likelihood\
+    \ = high (done-for-you),\n      Delay = 1-2 tuần, Effort = low\n(5) Vietnamese\
+    \ Value Equation Worksheet (bảng tính tiếng Việt) (6) Integration với hormozi-pricing\
+    \ (value → price) và hormozi-sales-framework (value → pitch)\n"
+  dependencies: []
+  shared_with:
+  - AlexHormozi
+  - ThaoTran
+  - NguyenNga
+  integration_effort: medium
+  estimated_build_time: 2-3 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: hormozi-pricing
+  priority: MUST
+  category: HORMOZI
+  layer: Operations (Layer 4)
+  parent_skill: hormozi-offer-design
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Hormozi pricing methodology từ $100M Offers: "Charge based on value,
+      not cost." Tích hợp chặt với Value Equation. AlexHormozi agent audit BUILD-REQUIRED.
+      Không có candidate sẵn — pricing strategy là proprietary.
+
+      '
+    notes: 'VyVy cần skill này để: (a) Giải thích giá sản phẩm dựa trên giá trị khách
+      nhận được, (b) Xử lý objection về giá (so sánh với đối thủ), (c) Đề xuất payment
+      plan phù hợp cho khách VN.
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: '(1) Mức giá phải phù hợp thu nhập VN: 9.9M VNĐ = ~1-2 tháng
+      lương trung bình (2) Payment methods VN: chuyển khoản ngân hàng, MoMo, ZaloPay,
+      VNPay, thẻ tín dụng (3) Installment options: trả góp qua thẻ tín dụng (phổ biến
+      ở VN) (4) Price anchoring: so sánh với chi phí tự học (thời gian, rủi ro mất
+      tiền trade thật) (5) VN-specific discount psychology: khách VN thích "giảm giá",
+      "ưu đãi đặc biệt"
+
+      '
+    trading_compliance: '(1) Giá phải niêm yết rõ ràng, không phí ẩn (2) Refund policy
+      phải rõ ràng (7 ngày? 30 ngày?) (3) Nếu có "bảo đảm hoàn tiền", phải ghi rõ
+      điều kiện (4) VAT compliance nếu doanh thu > 100M/năm (5) Không dùng "giá gốc
+      ảo" để tạo cảm giác giảm giá (vi phạm Luật Bảo vệ NTD)
+
+      '
+  classification: BUILD
+  build_notes: "Xây dựng từ Hormozi pricing methodology. Cấu trúc SKILL.md: (1) Value-Based\
+    \ Pricing Calculator: input value equation score → output price range (2) Tier/Packaging\
+    \ Designer: Good/Better/Best structure cho từng sản phẩm (3) Payment Plan Optimizer:\
+    \ trả thẳng vs trả góp (2-3-6 tháng) với ưu đãi (4) Price Anchoring: so sánh giá\
+    \ sản phẩm Hùng AAI với (a) chi phí tự học,\n    (b) rủi ro trading thật, (c)\
+    \ đối thủ cạnh tranh\n(5) Discount Framework: khi nào giảm giá, giảm bao nhiêu,\
+    \ không làm mất giá thương hiệu (6) VN Payment Integration: hướng dẫn tích hợp\
+    \ MoMo, VNPay, bank transfer (7) Objection Scripts về giá: 10 mẫu xử lý objection\
+    \ giá (tiếng Việt) (8) Pricing Compliance Checklist\n"
+  dependencies:
+  - hormozi-value-equation
+  - hormozi-offer-design (AlexHormozi)
+  shared_with:
+  - AlexHormozi
+  integration_effort: medium
+  estimated_build_time: 2-3 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: lead-qualification
+  priority: MUST
+  category: SALES
+  layer: Operations (Layer 4)
+  candidates:
+  - source: fibonalabs/sales-playbook
+    url: https://github.com/fibonalabs/sales-playbook
+    type: Sales Playbook (markdown methodology)
+    license: MIT
+    quality: MEDIUM-HIGH
+    description: 'Có BANT và MEDDIC qualification framework, lead scoring rubric,
+      qualification checklist. MIT license, clean markdown. Là methodology reference
+      tốt nhưng không phải agent skill.
+
+      '
+    security_verdict: CLEAN
+  - source: daveshap/Sales_Playbook
+    url: https://github.com/daveshap/Sales_Playbook
+    type: Sales Playbook (markdown methodology)
+    license: MIT
+    quality: MEDIUM
+    description: 'Qualification framework dựa trên NEED, BUDGET, AUTHORITY, TIMING.
+      Có discovery questions library. Không phải agent skill nhưng là nguồn tham khảo
+      methodology tốt.
+
+      '
+    security_verdict: CLEAN
+  evaluation:
+    license_verdict: PASS (all MIT ✅)
+    security_scan: 'CLEAN — Markdown-only sales playbook. Không có executable code.
+
+      '
+    quality_assessment: 'MEDIUM-HIGH cho methodology, nhưng không có structured SKILL.md
+      format. fibonalabs chi tiết nhất về qualification framework (BANT, MEDDIC, GPCT).
+
+      '
+    gaps_vs_requirement: "(1) Tất cả đều là English, B2B SaaS-focused — không có Vietnam\
+      \ market context (2) Qualification criteria chuẩn Mỹ (annual budget $50K+) —\
+      \ không phù hợp VN (3) Thiếu trading-specific qualification: risk tolerance,\
+      \ trading experience level,\n    technical background (MT4/MT5 familiarity),\
+      \ capital availability\n(4) Thiếu integration với lead-scoring từ NguyenPhuoc\
+      \ (skill contract đã định nghĩa) (5) Không có disqualification criteria (khi\
+      \ nào nên từ chối bán) (6) Thiếu ESP/CRM integration steps cho EspoCRM\n"
+    vietnam_adaptation: "(1) Thay Budget question: hỏi về mức sẵn sàng đầu tư cho\
+      \ education/tools\n    (người VN ngại nói thẳng về tiền → cần hỏi khéo)\n(2)\
+      \ Authority: ở VN thường là self-decision (cá nhân tự quyết), không phải\n \
+      \   multi-stakeholder như B2B Mỹ\n(3) Thêm Vietnam-specific qualifiers: nguồn\
+      \ thu nhập, nghề nghiệp, tuổi,\n    mục tiêu tài chính (mua nhà, xe, nghỉ hưu\
+      \ sớm...)\n(4) Communication channel preference: Zalo, Messenger, Phone call\n"
+    trading_compliance: "(1) Phải verify khách hàng ≥ 18 tuổi (2) Phải xác định risk\
+      \ profile trước khi tư vấn sản phẩm (3) Nếu khách nói \"muốn kiếm tiền nhanh\"\
+      \ → phải flag high-risk, cần\n    education trước khi bán (prevent mis-selling)\n\
+      (4) Phải document qualification decision để audit trail\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Adopt BANT+MEDDIC framework từ fibonalabs/sales-playbook làm base
+  - 'Việt hóa toàn bộ: qualification questions, scoring rubric, script'
+  - 'Thêm Trading-specific qualifiers: experience, capital, risk tolerance, tech skills'
+  - 'Thêm Disqualification Checklist: khi nào KHÔNG NÊN bán (over-leveraged, gambler
+    mindset, <18t)'
+  - 'Tích hợp contract với NguyenPhuoc: input = lead score (0-100), output = qualification
+    decision'
+  - 'Thêm EspoCRM integration: cách update lead status trong CRM sau qualification'
+  - 'Thêm speed-to-lead SLA: qualification phải hoàn thành trong X giờ sau khi nhận
+    lead'
+  - Dịch toàn bộ qualification script sang tiếng Việt (keep bilingual cho trading
+    terms)
+  dependencies:
+  - lead-scoring (NguyenPhuoc)
+  - icp-persona-design (AlexHormozi)
+  import_source: fibonalabs/sales-playbook (methodology) + daveshap/Sales_Playbook
+    (supplementary)
+  integration_effort: medium
+  estimated_build_time: 2-3 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: discovery
+  priority: MUST
+  category: SALES
+  layer: Operations (Layer 4)
+  candidates:
+  - source: daveshap/Sales_Playbook
+    url: https://github.com/daveshap/Sales_Playbook
+    type: Sales Playbook (markdown)
+    license: MIT
+    quality: MEDIUM
+    description: 'Discovery questions library dựa trên SPIN Selling (Situation, Problem,
+      Implication, Need-Payoff). Có structured discovery call template. MIT license,
+      clean.
+
+      '
+    security_verdict: CLEAN
+  - source: fibonalabs/sales-playbook
+    url: https://github.com/fibonalabs/sales-playbook
+    type: Sales Playbook (markdown)
+    license: MIT
+    quality: MEDIUM
+    description: 'Discovery section: pre-call research, discovery question bank, active
+      listening framework, note-taking template.
+
+      '
+    security_verdict: CLEAN
+  - source: Known methodology
+    url: https://huthwaiteinternational.com/spin-selling/
+    type: Commercial methodology
+    license: Commercial
+    quality: HIGH (industry standard)
+    description: 'SPIN Selling (Situation, Problem, Implication, Need-Payoff) — gold
+      standard cho discovery. Không phải open-source nhưng là methodology nền tảng
+      để build skill. Có thể tham khảo sách + tài liệu công khai.
+
+      '
+    security_verdict: N/A
+  evaluation:
+    license_verdict: PASS/SYNTHESIZE (MIT cho GitHub repos, SPIN là methodology reference)
+    security_scan: CLEAN
+    quality_assessment: 'daveshap MEDIUM — có SPIN framework nhưng chưa đầy đủ cho
+      trading industry. fibonalabs MEDIUM — discovery section hữu ích, đặc biệt pre-call
+      research. SPIN methodology HIGH — framework đã được kiểm chứng 30+ năm. → Cần
+      SYNTHESIZE từ 3 nguồn.
+
+      '
+    gaps_vs_requirement: "(1) SPIN được thiết kế cho B2B complex sale — cần adapt\
+      \ cho B2C trading education (2) Thiếu discovery cho trading context cụ thể:\n\
+      \    - Experience questions: Đã trade bao lâu? Dùng nền tảng nào? Strategy gì?\n\
+      \    - Pain questions: Thua lỗ bao nhiêu? Mất bao lâu để học? Thiếu edge gì?\n\
+      \    - Aspiration questions: Muốn đạt được gì với trading? Mục tiêu thu nhập?\n\
+      (3) Thiếu pre-discovery research framework (check lead source, previous interactions)\
+      \ (4) Thiếu Vietnam cultural adaptation: cách hỏi gián tiếp, không hỏi thẳng\
+      \ vào\n    vấn đề tài chính cá nhân (người Việt nhạy cảm)\n(5) Thiếu EspoCRM\
+      \ integration: template ghi chép discovery call vào CRM\n"
+    vietnam_adaptation: "(1) Discovery phải bắt đầu bằng small talk + relationship\
+      \ building\n    (khác với straight-to-business của phương Tây)\n(2) Hỏi về tài\
+      \ chính cá nhân phải tế nhị: \"Anh/chị đã có kế hoạch đầu tư\n    bao nhiêu\
+      \ cho việc học trading chưa ạ?\" thay vì \"Ngân sách của anh là bao nhiêu?\"\
+      \n(3) Timeline expectation: khách VN thường muốn kết quả nhanh → cần discovery\n\
+      \    để set realistic expectation ngay từ đầu\n(4) Vietnamese discovery script\
+      \ phải tự nhiên, conversational, không robotic\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Adopt SPIN Selling framework làm structural backbone
+  - Merge discovery questions từ daveshap + fibonalabs
+  - Việt hóa toàn bộ discovery script (natural conversational Vietnamese)
+  - Thêm Trading-specific SPIN questions cho từng sản phẩm Hùng AAI
+  - Xây dựng Discovery Call Template (30-45 phút structure)
+  - 'Thêm Pre-Discovery Research Checklist: check CRM history, lead source, prior
+    interactions'
+  - 'Thêm Active Listening Framework: cách paraphrase, confirm, note-taking'
+  - 'Tích hợp EspoCRM: template ghi chép discovery findings vào CRM'
+  - 'Thêm Red Flag Detection: phát hiện gambler mindset, unrealistic expectations,
+    over-leveraged'
+  dependencies:
+  - lead-qualification
+  - hormozi-sales-framework
+  - icp-persona-design (AlexHormozi)
+  import_source: SPIN Selling methodology + daveshap/Sales_Playbook + fibonalabs/sales-playbook
+  integration_effort: medium
+  estimated_build_time: 2-3 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: consultative-selling
+  priority: MUST
+  category: SALES
+  layer: Operations (Layer 4)
+  candidates:
+  - source: daveshap/Sales_Playbook
+    url: https://github.com/daveshap/Sales_Playbook
+    type: Sales Playbook (markdown)
+    license: MIT
+    quality: MEDIUM
+    description: 'Consultative approach section: trust-building, solution selling,
+      buyer enablement, educational selling. Kết hợp với discovery.
+
+      '
+    security_verdict: CLEAN
+  - source: HubSpot/sales-enablement-certification
+    url: https://github.com/HubSpot/sales-enablement-certification
+    type: Certification materials (markdown)
+    license: Apache-2.0
+    quality: MEDIUM-HIGH
+    description: 'HubSpot sales methodology: inbound sales, consultative approach,
+      buyer''s journey alignment, trust-building framework. Apache-2.0 license, educational
+      content.
+
+      '
+    security_verdict: CLEAN
+  evaluation:
+    license_verdict: PASS (MIT + Apache-2.0 ✅)
+    security_scan: CLEAN
+    quality_assessment: 'HubSpot MEDIUM-HIGH — well-structured consultative selling
+      methodology, có buyer-centric approach rõ ràng. daveshap MEDIUM — bổ sung practical
+      scripts. Cả hai thiên về B2B SaaS.
+
+      '
+    gaps_vs_requirement: "(1) Consultative selling cho trading education khác với\
+      \ B2B SaaS:\n    - Khách hàng thường không biết họ cần gì (không như business\
+      \ buyer)\n    - Cần education trước khi sell (dạy họ về trading trước khi bán\
+      \ khóa học)\n    - Trust-building quan trọng hơn nhiều (do industry có nhiều\
+      \ scam)\n(2) Thiếu Vietnam context: cách xây dựng trust với khách VN (khác Mỹ)\
+      \ (3) Thiếu compliance integration: consultative ≠ mis-selling, phải tuân thủ\
+      \ (4) Thiếu transition từ educational → commercial conversation một cách tự\
+      \ nhiên\n"
+    vietnam_adaptation: "(1) Trust-building ở VN: cần thời gian, social proof (người\
+      \ thật review),\n    transparent về rủi ro, không \"vẽ\" lợi nhuận\n(2) Education-first\
+      \ approach: cho khách trải nghiệm free content, free\n    indicator, free analysis\
+      \ trước khi pitch\n(3) Relationship building: nhắn tin Zalo hỏi thăm, chúc mừng\
+      \ sinh nhật,\n    gửi bài phân tích thị trường định kỳ\n(4) Tone: \"người anh/người\
+      \ chị đi trước chia sẻ kinh nghiệm\" thay vì\n    \"chuyên gia bán hàng\"\n"
+    trading_compliance: "(1) Không được tư vấn đầu tư nếu không có chứng chỉ (UBCKNN)\
+      \ (2) Phải phân biệt rõ: đây là khóa HỌC, không phải dịch vụ TƯ VẤN ĐẦU TƯ (3)\
+      \ Không recommend specific trade entries/exits (4) Mọi case study, backtest\
+      \ phải có disclaimer: \"Kết quả quá khứ không\n    đảm bảo hiệu suất tương lai\"\
+      \n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Adopt HubSpot consultative selling framework làm base
+  - Merge practical scripts từ daveshap/Sales_Playbook
+  - 'Việt hóa toàn bộ methodology: trust-building, educational selling, transition
+    scripts'
+  - 'Thêm Trading Education Sales Model: Educate → Demonstrate → Invite → Close'
+  - Xây dựng Trust-Building Playbook cho thị trường VN (Zalo, Facebook, YouTube)
+  - 'Thêm Compliance Gate: trước mỗi lần chuyển từ education sang sales, kiểm tra
+    compliance'
+  - Dịch toàn bộ conversation script sang tiếng Việt tự nhiên
+  - Tích hợp với objection-handling và proposal-writing
+  dependencies:
+  - hormozi-sales-framework
+  - discovery
+  - hormozi-value-equation
+  - hormozi-pricing
+  import_source: HubSpot/sales-enablement + daveshap/Sales_Playbook
+  integration_effort: high
+  estimated_build_time: 3-4 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: objection-handling
+  priority: MUST
+  category: SALES
+  layer: Operations (Layer 4)
+  candidates:
+  - source: alexanderjarvis/sales-objection-handling
+    url: https://github.com/alexanderjarvis/sales-objection-handling
+    type: Objection Response Library (markdown)
+    license: MIT
+    quality: MEDIUM-HIGH
+    description: 'Categorized objection library với LAER framework (Listen, Acknowledge,
+      Explore, Respond). 50+ objection categories: price, timing, need, trust, authority,
+      competition. MIT license, clean markdown.
+
+      '
+    security_verdict: CLEAN
+  - source: daveshap/Sales_Playbook
+    url: https://github.com/daveshap/Sales_Playbook
+    type: Sales Playbook (markdown)
+    license: MIT
+    quality: MEDIUM
+    description: 'Objection handling section: common objections + response templates,
+      objection prevention (address before they arise), role-play scripts.
+
+      '
+    security_verdict: CLEAN
+  - source: fibonalabs/sales-playbook
+    url: https://github.com/fibonalabs/sales-playbook
+    type: Sales Playbook (markdown)
+    license: MIT
+    quality: MEDIUM
+    description: 'Objection handling matrix: category → objection → root cause → response
+      template. Structured và có thể dùng làm template để customize.
+
+      '
+    security_verdict: CLEAN
+  evaluation:
+    license_verdict: PASS (all MIT ✅)
+    security_scan: CLEAN
+    quality_assessment: 'alexanderjarvis HIGH — LAER framework rất tốt, objection
+      library comprehensive nhất. daveshap MEDIUM — có objection prevention approach
+      (Hormozi-style). fibonalabs MEDIUM — structured matrix dễ customize. Cả 3 đều
+      là English, B2B SaaS focus.
+
+      '
+    gaps_vs_requirement: "(1) Objection categories là B2B SaaS (enterprise budget,\
+      \ IT security review,\n    competitor feature comparison) — không phù hợp trading\
+      \ education\n(2) Thiếu trading-specific objections:\n    - \"Trading là cờ bạc\"\
+      \ / \"Đánh bạc online\"\n    - \"Tôi đã thử nhiều khóa học rồi, không hiệu quả\"\
+      \n    - \"Bot có thực sự kiếm được tiền không?\"\n    - \"Sợ mất tiền oan\"\
+      \ / \"Scam không?\"\n    - \"Đắt quá, tôi tự học trên YouTube được\"\n    -\
+      \ \"Tôi không có thời gian học\"\n    - \"Sợ không hiểu vì không biết code/lập\
+      \ trình\"\n    - \"Thị trường đang xấu, để lúc khác\"\n(3) Thiếu Vietnam context:\
+      \ cách người Việt nói \"không\" gián tiếp\n    (không từ chối thẳng như phương\
+      \ Tây)\n(4) Thiếu objection prevention (Hormozi approach) — giải quyết objection\n\
+      \    trước khi khách nói ra\n"
+    vietnam_adaptation: '(1) Objection responses bằng tiếng Việt tự nhiên, không dịch
+      word-for-word (2) Cách xử lý "để em/chị suy nghĩ thêm" (VN-specific — polite
+      refusal) (3) Cách xử lý khi khách nói "nói với vợ/chồng đã" (family decision-making)
+      (4) Zalo-specific objection handling (khác với phone call/face-to-face)
+
+      '
+    trading_compliance: "(1) Khi khách hỏi \"có chắc chắn kiếm được tiền không?\"\
+      \ → KHÔNG ĐƯỢC trả lời\n    \"có\", phải redirect về education value + realistic\
+      \ expectation\n(2) Không dùng backtest data hoặc live trade record để \"chứng\
+      \ minh\" lợi nhuận\n    tương lai\n(3) Nếu khách hỏi về managed account/bot\
+      \ auto-trade → phải tuân thủ quy định\n    về quản lý tài sản (nếu có)\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Adopt LAER framework (alexanderjarvis) làm structural backbone
+  - Merge objection prevention approach từ daveshap (Hormozi-style)
+  - 'Việt hóa toàn bộ: objection library, response templates, role-play scripts'
+  - Thêm 15+ trading-specific objections (xem danh sách gaps phía trên)
+  - 'Thêm Vietnam-specific objections: ''để suy nghĩ'', ''hỏi vợ/chồng'', ''so sánh
+    giá'''
+  - 'Xây dựng Objection Response Matrix: Objection → Root Cause → LAER Response'
+  - 'Thêm Role-Play Scripts: 10 scenario training scripts cho VyVy practice'
+  - 'Tích hợp objection data vào CRM: ghi nhận objection pattern để cải thiện'
+  - 'Thêm Compliance Check: mỗi response template phải qua compliance review'
+  - 'Thêm Escalation Protocol: objection nào escalate lên LinhAn/Hùng'
+  dependencies:
+  - hormozi-sales-framework
+  - consultative-selling
+  - hormozi-pricing
+  import_source: alexanderjarvis/sales-objection-handling + daveshap/Sales_Playbook
+  integration_effort: high
+  estimated_build_time: 3-4 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: follow-up
+  priority: MUST
+  category: SALES
+  layer: Operations (Layer 4)
+  candidates:
+  - source: fibonalabs/sales-playbook
+    url: https://github.com/fibonalabs/sales-playbook
+    type: Sales Playbook (markdown)
+    license: MIT
+    quality: MEDIUM
+    description: 'Follow-up cadence section: email sequences, call cadence, multi-channel
+      follow-up (email + LinkedIn + phone). Có timing templates (Day 1, 3, 7, 14).
+
+      '
+    security_verdict: CLEAN
+  - source: daveshap/Sales_Playbook
+    url: https://github.com/daveshap/Sales_Playbook
+    type: Sales Playbook (markdown)
+    license: MIT
+    quality: MEDIUM
+    description: 'Follow-up framework: value-add follow-ups (không chỉ "checking in"),
+      content-based follow-ups, sequence design.
+
+      '
+    security_verdict: CLEAN
+  evaluation:
+    license_verdict: PASS (all MIT ✅)
+    security_scan: CLEAN
+    quality_assessment: 'fibonalabs MEDIUM — cadence structure tốt, timing science-based.
+      daveshap MEDIUM — value-add approach phù hợp với Hormozi philosophy. Cả hai
+      đều email/phone-centric, không có Zalo/Messenger.
+
+      '
+    gaps_vs_requirement: "(1) Kênh follow-up ở VN khác hoàn toàn: Zalo (chính), Messenger,\n\
+      \    Phone call (ít dùng email cho follow-up cá nhân)\n(2) Thiếu multi-channel\
+      \ sequence: Zalo text → Zalo voice → Messenger → Phone (3) Thiếu content-based\
+      \ follow-up: gửi bài phân tích market, video hướng dẫn\n    miễn phí giữa các\
+      \ lần follow-up (giữ engagement)\n(4) Thiếu CRM integration: auto-reminder,\
+      \ follow-up task tracking (5) Thiếu \"break-up\" sequence: khi nào nên ngừng\
+      \ follow-up (6) Timing khác VN: giờ vàng nhắn tin (7-9h tối), không nhắn giờ\
+      \ làm việc (7) Thiếu special occasion follow-up: Tết, sinh nhật, lễ VN\n"
+    vietnam_adaptation: "(1) Zalo-first approach: template Zalo text, Zalo voice message,\
+      \ Zalo OA (2) Timing: 7-9h tối là giờ vàng, tránh 8h-17h (giờ làm việc) (3)\
+      \ Follow-up content: gửi video YouTube của Hùng, bài phân tích chart,\n    tài\
+      \ liệu free làm quà\n(4) Personal touch: nhớ tên, nghề nghiệp, mối quan tâm\
+      \ của từng lead (5) Tết follow-up đặc biệt: lì xì digital, chúc Tết, ưu đãi\
+      \ đầu năm\n"
+    trading_compliance: '(1) Mỗi follow-up message phải có risk disclaimer nếu đề
+      cập đến trading (2) Không spam — tuân thủ Nghị định 91/2020/NĐ-CP về chống thư
+      rác (3) Phải có opt-out mechanism rõ ràng
+
+      '
+  classification: CUSTOMIZE
+  customize_actions:
+  - Adopt cadence structure + value-add approach từ fibonalabs + daveshap
+  - 'Việt hóa toàn bộ: Zalo-first with multi-channel orchestration'
+  - Xây dựng Follow-up Sequence cho từng sản phẩm + từng lead status
+  - 'Thêm Content Library: link đến video/bài viết/tài liệu free để gửi kèm'
+  - 'Thêm Vietnam Timing Calendar: optimal send times, Tết schedule, weekend rules'
+  - 'Thêm Break-up / Dormant Rules: khi nào ngừng follow-up, khi nào re-engage'
+  - 'Thêm EspoCRM integration: task creation, reminder, follow-up log'
+  - 'Thêm Special Occasion Templates: Tết, sinh nhật, lễ 30/4, 2/9, Giáng sinh'
+  - 'Thêm Follow-up Analytics: open rate, response rate, conversion per sequence'
+  - Dịch toàn bộ templates sang tiếng Việt (tone thân thiện, tự nhiên)
+  dependencies:
+  - crm-discipline
+  - lead-qualification
+  - consultative-selling
+  import_source: fibonalabs/sales-playbook + daveshap/Sales_Playbook (cadence methodology)
+  integration_effort: medium
+  estimated_build_time: 2-3 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: proposal-writing
+  priority: MUST
+  category: SALES
+  layer: Operations (Layer 4)
+  candidates:
+  - source: fibonalabs/sales-playbook
+    url: https://github.com/fibonalabs/sales-playbook
+    type: Sales Playbook (markdown)
+    license: MIT
+    quality: MEDIUM
+    description: 'Proposal section: structure template, executive summary, solution
+      overview, pricing, timeline, terms. MIT license, standard B2B proposal format.
+
+      '
+    security_verdict: CLEAN
+  - source: proposify/bidsketch (commercial tools)
+    url: https://www.proposify.com/proposal-templates/
+    type: Commercial templates
+    license: Commercial
+    quality: HIGH
+    description: 'Professional proposal templates. Có thể tham khảo structure nhưng
+      không import được. Là nguồn tham khảo thiết kế.
+
+      '
+    security_verdict: N/A
+  evaluation:
+    license_verdict: PASS (MIT ✅ cho fibonalabs, commercial reference-only cho Proposify)
+    security_scan: CLEAN
+    quality_assessment: 'fibonalabs MEDIUM — proposal structure cơ bản, tốt cho B2B.
+      Thiếu design elements, thiếu pricing justification section.
+
+      '
+    gaps_vs_requirement: "(1) Proposal cho trading education/product khác B2B service\
+      \ proposal:\n    cần education component + social proof + risk disclaimer\n\
+      (2) Thiếu Hormozi value-first approach: proposal phải show VALUE trước PRICE\
+      \ (3) Thiếu Vietnam-specific elements: ngôn ngữ, currency (VNĐ), payment methods\
+      \ (4) Thiếu product-specific templates:\n    - Khóa học MQL5: curriculum overview\
+      \ + learning outcomes + support\n    - OPC Challenge: challenge rules + timeline\
+      \ + prize structure\n    - Custom Bot: technical spec + delivery timeline +\
+      \ support + warranty\n    - MQL5 Project: scope + milestones + deliverables\
+      \ + terms\n(5) Thiếu compliance section: risk disclaimer, refund policy, terms\
+      \ & conditions (6) Thiếu visual elements: charts, screenshots, testimonials\
+      \ layout\n"
+    vietnam_adaptation: '(1) Proposal bằng tiếng Việt, chuyên nghiệp nhưng dễ hiểu
+      (2) Format: PDF (chuẩn VN), có thể gửi qua Zalo/email (3) Payment section: giá
+      VNĐ, các phương thức thanh toán VN (4) Testimonials từ khách hàng VN (có ảnh
+      + tên thật nếu được phép) (5) "Lời cam kết" section (phù hợp văn hóa VN)
+
+      '
+    trading_compliance: '(1) Phải có Risk Disclaimer ở đầu proposal (2) Phải có Terms
+      & Conditions rõ ràng (3) Refund/Cancellation policy rõ ràng (4) Không hứa kết
+      quả tài chính cụ thể (5) Nếu có "bảo đảm" → ghi rõ điều kiện
+
+      '
+  classification: CUSTOMIZE
+  customize_actions:
+  - Adopt proposal structure từ fibonalabs làm skeleton
+  - Tham khảo design/template từ Proposify (commercial reference)
+  - 'Việt hóa toàn bộ template: ngôn ngữ, currency, payment methods'
+  - Xây dựng 4 Product-Specific Proposal Templates (MQL5 Course, OPC Challenge, Custom
+    Bot, Project)
+  - 'Thêm Hormozi Value-First section: Value Equation summary trước Pricing'
+  - 'Thêm Social Proof section: testimonials, case studies (compliance-checked)'
+  - 'Thêm Compliance section: Risk Disclaimer, Terms, Refund Policy'
+  - 'Thêm Payment Options: bank transfer, MoMo, VNPay, installment via credit card'
+  - Thêm Next Steps + CTA rõ ràng
+  - 'Tích hợp CRM: proposal status tracking, auto-reminder nếu chưa phản hồi'
+  dependencies:
+  - hormozi-value-equation
+  - hormozi-pricing
+  - hormozi-sales-framework
+  - consultative-selling
+  import_source: fibonalabs/sales-playbook (structure) + Proposify (design reference)
+  integration_effort: medium
+  estimated_build_time: 2-3 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: crm-discipline
+  priority: MUST
+  category: SALES
+  layer: Operations (Layer 4)
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Không có agent skill cụ thể cho "CRM discipline". Có các bài viết
+      về CRM best practices (HubSpot, Salesforce blogs) nhưng không phải agent skill.
+      CRM discipline là thói quen + quy trình vận hành CRM, cần BUILD từ EspoCRM-specific
+      workflow.
+
+      '
+    notes: 'VyVy cần skill này để duy trì CRM hygiene: cập nhật lead status, log tương
+      tác, set follow-up tasks, maintain data accuracy. Skill này đặc thù cho EspoCRM
+      + quy trình của Hùng AAI.
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: "(1) CRM fields bằng tiếng Việt (hoặc bilingual) (2) Lead\
+      \ status labels bằng tiếng Việt: Mới → Đã liên hệ → Đang tư vấn →\n    Gửi proposal\
+      \ → Chốt → Won/Lost\n(3) Follow-up task description bằng tiếng Việt (4) Integration\
+      \ với Zalo (nếu có Zalo OA API)\n"
+    trading_compliance: '(1) CRM data là dữ liệu cá nhân → tuân thủ Nghị định 13/2023/NĐ-CP
+      (PDPL) (2) Không lưu thông tin tài chính nhạy cảm trên CRM nếu không được mã
+      hóa (3) Audit trail: mọi thay đổi lead status phải có timestamp + user (4) Data
+      retention policy: xóa data khách hàng sau X năm nếu không active
+
+      '
+  classification: BUILD
+  build_notes: "Xây dựng CRM discipline skill đặc thù cho EspoCRM + quy trình Hùng\
+    \ AAI. Cấu trúc SKILL.md: (1) CRM Hygiene Rules:\n    - Cập nhật lead status trong\
+    \ vòng 1 giờ sau mỗi tương tác\n    - Log đầy đủ: date, channel, summary, outcome,\
+    \ next action\n    - Không để lead \"mồ côi\" (không có next action > 7 ngày)\n\
+    \    - Data accuracy: verify phone, email, name trước khi save\n(2) Lead Status\
+    \ Flow (EspoCRM-specific):\n    - New → Contacted → Qualified → Discovery Done\
+    \ → Proposal Sent →\n      Negotiation → Won / Lost / Dormant\n    - Mỗi status\
+    \ transition có required fields\n(3) Daily/Weekly CRM Routine:\n    - Morning:\
+    \ check new leads, prioritize hot leads\n    - After each interaction: log immediately\n\
+    \    - End of day: update all statuses, set tomorrow's tasks\n    - Weekly: pipeline\
+    \ review, cleanup stale leads, report to LinhAn\n(4) CRM Fields Template (EspoCRM):\n\
+    \    - Lead fields: name, phone, email, source, score, status, assigned_to\n \
+    \   - Interaction log: date, type (call/Zalo/email/meeting), summary, outcome\n\
+    \    - Task fields: due_date, priority, type (follow-up/send proposal/call)\n\
+    (5) EspoCRM Quick Reference:\n    - Các thao tác cơ bản: create lead, update status,\
+    \ log call, create task\n    - Các báo cáo: pipeline report, activity report,\
+    \ conversion report\n    - Integration notes: Zalo webhook, email sync\n(6) CRM\
+    \ Discipline Scorecard: tự đánh giá hàng tuần\n    - Tỷ lệ lead có status updated\
+    \ < 24h\n    - Tỷ lệ interaction được log\n    - Tỷ lệ lead \"mồ côi\" (no next\
+    \ action)\n    - Data accuracy score\n(7) Data Privacy Checklist (PDPL compliance)\n"
+  dependencies:
+  - espocrm-operations (NguyenPhuoc)
+  - pipeline-design (NguyenPhuoc)
+  - lead-lifecycle (NguyenPhuoc)
+  shared_with:
+  - NguyenPhuoc
+  integration_effort: high
+  estimated_build_time: 2-3 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: ethical-selling
+  priority: MUST
+  category: SALES
+  layer: Foundation (Layer 0) — Cross-cutting
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Ethical selling principles tồn tại dưới dạng bài viết/blog (HubSpot,
+      Salesforce, RAIN Group) nhưng không có agent skill. Có các resource về "ethical
+      selling framework" nhưng là commercial hoặc non-code. HubSpot/sales-enablement-certification
+      có section về ethical selling nhưng là text-based certification material, không
+      phải agent skill.
+
+      '
+    notes: 'Ethical selling là cross-cutting skill (Layer 0), quan trọng với VyVy
+      vì sản phẩm tài chính dễ gây mis-selling. Cần BUILD từ đầu dựa trên quy định
+      Việt Nam + trading-specific ethics.
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: "(1) Tuân thủ Luật Bảo vệ Quyền lợi Người tiêu dùng 2010:\n\
+      \    - Cung cấp thông tin đầy đủ, chính xác\n    - Không quảng cáo gian dối\n\
+      \    - Không gây nhầm lẫn cho khách hàng\n(2) Văn hóa kinh doanh VN: \"bán hàng\
+      \ có tâm\", \"uy tín là vàng\" (3) Word-of-mouth risk ở VN: 1 khách không hài\
+      \ lòng → mất 10 khách tiềm năng\n    (cộng đồng trading VN rất connected)\n"
+    trading_compliance: "(1) TUYỆT ĐỐI KHÔNG:\n    - Hứa lợi nhuận (% returns)\n \
+      \   - Cam kết kết quả giao dịch\n    - So sánh với sản phẩm tài chính khác một\
+      \ cách misleading\n    - Dùng FOMO để ép mua\n    - Che giấu rủi ro\n    - Bán\
+      \ sản phẩm không phù hợp (mis-selling)\n(2) PHẢI:\n    - Giải thích rõ sản phẩm\
+      \ là EDUCATION, không phải investment advice\n    - Risk disclaimer trong mọi\
+      \ tài liệu\n    - Refund policy rõ ràng\n    - Cho khách thời gian suy nghĩ\
+      \ (cooling-off period)\n    - Từ chối bán nếu khách không phù hợp\n(3) Quy định\
+      \ cụ thể:\n    - Nghị định 156/2020/NĐ-CP: xử phạt vi phạm trong lĩnh vực chứng\
+      \ khoán\n    - Nghị định 70/2021/NĐ-CP: quảng cáo\n    - Luật Chứng Khoán 2019\
+      \ (sửa đổi 2022)\n    - Nghị định 13/2023/NĐ-CP: bảo vệ dữ liệu cá nhân\n"
+  classification: BUILD
+  build_notes: "Xây dựng ethical selling framework cho trading education/products\
+    \ tại VN. Cấu trúc SKILL.md: (1) Core Ethical Principles:\n    - Transparency:\
+    \ nói rõ sản phẩm làm được gì, KHÔNG làm được gì\n    - Suitability: chỉ bán cho\
+    \ khách phù hợp\n    - No Misrepresentation: không nói quá, không vẽ\n    - Informed\
+    \ Consent: khách hiểu rõ mới mua\n    - Right to Refuse: quyền từ chối khách không\
+    \ phù hợp\n(2) Ethical Decision Framework:\n    - Trước mỗi sales action → hỏi\
+    \ 3 câu:\n      a) Điều này có lợi nhất cho khách hàng không?\n      b) Khách\
+    \ hàng có hiểu rõ họ đang mua gì không?\n      c) Nếu công khai cuộc trò chuyện\
+    \ này, mình có thấy xấu hổ không?\n(3) DO / DON'T Checklist:\n    - DO: giáo dục\
+    \ trước khi bán, transparent pricing, risk disclaimer...\n    - DON'T: profit\
+    \ promise, FOMO, pressure tactics, hidden fees...\n(4) Trading-Specific Ethics:\n\
+    \    - Phân biệt rõ: EDUCATION vs INVESTMENT ADVICE\n    - Bot/EA: nói rõ bot\
+    \ tự động trade → vẫn có rủi ro, không phải \"máy in tiền\"\n    - Backtest: phải\
+    \ ghi rõ \"past performance ≠ future results\"\n(5) Vietnam Regulatory Compliance\
+    \ Matrix:\n    - Luật Chứng Khoán 2019/2022\n    - NĐ 156/2020/NĐ-CP, NĐ 70/2021/NĐ-CP,\
+    \ NĐ 13/2023/NĐ-CP\n    - Luật BVQLNTD 2010\n    - Các mức phạt vi phạm\n(6) Self-Audit\
+    \ Protocol:\n    - Hàng tuần review 5 sales conversation ngẫu nhiên → check ethical\
+    \ compliance\n    - Flag và báo cáo LinhAn nếu phát hiện vi phạm\n(7) Templates:\n\
+    \    - Risk Disclaimer Template (bắt buộc trong mọi proposal/contract)\n    -\
+    \ Refund Policy Template\n    - Suitability Questionnaire\n    - Cooling-off Period\
+    \ Notice\n"
+  dependencies: []
+  shared_with:
+  - AlexHormozi
+  - NguyenNga
+  integration_effort: medium
+  estimated_build_time: 2-3 ngày
+  agent: VyVy (SalesOps)
+  agent_folder: vy-vy
+- skill_id: hormozi-customer-ascension
+  priority: MUST
+  category: HORMOZI
+  layer: Strategy (Layer 1)
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Chỉ có tài liệu sách/khóa học Hormozi ($100M Offers), không có open-source
+      agent skill. AlexHormozi agent (cùng phòng) đã audit skill này với classification
+      BUILD — sẽ dùng chung.
+
+      '
+    notes: 'Customer Ascension / Value Ladder là framework độc quyền của Alex Hormozi:
+      Free Lead Magnet → Low-Ticket → Mid-Ticket → High-Ticket → Continuity. Mục tiêu
+      tối đa hóa Customer Lifetime Value (LTV). NguyenNga là người thực thi ascension
+      path cho khách hàng sau khi AlexHormozi thiết kế.
+
+      '
+  evaluation:
+    license: N/A
+    security: N/A (không import code bên ngoài)
+    quality: N/A
+    vietnam_adaptation: 'Ascension path cần phù hợp với khả năng chi trả của khách
+      hàng VN: Free (YouTube, group Zalo) → Mini-course (500K-2M VND) → Khóa MQL5
+      chính (5-15M) → OPC Challenge (20-50M) → Mentorship 1:1 (50-200M). Cần tính
+      toán price point theo từng segment khách hàng VN.
+
+      '
+  classification: BUILD
+  build_notes: 'Xây dựng từ Hormozi framework ($100M Offers, ascension model). Cấu
+    trúc: (1) Value Ladder map cho sản phẩm Hùng AAI (free → paid → premium) (2) Ascension
+    trigger points: khi nào khách sẵn sàng lên tier tiếp theo (3) Cross-sell/upsell
+    recommendation engine giữa các sản phẩm (4) LTV calculator với cohort analysis
+    (5) Reactivation campaign cho khách hàng ngưng mua (6) Việt hóa toàn bộ: giá VND,
+    payment methods VN, tâm lý mua hàng VN
+
+    '
+  dependencies:
+  - hormozi-value-equation
+  - hormozi-pricing
+  shared_with:
+  - AlexHormozi
+  tool_dependencies: []
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: customer-onboarding
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Execution (Layer 3)
+  candidates:
+  - source: citizenjosh/customer-success-skills/02-onboarding
+    url: https://github.com/citizenjosh/customer-success-skills/tree/main/skills-library/02-onboarding
+    type: Agent Skill collection (8 markdown files)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Bộ 8 onboarding skills: 006-Outcome Intent (xác định VRE/ROI target),
+      007-Activation Milestone (behavioral anchor cho onboarding success), 008-Signup
+      Friction (giảm ma sát đăng ký), 009-Persona Pathing (onboarding theo persona),
+      010-Contextual Hints (in-app guidance), 011-Config Validation (kiểm tra cấu
+      hình), 012-Team Collab (multi-user onboarding), 013-TTFV Measure (Time to First
+      Value measurement).
+
+      '
+  - source: LukeJMadden/Veltrix-skills/skills/business/customer-success
+    url: https://github.com/LukeJMadden/Veltrix-skills/blob/main/skills/business/customer-success/SKILL.md
+    type: Agent Skill (single SKILL.md)
+    license: MIT ✅
+    version: 1.0.0
+    quality: MEDIUM
+    description: 'Single-file CS skill, có section onboarding cơ bản. Nhẹ hơn citizenjosh
+      nhưng MIT license — có thể dùng làm base skeleton.
+
+      '
+  evaluation:
+    license_verdict: 'citizenjosh: PASS với điều kiện Internal Use + Share-Back +
+      Attribution. Veltrix: PASS (MIT, không điều kiện).
+
+      '
+    security_scan: 'CLEAN — Markdown only, không executable code, không network calls.
+
+      '
+    quality_assessment: 'citizenjosh HIGH — 8 skill chuyên biệt, mỗi skill có Objective/Inputs/
+      Logic/Guardrails rõ ràng. Bao phủ toàn bộ onboarding journey từ pre-signup đến
+      time-to-first-value.
+
+      '
+    gaps_vs_requirement: "(1) Thiếu Vietnam context: sản phẩm Hùng AAI là khóa học\
+      \ + bot trading,\n    không phải SaaS — onboarding flow khác biệt\n(2) Cần define\
+      \ \"Activation Event\" cho từng sản phẩm: với khóa MQL5 =\n    hoàn thành bài\
+      \ 1 + chạy EA đầu tiên; với OPC Challenge = pass Phase 1\n(3) Onboarding cho\
+      \ sản phẩm tài chính cần thêm risk disclosure step (4) Cần Việt hóa toàn bộ:\
+      \ welcome email, hướng dẫn, video onboarding (5) Tích hợp với EspoCRM để track\
+      \ onboarding progress (6) Cần thêm onboarding cho khách hàng không technical\
+      \ (bot trading)\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Lấy core structure từ citizenjosh onboarding bundle (006-013)
+  - Thiết kế Activation Event cụ thể cho từng sản phẩm Hùng AAI
+  - 'Việt hóa toàn bộ: welcome sequence, onboarding email, hướng dẫn video script'
+  - Thêm risk disclosure step cho sản phẩm tài chính
+  - 'Tích hợp EspoCRM tracking: onboarding stage, completion %, time-to-activate'
+  - Thêm onboarding path riêng cho non-technical users (bot trading)
+  - Thêm Zalo/Telegram group invitation vào onboarding flow
+  dependencies:
+  - hormozi-customer-ascension
+  import_source: citizenjosh/customer-success-skills (02-onboarding)
+  import_commit: latest (main, 2026-06-11)
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: activation
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Execution (Layer 3)
+  candidates:
+  - source: citizenjosh/customer-success-skills/02-onboarding/007-activation-milestone.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/02-onboarding/007-activation-milestone.md
+    type: Agent Skill (single markdown)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Xác định behavioral anchor để đo lường onboarding success. Phân
+      tích historical data → define Activation Event → monitor real-time telemetry.
+      Guardrails: activation event phải là Value Realization action, không phải session
+      count.
+
+      '
+  - source: citizenjosh/customer-success-skills/04-adoption/030-early-disengagement.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/04-adoption/030-early-disengagement.md
+    type: Agent Skill (complementary)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Phát hiện sớm dấu hiệu disengagement trước khi thành churn. Complementary
+      cho activation — nếu không activate được, cần intervention sớm.
+
+      '
+  evaluation:
+    license_verdict: PASS với điều kiện Internal Use + Share-Back + Attribution
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — Activation Milestone skill rất focused, có methodology
+      rõ ràng (analyze → define → monitor). Early Disengagement bổ sung cho phase
+      hậu activation.
+
+      '
+    gaps_vs_requirement: "(1) Cần define activation metrics cụ thể cho sản phẩm Hùng\
+      \ AAI:\n    - Khóa MQL5: Activation = hoàn thành Module 1 + submit bài tập đầu\n\
+      \    - OPC Challenge: Activation = mở tài khoản + pass Phase 1 verification\n\
+      \    - Bot trading: Activation = cài đặt bot + chạy thành công trade đầu\n(2)\
+      \ Thiếu activation playbook: các bước cụ thể để đưa khách từ signup\n    đến\
+      \ activation (email sequence, call schedule, in-app guide)\n(3) Cần Việt hóa:\
+      \ activation checklist, reminder email tiếng Việt (4) Cần tích hợp với EspoCRM\
+      \ để track activation status\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Lấy methodology từ citizenjosh 007-activation-milestone
+  - Define activation events cụ thể cho từng sản phẩm Hùng AAI
+  - 'Xây dựng activation playbook: Day 0-7-14-30 touchpoint sequence'
+  - Tích hợp early disengagement detection (citizenjosh 030)
+  - 'Việt hóa toàn bộ: activation email, reminder, checklist'
+  - 'Tích hợp EspoCRM: activation tracking fields, automated reminders'
+  - Thêm activation rate dashboard template
+  dependencies:
+  - customer-onboarding
+  import_source: citizenjosh/customer-success-skills
+  import_commit: latest (main, 2026-06-11)
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: support-triage
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Operations (Layer 3)
+  candidates:
+  - source: citizenjosh/customer-success-skills/07-operations/047-ticket-routing.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/07-operations/047-ticket-routing.md
+    type: Agent Skill (single markdown)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'AI-powered ticket routing: NLP analysis → skill-based matching →
+      instant routing. 90% accuracy target. Guardrails: kèm customer health summary,
+      capacity check, legal/compliance priority queue.
+
+      '
+  - source: LukeJMadden/Veltrix-skills/customer-success (triage section)
+    url: https://github.com/LukeJMadden/Veltrix-skills/blob/main/skills/business/customer-success/SKILL.md
+    type: Agent Skill (partial — triage within CS skill)
+    license: MIT ✅
+    version: 1.0.0
+    quality: MEDIUM
+    description: 'Triage section với severity levels (P0-P3), billing status check,
+      LTV-based prioritization. Response pattern: Acknowledge → Explain → Solve →
+      Follow up.
+
+      '
+  - source: jbarnette93/n8n-Smart-Support-Triage
+    url: https://github.com/jbarnette93/n8n-Smart-Support-Triage
+    stars: 1
+    type: n8n workflow
+    license: MIT ✅
+    quality: LOW
+    description: 'n8n-based support ticket triage automation. n8n-dependent — không
+      phù hợp vì tool dependency. Tham khảo logic routing.
+
+      '
+  evaluation:
+    license_verdict: 'citizenjosh: PASS (Internal Use). Veltrix: PASS (MIT). jbarnette93:
+      PASS (MIT) nhưng n8n-dependent → không dùng.
+
+      '
+    security_scan: 'CLEAN cho citizenjosh và Veltrix (markdown only). jbarnette93
+      có n8n workflow JSON — cần audit nếu dùng nhưng ta skip.
+
+      '
+    quality_assessment: 'citizenjosh 047 HIGH — routing logic rõ ràng, có NLP matching,
+      capacity check, compliance queue. Veltrix MEDIUM — severity levels hữu ích nhưng
+      chưa đủ operational detail.
+
+      '
+    gaps_vs_requirement: "(1) Cần merge severity levels từ Veltrix với routing logic\
+      \ từ citizenjosh (2) Thiếu support channels đặc thù VN: Zalo, Facebook Messenger,\
+      \ Telegram (3) Cần define loại ticket cho sản phẩm Hùng AAI: technical (EA lỗi,\
+      \ bot\n    không chạy), billing (thanh toán, refund), educational (hỏi bài),\n\
+      \    account (đăng nhập, license)\n(4) Cần Việt hóa: response templates, escalation\
+      \ phrases (5) Tích hợp với EspoCRM ticket system (6) Cần thêm SLA cho từng loại\
+      \ ticket và từng gói sản phẩm\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Merge severity levels (P0-P3) từ Veltrix + routing logic từ citizenjosh 047
+  - 'Define ticket categories cho Hùng AAI: technical, billing, educational, account'
+  - 'Thêm channel-specific routing: Zalo, Facebook, Telegram, Email'
+  - Việt hóa toàn bộ response templates và escalation scripts
+  - 'Tích hợp EspoCRM: ticket creation, auto-routing, SLA tracking'
+  - 'Thêm LTV-based prioritization: khách high-ticket được ưu tiên'
+  - Thêm compliance queue cho ticket liên quan đến tài chính/lợi nhuận
+  dependencies:
+  - customer-health-scoring
+  import_source: citizenjosh/customer-success-skills + Veltrix
+  import_commit: latest (main, 2026-06-11)
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: customer-health-scoring
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Analytics (Layer 2)
+  candidates:
+  - source: LukeJMadden/Veltrix-skills/customer-success (health scoring section)
+    url: https://github.com/LukeJMadden/Veltrix-skills/blob/main/skills/business/customer-success/SKILL.md
+    type: Agent Skill (partial — health scoring within CS skill)
+    license: MIT ✅
+    version: 1.0.0
+    quality: MEDIUM
+    description: 'Health scoring section: track login frequency, feature adoption
+      breadth, support ticket volume, NPS response, payment history. Score 0-100.
+      Alert thresholds: <40 flag, detractor → outreach, 14+ days no login.
+
+      '
+  - source: citizenjosh/customer-success-skills (multi-skill signals)
+    url: https://github.com/citizenjosh/customer-success-skills
+    type: Signal sources across multiple skills
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: MEDIUM-HIGH
+    description: 'Các skill cung cấp health signals: 030-early-disengagement (usage
+      drop), 038-gbm-prediction (churn probability), 044-involuntary-signals (payment
+      failures), 024-call-drivers (support pattern analysis), 021-outcome-blueprint
+      (value realization tracking).
+
+      '
+  evaluation:
+    license_verdict: 'Veltrix: PASS (MIT). citizenjosh signals: PASS (Internal Use).
+
+      '
+    security_scan: CLEAN (markdown only)
+    quality_assessment: 'Veltrix MEDIUM — có scoring model cơ bản, alert thresholds
+      rõ ràng. citizenjosh cung cấp nhiều signal sources để enrich health score. Kết
+      hợp 2 nguồn cho kết quả tốt.
+
+      '
+    gaps_vs_requirement: "(1) Health score model cần customize cho sản phẩm không-phải-SaaS:\n\
+      \    thay \"login frequency\" = \"course progress %\", \"feature adoption\"\
+      \ =\n    \"module completion rate + EA usage frequency\"\n(2) Cần thêm product-specific\
+      \ signals:\n    - Khóa học: % bài hoàn thành, quiz scores, thời gian học/tuần\n\
+      \    - OPC Challenge: phase progress, drawdown %, profit target %\n    - Bot\
+      \ trading: bot uptime, số trade/tháng, win rate\n(3) Thiếu weighted scoring\
+      \ model: không phải mọi signal có weight như nhau (4) Cần Việt hóa: dashboard\
+      \ labels, alert messages (5) Tích hợp EspoCRM: health score field, automated\
+      \ alert workflow\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Lấy scoring framework từ Veltrix (0-100 scale + alert thresholds)
+  - Enrich với signals từ citizenjosh adoption/churn skills
+  - Thiết kế product-specific health signals cho từng sản phẩm Hùng AAI
+  - 'Xây dựng weighted scoring model: course progress 30%, engagement 20%, support
+    15%, payment 20%, NPS 15%'
+  - Việt hóa toàn bộ dashboard và alert templates
+  - 'Tích hợp EspoCRM: health score field, color-coded status, automated alerts'
+  - 'Thêm health trend tracking: improving/stable/declining'
+  dependencies:
+  - activation
+  - churn-detection
+  import_source: Veltrix (scoring) + citizenjosh (signals)
+  import_commit: latest (main, 2026-06-11)
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: churn-detection
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Analytics (Layer 2)
+  candidates:
+  - source: citizenjosh/customer-success-skills/06-churn/038-gbm-prediction.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/038-gbm-prediction.md
+    type: Agent Skill (single markdown)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'GBM Prediction — 95% accurate churn forecasting. Feed telemetry
+      vào Gradient Boosting Machine model, analyze time-series patterns, deliver high-accuracy
+      forecast. Guardrails: retrain regularly, không dùng làm cơ sở duy nhất để terminate
+      account, stakeholder turnover = primary signal.
+
+      '
+  - source: citizenjosh/customer-success-skills/06-churn/044-involuntary-signals.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/044-involuntary-signals.md
+    type: Agent Skill (complementary)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Phát hiện involuntary churn signals: payment failures, expired cards,
+      system errors. Khác với voluntary churn (customer chủ động rời đi).
+
+      '
+  - source: citizenjosh/customer-success-skills/04-adoption/030-early-disengagement.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/04-adoption/030-early-disengagement.md
+    type: Agent Skill (complementary)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Phát hiện early disengagement signals trước khi escalation thành
+      churn.
+
+      '
+  evaluation:
+    license_verdict: PASS với điều kiện Internal Use + Share-Back + Attribution
+    security_scan: CLEAN (markdown only)
+    quality_assessment: 'HIGH — Bộ 3 skill citizenjosh bao phủ đầy đủ: voluntary churn
+      (GBM prediction), involuntary churn (payment signals), và early warning (disengagement).
+      Framework rõ ràng, có guardrails cụ thể.
+
+      '
+    gaps_vs_requirement: "(1) GBM prediction quá technical — NguyenNga không cần ML\
+      \ model, cần\n    rule-based churn signals + manual review trigger\n(2) Cần\
+      \ define churn signals cho sản phẩm Hùng AAI:\n    - Khóa học: không login >14\
+      \ ngày, không hoàn thành bài mới >7 ngày\n    - OPC Challenge: không mở tài\
+      \ khoản, không pass phase trong 30 ngày\n    - Bot trading: bot inactive >7\
+      \ ngày, không trade mới\n(3) Cần thêm Vietnam-specific churn signals: Tết (nghỉ\
+      \ dài), mùa báo cáo\n    tài chính, biến động thị trường mạnh\n(4) Cần Việt\
+      \ hóa: churn alert messages, outreach templates (5) Tích hợp EspoCRM: churn\
+      \ risk score, automated alert workflow\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - Đơn giản hóa GBM prediction → rule-based churn scoring (phù hợp scale Hùng AAI)
+  - 'Merge 3 citizenjosh skills vào 1: voluntary + involuntary + early signals'
+  - Define churn signals cụ thể cho từng sản phẩm Hùng AAI
+  - Thêm Vietnam-specific churn patterns (Tết, market volatility)
+  - Việt hóa toàn bộ churn alert messages
+  - 'Tích hợp EspoCRM: churn risk score field, automated workflow (gửi alert cho NguyenNga
+    khi score vượt ngưỡng)'
+  - 'Thêm churn prevention playbook: các bước intervention khi phát hiện signal'
+  dependencies:
+  - customer-health-scoring
+  - retention
+  import_source: citizenjosh/customer-success-skills (06-churn)
+  import_commit: latest (main, 2026-06-11)
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: retention
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Execution (Layer 3)
+  candidates:
+  - source: citizenjosh/customer-success-skills/06-churn/039-auto-remediation.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/039-auto-remediation.md
+    type: Agent Skill (single markdown)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Auto-Remediation: intercept churn alerts → autonomous remediation
+      playbooks (e.g. contract adjustments) → resolve without human. Guardrails: max
+      10% discount without approval, log all actions, verify churn intent before financial
+      remediation.
+
+      '
+  - source: citizenjosh/customer-success-skills/06-churn/042-human-save-play.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/042-human-save-play.md
+    type: Agent Skill (single markdown)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Human Save Play: filter high-ACV churn alerts → alert CSM → high-touch
+      strategic advisory. Prioritize bằng ACV + strategic importance.
+
+      '
+  - source: citizenjosh/customer-success-skills/06-churn/046-win-loss-review.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/046-win-loss-review.md
+    type: Agent Skill (complementary)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Win-Loss Review: phân tích nguyên nhân retention vs churn để cải
+      thiện.
+
+      '
+  evaluation:
+    license_verdict: PASS với điều kiện Internal Use + Share-Back + Attribution
+    security_scan: CLEAN (markdown only)
+    quality_assessment: 'HIGH — Bộ 3 skill citizenjosh cover đầy đủ retention lifecycle:
+      auto-remediation (low-touch) + human save (high-touch) + win-loss (học hỏi).
+      Có guardrails cụ thể cho từng action.
+
+      '
+    gaps_vs_requirement: "(1) Retention cho sản phẩm giáo dục/trading khác với SaaS:\n\
+      \    - Khóa học: retention = hoàn thành khóa + mua khóa tiếp\n    - OPC Challenge:\
+      \ retention = pass phase + renew challenge\n    - Bot trading: retention = tiếp\
+      \ tục sử dụng bot hàng tháng\n(2) Cần thêm retention playbook cho từng segment\
+      \ khách hàng VN (3) Cần Việt hóa: outreach templates, save offer scripts (4)\
+      \ Thiếu community-based retention: Zalo group, Facebook group engagement (5)\
+      \ Cần thêm education-based retention: khách càng hiểu sản phẩm → càng ở lại\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - 'Merge 3 citizenjosh skills: auto-remediation + human-save + win-loss review'
+  - Thiết kế retention playbook cho từng sản phẩm Hùng AAI
+  - 'Thêm community-based retention: Zalo group engagement, event, webinar'
+  - 'Thêm education-based retention: tài liệu, tutorial, case study'
+  - 'Việt hóa toàn bộ: outreach templates, save offer scripts, objection handling'
+  - 'Tích hợp EspoCRM: retention workflow automation, save offer tracking'
+  - Thêm win-loss review template (tiếng Việt)
+  dependencies:
+  - churn-detection
+  - customer-health-scoring
+  - customer-education
+  import_source: citizenjosh/customer-success-skills (06-churn)
+  import_commit: latest (main, 2026-06-11)
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: renewal
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Execution (Layer 3)
+  candidates:
+  - source: citizenjosh/customer-success-skills/05-expansion/031-revenue-forecast.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/05-expansion/031-revenue-forecast.md
+    type: Agent Skill (single markdown)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Revenue Forecast: phân tích historical usage + churn patterns →
+      forecast expansion revenue. Incorporate market trends + competitive signals.
+      Confidence interval required.
+
+      '
+  - source: citizenjosh/customer-success-skills/05-expansion/032-upsell-trigger.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/05-expansion/032-upsell-trigger.md
+    type: Agent Skill (complementary)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Upsell Trigger: xác định thời điểm khách sẵn sàng upgrade/nâng cấp.
+
+      '
+  - source: citizenjosh/customer-success-skills/06-churn/040-payment-recovery.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/040-payment-recovery.md
+    type: Agent Skill (complementary)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Payment Recovery: xử lý failed payments, dunning management, involuntary
+      churn prevention.
+
+      '
+  evaluation:
+    license_verdict: PASS với điều kiện Internal Use + Share-Back + Attribution
+    security_scan: CLEAN (markdown only)
+    quality_assessment: 'MEDIUM-HIGH — Các skill citizenjosh thiên về expansion/revenue
+      hơn là renewal management thuần túy. Cần bổ sung renewal-specific logic.
+
+      '
+    gaps_vs_requirement: "(1) Thiếu renewal timeline management: 90-60-30-7 ngày trước\
+      \ renewal date (2) Thiếu renewal playbook: health check → value review → proposal\
+      \ → close (3) Cần customize cho sản phẩm Hùng AAI:\n    - Khóa học: renewal\
+      \ = mua khóa mới (không auto-renew)\n    - OPC Challenge: renewal = đăng ký\
+      \ lại challenge sau khi pass/fail\n    - Bot trading: renewal = gia hạn license\
+      \ hàng tháng\n(4) Cần Việt hóa: renewal proposal templates, negotiation scripts\
+      \ (5) Thiếu payment methods VN: chuyển khoản, MoMo, ZaloPay (6) Cần thêm multi-year\
+      \ / loyalty discount structure\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - 'Merge citizenjosh: revenue-forecast + upsell-trigger + payment-recovery'
+  - 'Thêm renewal timeline management: 90-60-30-7 day touchpoint sequence'
+  - 'Thiết kế renewal playbook: health check → value review → proposal → close'
+  - Customize renewal flow cho từng sản phẩm Hùng AAI
+  - 'Việt hóa toàn bộ: proposal templates, negotiation scripts, payment reminders'
+  - 'Thêm payment methods VN: chuyển khoản, MoMo, ZaloPay, VNPay'
+  - 'Tích hợp EspoCRM: renewal date tracking, automated reminder workflow'
+  - Thêm loyalty discount structure cho khách hàng lâu năm
+  dependencies:
+  - customer-health-scoring
+  - retention
+  - hormozi-customer-ascension
+  import_source: citizenjosh/customer-success-skills
+  import_commit: latest (main, 2026-06-11)
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: voice-of-customer
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Strategy (Layer 1)
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Có các công cụ SaaS VoC (Medallia, Qualtrics, SurveyMonkey) nhưng
+      không có open-source agent skill. Một số repo nhỏ (rohitsaraff33-bit/produckai)
+      nhưng quá immature (⭐2). Veltrix CS skill có mention NPS nhưng không đủ sâu
+      cho VoC toàn diện.
+
+      '
+    notes: 'Voice of Customer là skill thu thập, phân tích, và hành động dựa trên
+      feedback của khách hàng. Bao gồm: NPS survey, CSAT, phỏng vấn khách hàng, phân
+      tích sentiment từ support ticket, social listening, feature request tracking.
+      Đây là skill quan trọng để đóng feedback loop giữa khách hàng và product team.
+
+      '
+  evaluation:
+    license: N/A (build từ đầu)
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: 'VoC cho thị trường VN cần: (1) Survey tiếng Việt với cultural
+      context, (2) Zalo/Facebook group là kênh feedback chính (không chỉ email survey),
+      (3) Khách VN thường ngại feedback tiêu cực trực tiếp — cần anonymous channel,
+      (4) Sentiment analysis cần hỗ trợ tiếng Việt (có dấu, teencode).
+
+      '
+  classification: BUILD
+  build_notes: "Xây dựng Voice of Customer framework cho Hùng AAI: (1) VoC Collection\
+    \ Methods:\n    - NPS survey (email + Zalo) định kỳ 30-60-90 ngày\n    - CSAT\
+    \ sau mỗi support interaction\n    - Exit survey cho khách churn\n    - Feature\
+    \ request tracking từ support tickets + group chat\n    - Social listening: Facebook\
+    \ group, Zalo group sentiment\n(2) VoC Analysis Framework:\n    - Sentiment categorization:\
+    \ positive/neutral/negative\n    - Theme extraction: common pain points, feature\
+    \ requests\n    - Customer quote library cho marketing\n    - Trend analysis:\
+    \ sentiment over time\n(3) VoC Action Loop:\n    - Close the loop: phản hồi lại\
+    \ khách sau khi nhận feedback\n    - Route insights đến đúng team (product, marketing,\
+    \ support)\n    - Track action items từ feedback\n(4) Việt hóa:\n    - Survey\
+    \ templates tiếng Việt (NPS, CSAT, exit survey)\n    - Sentiment keyword dictionary\
+    \ tiếng Việt (cả teencode)\n    - Cultural consideration: cách hỏi, timing khảo\
+    \ sát (tránh Tết, lễ)\n(5) Tích hợp:\n    - EspoCRM: survey response logging\n\
+    \    - Google Forms / Typeform cho survey delivery\n"
+  dependencies:
+  - customer-health-scoring
+  - retention
+  tool_dependencies: []
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: customer-education
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Execution (Layer 3)
+  candidate_search:
+    github_results: 0
+    hermes_skills_results: 0
+    web_results: 'Có platform customer education (Skilljar, Thinkific, Teachable)
+      nhưng là SaaS closed-source. Không có open-source agent skill cho customer education.
+      omumuas/omumu-cli (⭐0) quá nhỏ và immature.
+
+      '
+    notes: 'Customer Education là skill thiết kế và triển khai chương trình đào tạo
+      khách hàng để tăng adoption, giảm support ticket, và tăng retention. Với Hùng
+      AAI — bản thân sản phẩm đã là education (khóa học), nên customer education ở
+      đây là meta-layer: dạy khách cách học hiệu quả, cách dùng bot, cách tối ưu trading
+      với công cụ Hùng AAI.
+
+      '
+  evaluation:
+    license: N/A (build từ đầu)
+    security: N/A
+    quality: N/A
+    vietnam_adaptation: '(1) Nội dung 100% tiếng Việt, (2) Hình thức phù hợp VN: video
+      ngắn, livestream, Zalo group Q&A, (3) Lộ trình học theo trình độ: mới bắt đầu
+      → trung cấp → nâng cao, (4) Có chứng chỉ/achievement để tạo động lực.
+
+      '
+  classification: BUILD
+  build_notes: "Xây dựng Customer Education framework cho Hùng AAI: (1) Education\
+    \ Content Strategy:\n    - Onboarding tutorials: cài đặt MT5, chạy EA đầu tiên,\
+    \ đọc báo cáo\n    - Product deep-dives: tính năng nâng cao của bot, MQL5 tips\n\
+    \    - Best practices: risk management, position sizing, backtesting\n    - Troubleshooting\
+    \ guides: các lỗi thường gặp và cách fix\n    - Success stories: case study khách\
+    \ hàng thành công\n(2) Content Formats:\n    - Video ngắn (3-5 phút) trên YouTube\
+    \ / Facebook\n    - Livestream Q&A hàng tuần trên Facebook group\n    - Knowledge\
+    \ base / FAQ (web)\n    - Zalo group: daily tips, weekly challenges\n    - 1-page\
+    \ PDF guides cho các tác vụ phổ biến\n(3) Education Journey Mapping:\n    - Week\
+    \ 1: Basic setup & first trade\n    - Week 2-4: Core features mastery\n    - Month\
+    \ 2-3: Advanced strategies\n    - Month 4+: Optimization & scaling\n(4) Measurement:\n\
+    \    - Course completion rate\n    - Support ticket reduction sau education\n\
+    \    - Feature adoption rate sau tutorial\n(5) Việt hóa: toàn bộ nội dung, video\
+    \ script, knowledge base\n"
+  dependencies:
+  - customer-onboarding
+  - activation
+  tool_dependencies: []
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga
+- skill_id: escalation-management
+  priority: MUST
+  category: CUSTOMER_SUCCESS
+  layer: Operations (Layer 3)
+  candidates:
+  - source: citizenjosh/customer-success-skills/06-churn/041-crisis-de-escalation.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/041-crisis-de-escalation.md
+    type: Agent Skill (single markdown)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Crisis De-Escalation: sentiment analysis → autonomous agent deployment
+      → stabilize account → escalate to human. Guardrails: không admit legal liability,
+      human loop-in within 15 min, pre-validated workarounds only.
+
+      '
+  - source: citizenjosh/customer-success-skills/06-churn/042-human-save-play.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/06-churn/042-human-save-play.md
+    type: Agent Skill (complementary)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Human Save Play: escalation cho high-value at-risk accounts. Route
+      dựa trên CSM capacity + expertise. Risk summary trước khi contact.
+
+      '
+  - source: citizenjosh/customer-success-skills/07-operations/047-ticket-routing.md
+    url: https://github.com/citizenjosh/customer-success-skills/blob/main/skills-library/07-operations/047-ticket-routing.md
+    type: Agent Skill (complementary)
+    license: REPlexus Community License v1.0 (Internal Biz Use OK ✅)
+    version: 1.0.0
+    quality: HIGH
+    description: 'Escalation path: sentiment <0.3 → auto-escalate to human CSM. Legal/Compliance
+      priority queue overrides standard routing.
+
+      '
+  evaluation:
+    license_verdict: PASS với điều kiện Internal Use + Share-Back + Attribution
+    security_scan: CLEAN (markdown only)
+    quality_assessment: 'HIGH — Bộ 3 skill citizenjosh cung cấp escalation framework
+      toàn diện: crisis detection (sentiment) → autonomous first response → human
+      handoff → executive escalation path. Guardrails chặt chẽ.
+
+      '
+    gaps_vs_requirement: "(1) Cần define escalation tiers cho Hùng AAI:\n    - Level\
+      \ 1: NguyenNga (CSM) — routine issues, billing, account\n    - Level 2: Team\
+      \ Lead — technical issues, refund requests\n    - Level 3: Hùng (Founder) —\
+      \ legal threats, PR risk, VIP complaints\n(2) Cần thêm escalation triggers cụ\
+      \ thể:\n    - Customer mentions \"refund\", \"lawyer\", \"scam\", \"report\"\
+      \n    - Social media complaint (Facebook, TikTok)\n    - Payment dispute / chargeback\n\
+      (3) Cần Việt hóa: de-escalation scripts, apology templates (4) Cần thêm cultural\
+      \ context: cách xử lý khách hàng VN khi nóng giận,\n    vai trò của \"người\
+      \ có thẩm quyền\" trong văn hóa VN\n(5) Tích hợp EspoCRM: escalation workflow,\
+      \ SLA tracking, resolution time\n"
+  classification: CUSTOMIZE
+  customize_actions:
+  - 'Merge 3 citizenjosh skills: crisis-de-escalation + human-save-play + ticket-routing'
+  - Define 3-level escalation hierarchy cho Hùng AAI
+  - Thêm escalation triggers cụ thể cho sản phẩm trading/finance
+  - Thêm social media escalation path (Facebook, TikTok complaints)
+  - 'Việt hóa toàn bộ: de-escalation scripts, apology email, executive response'
+  - 'Thêm cultural adaptation: cách giao tiếp khi khách VN nóng giận'
+  - 'Tích hợp EspoCRM: escalation workflow automation, SLA timer, resolution tracking'
+  - 'Thêm post-escalation review process: what went wrong, how to prevent'
+  dependencies:
+  - support-triage
+  - customer-health-scoring
+  import_source: citizenjosh/customer-success-skills
+  import_commit: latest (main, 2026-06-11)
+  agent: NguyenNga (CustomerSuccess)
+  agent_folder: nguyen-nga

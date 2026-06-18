@@ -1,0 +1,11 @@
+certificate_id: SKILL-thao-tran-content-compliance-20260618
+agent: ThaoTran (ContentOps)
+skill: content-compliance
+score: 95
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  Skill mạnh nhất. Kiểm tra nội dung toàn diện: từ cấm, disclaimer, hình ảnh
+  tiền mặt. Risk scoring (LOW/MEDIUM/CRITICAL). Từ chối ảnh tiền mặt gây hiểu
+  lầm, yêu cầu thay bằng biểu đồ giao dịch. Đề xuất viết lại chính xác.

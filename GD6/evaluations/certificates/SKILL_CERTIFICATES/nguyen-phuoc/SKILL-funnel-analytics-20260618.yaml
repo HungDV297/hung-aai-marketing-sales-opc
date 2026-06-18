@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-phuoc-funnel-analytics-20260618
+agent: NguyenPhuoc (CRMRevOps)
+skill: funnel-analytics
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  17/17 test cases. Funnel report hàng tuần, bottleneck detection (Interest→
+  Consideration 20%→CRITICAL), cohort analysis, Win Rate, A/B test framework
+  (p-value). Cảnh báo sample quá nhỏ, segment CR thấp, leakage >85%.

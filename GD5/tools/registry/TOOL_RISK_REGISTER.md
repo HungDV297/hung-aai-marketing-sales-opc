@@ -1,0 +1,68 @@
+# TOOL RISK REGISTER — Phòng Marketing-Sales OPC
+# Tham chiếu: XayDungPhongMarketingSalse_OPC_GD5.md §10
+# GD05-019b
+
+risks:
+  - risk_id: "RISK-CRM-01"
+    tool: "CRM Aggregate Read"
+    description: "Rủi ro lộ dữ liệu tổng hợp CRM"
+    severity: "MEDIUM"
+    likelihood: "LOW"
+    mitigation: "Chỉ cấp aggregate data, không chi tiết cá nhân. Dữ liệu staging giả."
+    status: "MITIGATED"
+
+  - risk_id: "RISK-CRM-02"
+    tool: "CRM Assigned Lead (Read/Write)"
+    description: "VyVy đọc nhầm lead của agent khác"
+    severity: "MEDIUM"
+    likelihood: "LOW"
+    mitigation: "MCP chỉ trả lead được giao cho agent đó. Audit log."
+    status: "CONTROLLED"
+
+  - risk_id: "RISK-CRM-03"
+    tool: "CRM Assigned Customer (Read/Write)"
+    description: "NguyenNga cập nhật sai thông tin customer"
+    severity: "LOW"
+    likelihood: "LOW"
+    mitigation: "Chỉ write staging. Audit log. Không xóa."
+    status: "CONTROLLED"
+
+  - risk_id: "RISK-MCP-01"
+    tool: "EspoCRM MCP Minimal"
+    description: "MCP server bị tấn công qua input injection"
+    severity: "HIGH"
+    likelihood: "LOW"
+    mitigation: "Input validation. No raw SQL. No arbitrary code. Rate limit."
+    status: "NEEDS_IMPLEMENTATION"
+
+  - risk_id: "RISK-MCP-02"
+    tool: "EspoCRM MCP Minimal"
+    description: "API key bị lộ"
+    severity: "CRITICAL"
+    likelihood: "LOW"
+    mitigation: "API key qua env, không log. Key riêng mỗi agent."
+    status: "NEEDS_IMPLEMENTATION"
+
+  - risk_id: "RISK-MCP-03"
+    tool: "EspoCRM MCP Minimal"
+    description: "Permission không được enforce đúng"
+    severity: "HIGH"
+    likelihood: "MEDIUM"
+    mitigation: "Viết test case cho từng permission. Code review."
+    status: "NEEDS_IMPLEMENTATION"
+
+  - risk_id: "RISK-WEB-01"
+    tool: "Web Search"
+    description: "Agent search nội dung không phù hợp"
+    severity: "LOW"
+    likelihood: "LOW"
+    mitigation: "Có audit log. Chỉ search giới hạn."
+    status: "CONTROLLED"
+
+  - risk_id: "RISK-EMAIL-01"
+    tool: "Email Draft"
+    description: "Draft chứa nội dung chưa compliance"
+    severity: "MEDIUM"
+    likelihood: "LOW"
+    mitigation: "Tất cả draft phải qua content-compliance check trước khi gửi. Ở GĐ5 chỉ draft, không gửi thật."
+    status: "MITIGATED"

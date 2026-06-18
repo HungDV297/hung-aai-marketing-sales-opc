@@ -1,0 +1,35 @@
+# Secrets and local config
+.env
+*.env
+*.local
+*.secret
+*secret*
+*password*
+*token*
+*.key
+*.pem
+*.crt
+*.p12
+
+# Runtime/dependency folders
+.venv/
+venv/
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
+
+# Logs/backups
+*.log
+*.bak
+*.backup
+backups/
+logs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

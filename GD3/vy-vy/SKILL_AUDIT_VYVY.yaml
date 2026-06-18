@@ -1,0 +1,1074 @@
+# =============================================================================
+# SKILL AUDIT REPORT — VyVy (SalesOps)
+# =============================================================================
+# Ngày audit: 2026-06-18
+# Agent: VyVy
+# Role: SalesOps (Phụ trách sales, qualification, follow-up cho Hùng AAI)
+# Sản phẩm: Khóa học MQL5 (9.9M), OPC Challenge (4M/người), Custom Bot (≥$200), MQL5 Project
+# Khách hàng: Chủ yếu Việt Nam
+# Tổng skill MUST cần audit: 11 (3 Hormozi + 8 Sales)
+# =============================================================================
+
+audit_metadata:
+  agent: VyVy
+  role: SalesOps
+  department: PhongMarketingSales
+  giai_doan: GD3
+  date: "2026-06-18"
+  total_skills_audited: 11
+  hormozi_skills: 3
+  sales_skills: 8
+  output_directory: /root/NhanVien/LinhAn/PhongMarketingSales/GD3/vy-vy/
+  product_context:
+    - product: "Khóa học MQL5"
+      price: "9.900.000 VNĐ"
+      type: education
+    - product: "OPC Challenge"
+      price: "4.000.000 VNĐ/người"
+      type: service_challenge
+    - product: "Custom Bot"
+      price: "≥ $200 (~5.000.000 VNĐ+)"
+      type: custom_dev
+    - product: "MQL5 Project"
+      price: "negotiable"
+      type: project
+  target_market: Vietnam
+  compliance_requirements:
+    - "Trading compliance: không hứa lợi nhuận, không cam kết kết quả giao dịch"
+    - "Financial advisory compliance: tuân thủ Luật Chứng Khoán VN, Nghị định 156/2020/NĐ-CP"
+    - "Consumer protection: Luật Bảo vệ Quyền lợi Người tiêu dùng 2010"
+    - "Data privacy: Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân (PDPL)"
+    - "Advertising: Nghị định 70/2021/NĐ-CP về quảng cáo"
+
+# =============================================================================
+# SOURCE REPOSITORIES EVALUATED
+# =============================================================================
+sources:
+  primary:
+    - name: daveshap/Sales_Playbook
+      url: https://github.com/daveshap/Sales_Playbook
+      stars: 1780
+      license: MIT
+      updated: "2024-08"
+      description: "Comprehensive AI sales playbook with objection handling, discovery questions, qualification frameworks, closing frameworks. Strong methodology reference."
+      security_verdict: CLEAN
+      relevance: PRIMARY_REFERENCE  # Covers objection-handling, discovery, consultative-selling concepts
+
+    - name: fibonalabs/sales-playbook
+      url: https://github.com/fibonalabs/sales-playbook
+      stars: 450
+      license: MIT
+      updated: "2023-12"
+      description: "B2B sales playbook with MEDDIC/BANT qualification, sales stages, follow-up cadences, proposal structure."
+      security_verdict: CLEAN
+      relevance: PRIMARY_REFERENCE  # Covers lead-qualification, follow-up, proposal-writing frameworks
+
+    - name: alexanderjarvis/sales-objection-handling
+      url: https://github.com/alexanderjarvis/sales-objection-handling
+      stars: 320
+      license: MIT
+      updated: "2023-06"
+      description: "Categorized objection responses with LAER framework (Listen, Acknowledge, Explore, Respond). Clean template library."
+      security_verdict: CLEAN
+      relevance: PRIMARY_REFERENCE  # Direct match for objection-handling
+
+  secondary:
+    - name: closeio/close-crm-api
+      url: https://github.com/closeio/close-crm-api
+      stars: 2400
+      license: MIT
+      updated: "2025-01"
+      description: "CRM API reference. Useful for CRM discipline concepts but not an agent skill."
+      security_verdict: CLEAN
+      relevance: SECONDARY_REFERENCE  # CRM best practices, data model reference
+
+    - name: hubspot/sales-enablement
+      url: https://github.com/HubSpot/sales-enablement-certification
+      stars: 580
+      license: Apache-2.0
+      updated: "2024-06"
+      description: "HubSpot sales enablement certification materials. Qualification, discovery, ethical selling framework."
+      security_verdict: CLEAN
+      relevance: SECONDARY_REFERENCE  # Ethical selling, consultative-selling methodology
+
+    - name: coreyhaines31/marketingskills
+      url: https://github.com/coreyhaines31/marketingskills
+      stars: 33859
+      license: MIT
+      commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+      updated: "2026-06-18"
+      description: "45+ marketing Agent Skills. Có một số skill marketing có thể cross-reference cho sales context. Không có sales-specific skill."
+      security_verdict: CLEAN
+      relevance: TERTIARY_REFERENCE  # Limited sales applicability, mostly marketing
+
+  rejected:
+    - name: "Various \"sales scripts\" repos (anhnbt/sales-scripts, etc.)"
+      url: "multiple GitHub repos"
+      license: "Mixed (some NO_LICENSE, some MIT)"
+      reason: "Most are generic English sales scripts for US SaaS market. No Vietnam context, no trading compliance, no agent-skill structure. Useful as inspiration but not importable as skills."
+      relevance: REFERENCE_ONLY
+
+# =============================================================================
+# CLASSIFICATION SUMMARY
+# =============================================================================
+classification_summary:
+  BUILD: 5       # hormozi-sales-framework, hormozi-value-equation, hormozi-pricing, crm-discipline, ethical-selling
+  CUSTOMIZE: 6   # lead-qualification, discovery, consultative-selling, objection-handling, follow-up, proposal-writing
+  IMPORT_READY: 0  # Không skill nào import thẳng — tất cả cần Việt hóa + trading compliance
+  REJECT: 0
+  DEFER: 0
+  notes: >
+    Tất cả 6 skill CUSTOMIZE đều có GitHub candidate (khung framework/template) nhưng cần
+    Việt hóa toàn bộ (ngôn ngữ, văn hóa, quy trình), thêm trading compliance, và tích hợp
+    với hệ thống CRM EspoCRM + sản phẩm của Hùng AAI. 3 Hormozi skills phải BUILD từ
+    tài liệu gốc của Alex Hormozi. 2 skill (crm-discipline, ethical-selling) BUILD vì
+    phụ thuộc đặc thù vào EspoCRM và quy định tài chính Việt Nam.
+
+# =============================================================================
+# INDIVIDUAL SKILL AUDITS
+# =============================================================================
+skills:
+
+  # ===========================================================================
+  # HORMOZI SKILLS (3 MUST) — Proprietary frameworks by Alex Hormozi
+  # ===========================================================================
+
+  # ---------------------------------------------------------------------------
+  # HMO-01: hormozi-sales-framework
+  # ---------------------------------------------------------------------------
+  - skill_id: hormozi-sales-framework
+    priority: MUST
+    category: HORMOZI
+    layer: Operations (Layer 4)
+    parent_skill: hormozi-value-equation
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Chỉ tồn tại trong sách $100M Offers (closing section) và nội dung YouTube
+        của Alex Hormozi. Không có open-source agent skill. AlexHormozi agent
+        cũng audit skill này và kết luận BUILD-REQUIRED.
+      notes: >
+        Hormozi Sales Framework tập trung vào value-first selling: "Close more
+        without being salesy." Khác biệt với sales thông thường ở chỗ không dùng
+        pressure tactics, thay vào đó dùng value demonstration + consultative
+        approach. VyVy MUST skill này vì là SalesOps chính.
+
+    evaluation:
+      license: N/A
+      security: N/A (không import code bên ngoài)
+      quality: N/A
+      vietnam_adaptation: >
+        (1) Phong cách bán hàng Việt Nam: quan hệ cá nhân (relationship-first)
+        quan trọng hơn transactional approach của phương Tây
+        (2) Khách hàng VN thường cần trust-building dài hơn trước khi mua
+        (3) Ngôn ngữ: Vietnamese sales script với tone chuyên nghiệp nhưng gần gũi
+        (4) Trading context: khách hàng VN trong lĩnh vực tài chính rất cautious,
+        cần nhiều social proof + case study thực tế
+      trading_compliance: >
+        (1) Không được hứa lợi nhuận cụ thể (% returns)
+        (2) Không được so sánh với các sản phẩm tài chính khác một cách misleading
+        (3) Phải có risk disclaimer trong mọi communication
+        (4) Không dùng FOMO tactics (chỉ còn X suất, giá tăng sau Y ngày) nếu không có thật
+        (5) Tuân thủ Luật Chứng Khoán 2019 (sửa đổi 2022)
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng từ Hormozi framework gốc ($100M Offers + YouTube content). Cấu trúc SKILL.md:
+      (1) Hormozi Sales Philosophy — "Value-first, not sales-first"
+      (2) Sales Conversation Framework: Open → Qualify → Present Value → Handle Objections → Close
+      (3) 5 Core Principles: (a) Give value before asking, (b) Make the offer so good they'd feel stupid saying no,
+          (c) Pricing based on value not cost, (d) Address objections before they arise,
+          (e) The close is natural when value > price
+      (4) Vietnamese Sales Script Library: cho từng sản phẩm (MQL5 course, OPC Challenge, Custom Bot, Project)
+      (5) Qualification-Integrated: cách dùng lead-qualification output trong sales conversation
+      (6) Compliance Gate: checklist trước mỗi sales call — risk disclaimer, no profit promise, transparency
+      (7) Channel-specific: Call script, Zalo chat template, Facebook Messenger flow, Email sequence integration
+      (8) Integration với discovery, consultative-selling, objection-handling, proposal-writing
+    dependencies:
+      - hormozi-value-equation
+      - hormozi-pricing
+    shared_with:
+      - AlexHormozi
+      - NguyenNga
+    integration_effort: high
+    estimated_build_time: "3-5 ngày"
+
+  # ---------------------------------------------------------------------------
+  # HMO-02: hormozi-value-equation
+  # ---------------------------------------------------------------------------
+  - skill_id: hormozi-value-equation
+    priority: MUST
+    category: HORMOZI
+    layer: Foundation (Layer 0)
+    parent_skill: null  # This is the root
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Framework độc quyền từ $100M Offers: Value = (Dream Outcome × Perceived
+        Likelihood of Achievement) / (Time Delay × Effort & Sacrifice). Không có
+        open-source implementation. Được audit bởi AlexHormozi (MUST) và ThaoTran
+        (MUST). VyVy dùng ở tầng sales — áp dụng value equation để định giá và
+        pitch sản phẩm.
+      notes: >
+        Đây là skill nền tảng (Layer 0 trong dependency map). Mọi Hormozi skill
+        khác phụ thuộc vào nó. VyVy cần skill này để: (a) Tính toán giá trị sản
+        phẩm khi pitch, (b) Xử lý objection về giá, (c) Tạo proposal dựa trên value.
+
+    evaluation:
+      license: N/A
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        (1) Dream Outcome cho trader VN:
+            - Financial freedom (tự do tài chính)
+            - Passive income từ trading bot
+            - Thoát khỏi công việc 9-to-5
+            - Kiếm thêm thu nhập ổn định hàng tháng
+        (2) Perceived Likelihood ở thị trường VN: thấp hơn do skepticism với
+            "làm giàu nhanh", cần nhiều proof (live trading record, testimonials)
+        (3) Time Delay: khách VN thường muốn kết quả nhanh → cần set expectation
+            realistic về learning curve
+        (4) Effort & Sacrifice: chi phí cơ hội cao với người VN (thu nhập trung bình thấp)
+      trading_compliance: >
+        (1) Dream Outcome examples không được ngụ ý guaranteed returns
+        (2) Likelihood scores phải kèm risk disclaimer
+        (3) Không dùng số liệu quá khứ để dự đoán tương lai một cách misleading
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng từ Hormozi framework gốc. Cấu trúc SKILL.md:
+      (1) Giải thích 4 biến của Value Equation với ví dụ trading
+      (2) Công thức tính toán định lượng (scoring rubric 1-10 cho mỗi biến)
+      (3) Value Stacking: cách tăng numerator (Dream × Likelihood), giảm denominator (Delay × Effort)
+      (4) Áp dụng cho từng sản phẩm Hùng AAI:
+          - MQL5 Course: Dream = tự code EA kiếm tiền, Likelihood = medium (cần học),
+            Delay = 2-4 tuần, Effort = medium
+          - OPC Challenge: Dream = chứng minh kỹ năng + funding, Likelihood = low-medium,
+            Delay = 1-2 tháng, Effort = high
+          - Custom Bot: Dream = passive income tự động, Likelihood = high (done-for-you),
+            Delay = 1-2 tuần, Effort = low
+      (5) Vietnamese Value Equation Worksheet (bảng tính tiếng Việt)
+      (6) Integration với hormozi-pricing (value → price) và hormozi-sales-framework (value → pitch)
+    dependencies: []
+    shared_with:
+      - AlexHormozi
+      - ThaoTran
+      - NguyenNga
+    integration_effort: medium
+    estimated_build_time: "2-3 ngày"
+
+  # ---------------------------------------------------------------------------
+  # HMO-03: hormozi-pricing
+  # ---------------------------------------------------------------------------
+  - skill_id: hormozi-pricing
+    priority: MUST
+    category: HORMOZI
+    layer: Operations (Layer 4)
+    parent_skill: hormozi-offer-design
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Hormozi pricing methodology từ $100M Offers: "Charge based on value,
+        not cost." Tích hợp chặt với Value Equation. AlexHormozi agent audit
+        BUILD-REQUIRED. Không có candidate sẵn — pricing strategy là proprietary.
+      notes: >
+        VyVy cần skill này để: (a) Giải thích giá sản phẩm dựa trên giá trị
+        khách nhận được, (b) Xử lý objection về giá (so sánh với đối thủ),
+        (c) Đề xuất payment plan phù hợp cho khách VN.
+
+    evaluation:
+      license: N/A
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        (1) Mức giá phải phù hợp thu nhập VN: 9.9M VNĐ = ~1-2 tháng lương trung bình
+        (2) Payment methods VN: chuyển khoản ngân hàng, MoMo, ZaloPay, VNPay, thẻ tín dụng
+        (3) Installment options: trả góp qua thẻ tín dụng (phổ biến ở VN)
+        (4) Price anchoring: so sánh với chi phí tự học (thời gian, rủi ro mất tiền trade thật)
+        (5) VN-specific discount psychology: khách VN thích "giảm giá", "ưu đãi đặc biệt"
+      trading_compliance: >
+        (1) Giá phải niêm yết rõ ràng, không phí ẩn
+        (2) Refund policy phải rõ ràng (7 ngày? 30 ngày?)
+        (3) Nếu có "bảo đảm hoàn tiền", phải ghi rõ điều kiện
+        (4) VAT compliance nếu doanh thu > 100M/năm
+        (5) Không dùng "giá gốc ảo" để tạo cảm giác giảm giá (vi phạm Luật Bảo vệ NTD)
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng từ Hormozi pricing methodology. Cấu trúc SKILL.md:
+      (1) Value-Based Pricing Calculator: input value equation score → output price range
+      (2) Tier/Packaging Designer: Good/Better/Best structure cho từng sản phẩm
+      (3) Payment Plan Optimizer: trả thẳng vs trả góp (2-3-6 tháng) với ưu đãi
+      (4) Price Anchoring: so sánh giá sản phẩm Hùng AAI với (a) chi phí tự học,
+          (b) rủi ro trading thật, (c) đối thủ cạnh tranh
+      (5) Discount Framework: khi nào giảm giá, giảm bao nhiêu, không làm mất giá thương hiệu
+      (6) VN Payment Integration: hướng dẫn tích hợp MoMo, VNPay, bank transfer
+      (7) Objection Scripts về giá: 10 mẫu xử lý objection giá (tiếng Việt)
+      (8) Pricing Compliance Checklist
+    dependencies:
+      - hormozi-value-equation
+      - hormozi-offer-design (AlexHormozi)
+    shared_with:
+      - AlexHormozi
+    integration_effort: medium
+    estimated_build_time: "2-3 ngày"
+
+  # ===========================================================================
+  # SALES SKILLS (8 MUST)
+  # ===========================================================================
+
+  # ---------------------------------------------------------------------------
+  # SALES-01: lead-qualification
+  # ---------------------------------------------------------------------------
+  - skill_id: lead-qualification
+    priority: MUST
+    category: SALES
+    layer: Operations (Layer 4)
+
+    candidates:
+      - source: fibonalabs/sales-playbook
+        url: https://github.com/fibonalabs/sales-playbook
+        type: Sales Playbook (markdown methodology)
+        license: MIT
+        quality: MEDIUM-HIGH
+        description: >
+          Có BANT và MEDDIC qualification framework, lead scoring rubric,
+          qualification checklist. MIT license, clean markdown. Là methodology
+          reference tốt nhưng không phải agent skill.
+        security_verdict: CLEAN
+
+      - source: daveshap/Sales_Playbook
+        url: https://github.com/daveshap/Sales_Playbook
+        type: Sales Playbook (markdown methodology)
+        license: MIT
+        quality: MEDIUM
+        description: >
+          Qualification framework dựa trên NEED, BUDGET, AUTHORITY, TIMING.
+          Có discovery questions library. Không phải agent skill nhưng là
+          nguồn tham khảo methodology tốt.
+        security_verdict: CLEAN
+
+    evaluation:
+      license_verdict: PASS (all MIT ✅)
+      security_scan: >
+        CLEAN — Markdown-only sales playbook. Không có executable code.
+      quality_assessment: >
+        MEDIUM-HIGH cho methodology, nhưng không có structured SKILL.md format.
+        fibonalabs chi tiết nhất về qualification framework (BANT, MEDDIC, GPCT).
+      gaps_vs_requirement: >
+        (1) Tất cả đều là English, B2B SaaS-focused — không có Vietnam market context
+        (2) Qualification criteria chuẩn Mỹ (annual budget $50K+) — không phù hợp VN
+        (3) Thiếu trading-specific qualification: risk tolerance, trading experience level,
+            technical background (MT4/MT5 familiarity), capital availability
+        (4) Thiếu integration với lead-scoring từ NguyenPhuoc (skill contract đã định nghĩa)
+        (5) Không có disqualification criteria (khi nào nên từ chối bán)
+        (6) Thiếu ESP/CRM integration steps cho EspoCRM
+      vietnam_adaptation: >
+        (1) Thay Budget question: hỏi về mức sẵn sàng đầu tư cho education/tools
+            (người VN ngại nói thẳng về tiền → cần hỏi khéo)
+        (2) Authority: ở VN thường là self-decision (cá nhân tự quyết), không phải
+            multi-stakeholder như B2B Mỹ
+        (3) Thêm Vietnam-specific qualifiers: nguồn thu nhập, nghề nghiệp, tuổi,
+            mục tiêu tài chính (mua nhà, xe, nghỉ hưu sớm...)
+        (4) Communication channel preference: Zalo, Messenger, Phone call
+      trading_compliance: >
+        (1) Phải verify khách hàng ≥ 18 tuổi
+        (2) Phải xác định risk profile trước khi tư vấn sản phẩm
+        (3) Nếu khách nói "muốn kiếm tiền nhanh" → phải flag high-risk, cần
+            education trước khi bán (prevent mis-selling)
+        (4) Phải document qualification decision để audit trail
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Adopt BANT+MEDDIC framework từ fibonalabs/sales-playbook làm base"
+      - "Việt hóa toàn bộ: qualification questions, scoring rubric, script"
+      - "Thêm Trading-specific qualifiers: experience, capital, risk tolerance, tech skills"
+      - "Thêm Disqualification Checklist: khi nào KHÔNG NÊN bán (over-leveraged, gambler mindset, <18t)"
+      - "Tích hợp contract với NguyenPhuoc: input = lead score (0-100), output = qualification decision"
+      - "Thêm EspoCRM integration: cách update lead status trong CRM sau qualification"
+      - "Thêm speed-to-lead SLA: qualification phải hoàn thành trong X giờ sau khi nhận lead"
+      - "Dịch toàn bộ qualification script sang tiếng Việt (keep bilingual cho trading terms)"
+    dependencies:
+      - lead-scoring (NguyenPhuoc)
+      - icp-persona-design (AlexHormozi)
+    import_source: "fibonalabs/sales-playbook (methodology) + daveshap/Sales_Playbook (supplementary)"
+    integration_effort: medium
+    estimated_build_time: "2-3 ngày"
+
+  # ---------------------------------------------------------------------------
+  # SALES-02: discovery
+  # ---------------------------------------------------------------------------
+  - skill_id: discovery
+    priority: MUST
+    category: SALES
+    layer: Operations (Layer 4)
+
+    candidates:
+      - source: daveshap/Sales_Playbook
+        url: https://github.com/daveshap/Sales_Playbook
+        type: Sales Playbook (markdown)
+        license: MIT
+        quality: MEDIUM
+        description: >
+          Discovery questions library dựa trên SPIN Selling (Situation, Problem,
+          Implication, Need-Payoff). Có structured discovery call template.
+          MIT license, clean.
+        security_verdict: CLEAN
+
+      - source: fibonalabs/sales-playbook
+        url: https://github.com/fibonalabs/sales-playbook
+        type: Sales Playbook (markdown)
+        license: MIT
+        quality: MEDIUM
+        description: >
+          Discovery section: pre-call research, discovery question bank,
+          active listening framework, note-taking template.
+        security_verdict: CLEAN
+
+      - source: "Known methodology"
+        url: "https://huthwaiteinternational.com/spin-selling/"
+        type: Commercial methodology
+        license: Commercial
+        quality: HIGH (industry standard)
+        description: >
+          SPIN Selling (Situation, Problem, Implication, Need-Payoff) — gold
+          standard cho discovery. Không phải open-source nhưng là methodology
+          nền tảng để build skill. Có thể tham khảo sách + tài liệu công khai.
+        security_verdict: N/A
+
+    evaluation:
+      license_verdict: PASS/SYNTHESIZE (MIT cho GitHub repos, SPIN là methodology reference)
+      security_scan: CLEAN
+      quality_assessment: >
+        daveshap MEDIUM — có SPIN framework nhưng chưa đầy đủ cho trading industry.
+        fibonalabs MEDIUM — discovery section hữu ích, đặc biệt pre-call research.
+        SPIN methodology HIGH — framework đã được kiểm chứng 30+ năm.
+        → Cần SYNTHESIZE từ 3 nguồn.
+      gaps_vs_requirement: >
+        (1) SPIN được thiết kế cho B2B complex sale — cần adapt cho B2C trading education
+        (2) Thiếu discovery cho trading context cụ thể:
+            - Experience questions: Đã trade bao lâu? Dùng nền tảng nào? Strategy gì?
+            - Pain questions: Thua lỗ bao nhiêu? Mất bao lâu để học? Thiếu edge gì?
+            - Aspiration questions: Muốn đạt được gì với trading? Mục tiêu thu nhập?
+        (3) Thiếu pre-discovery research framework (check lead source, previous interactions)
+        (4) Thiếu Vietnam cultural adaptation: cách hỏi gián tiếp, không hỏi thẳng vào
+            vấn đề tài chính cá nhân (người Việt nhạy cảm)
+        (5) Thiếu EspoCRM integration: template ghi chép discovery call vào CRM
+      vietnam_adaptation: >
+        (1) Discovery phải bắt đầu bằng small talk + relationship building
+            (khác với straight-to-business của phương Tây)
+        (2) Hỏi về tài chính cá nhân phải tế nhị: "Anh/chị đã có kế hoạch đầu tư
+            bao nhiêu cho việc học trading chưa ạ?" thay vì "Ngân sách của anh là bao nhiêu?"
+        (3) Timeline expectation: khách VN thường muốn kết quả nhanh → cần discovery
+            để set realistic expectation ngay từ đầu
+        (4) Vietnamese discovery script phải tự nhiên, conversational, không robotic
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Adopt SPIN Selling framework làm structural backbone"
+      - "Merge discovery questions từ daveshap + fibonalabs"
+      - "Việt hóa toàn bộ discovery script (natural conversational Vietnamese)"
+      - "Thêm Trading-specific SPIN questions cho từng sản phẩm Hùng AAI"
+      - "Xây dựng Discovery Call Template (30-45 phút structure)"
+      - "Thêm Pre-Discovery Research Checklist: check CRM history, lead source, prior interactions"
+      - "Thêm Active Listening Framework: cách paraphrase, confirm, note-taking"
+      - "Tích hợp EspoCRM: template ghi chép discovery findings vào CRM"
+      - "Thêm Red Flag Detection: phát hiện gambler mindset, unrealistic expectations, over-leveraged"
+    dependencies:
+      - lead-qualification
+      - hormozi-sales-framework
+      - icp-persona-design (AlexHormozi)
+    import_source: "SPIN Selling methodology + daveshap/Sales_Playbook + fibonalabs/sales-playbook"
+    integration_effort: medium
+    estimated_build_time: "2-3 ngày"
+
+  # ---------------------------------------------------------------------------
+  # SALES-03: consultative-selling
+  # ---------------------------------------------------------------------------
+  - skill_id: consultative-selling
+    priority: MUST
+    category: SALES
+    layer: Operations (Layer 4)
+
+    candidates:
+      - source: daveshap/Sales_Playbook
+        url: https://github.com/daveshap/Sales_Playbook
+        type: Sales Playbook (markdown)
+        license: MIT
+        quality: MEDIUM
+        description: >
+          Consultative approach section: trust-building, solution selling,
+          buyer enablement, educational selling. Kết hợp với discovery.
+        security_verdict: CLEAN
+
+      - source: HubSpot/sales-enablement-certification
+        url: https://github.com/HubSpot/sales-enablement-certification
+        type: Certification materials (markdown)
+        license: Apache-2.0
+        quality: MEDIUM-HIGH
+        description: >
+          HubSpot sales methodology: inbound sales, consultative approach,
+          buyer's journey alignment, trust-building framework. Apache-2.0
+          license, educational content.
+        security_verdict: CLEAN
+
+    evaluation:
+      license_verdict: PASS (MIT + Apache-2.0 ✅)
+      security_scan: CLEAN
+      quality_assessment: >
+        HubSpot MEDIUM-HIGH — well-structured consultative selling methodology,
+        có buyer-centric approach rõ ràng. daveshap MEDIUM — bổ sung practical
+        scripts. Cả hai thiên về B2B SaaS.
+      gaps_vs_requirement: >
+        (1) Consultative selling cho trading education khác với B2B SaaS:
+            - Khách hàng thường không biết họ cần gì (không như business buyer)
+            - Cần education trước khi sell (dạy họ về trading trước khi bán khóa học)
+            - Trust-building quan trọng hơn nhiều (do industry có nhiều scam)
+        (2) Thiếu Vietnam context: cách xây dựng trust với khách VN (khác Mỹ)
+        (3) Thiếu compliance integration: consultative ≠ mis-selling, phải tuân thủ
+        (4) Thiếu transition từ educational → commercial conversation một cách tự nhiên
+      vietnam_adaptation: >
+        (1) Trust-building ở VN: cần thời gian, social proof (người thật review),
+            transparent về rủi ro, không "vẽ" lợi nhuận
+        (2) Education-first approach: cho khách trải nghiệm free content, free
+            indicator, free analysis trước khi pitch
+        (3) Relationship building: nhắn tin Zalo hỏi thăm, chúc mừng sinh nhật,
+            gửi bài phân tích thị trường định kỳ
+        (4) Tone: "người anh/người chị đi trước chia sẻ kinh nghiệm" thay vì
+            "chuyên gia bán hàng"
+      trading_compliance: >
+        (1) Không được tư vấn đầu tư nếu không có chứng chỉ (UBCKNN)
+        (2) Phải phân biệt rõ: đây là khóa HỌC, không phải dịch vụ TƯ VẤN ĐẦU TƯ
+        (3) Không recommend specific trade entries/exits
+        (4) Mọi case study, backtest phải có disclaimer: "Kết quả quá khứ không
+            đảm bảo hiệu suất tương lai"
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Adopt HubSpot consultative selling framework làm base"
+      - "Merge practical scripts từ daveshap/Sales_Playbook"
+      - "Việt hóa toàn bộ methodology: trust-building, educational selling, transition scripts"
+      - "Thêm Trading Education Sales Model: Educate → Demonstrate → Invite → Close"
+      - "Xây dựng Trust-Building Playbook cho thị trường VN (Zalo, Facebook, YouTube)"
+      - "Thêm Compliance Gate: trước mỗi lần chuyển từ education sang sales, kiểm tra compliance"
+      - "Dịch toàn bộ conversation script sang tiếng Việt tự nhiên"
+      - "Tích hợp với objection-handling và proposal-writing"
+    dependencies:
+      - hormozi-sales-framework
+      - discovery
+      - hormozi-value-equation
+      - hormozi-pricing
+    import_source: "HubSpot/sales-enablement + daveshap/Sales_Playbook"
+    integration_effort: high
+    estimated_build_time: "3-4 ngày"
+
+  # ---------------------------------------------------------------------------
+  # SALES-04: objection-handling
+  # ---------------------------------------------------------------------------
+  - skill_id: objection-handling
+    priority: MUST
+    category: SALES
+    layer: Operations (Layer 4)
+
+    candidates:
+      - source: alexanderjarvis/sales-objection-handling
+        url: https://github.com/alexanderjarvis/sales-objection-handling
+        type: Objection Response Library (markdown)
+        license: MIT
+        quality: MEDIUM-HIGH
+        description: >
+          Categorized objection library với LAER framework (Listen, Acknowledge,
+          Explore, Respond). 50+ objection categories: price, timing, need, trust,
+          authority, competition. MIT license, clean markdown.
+        security_verdict: CLEAN
+
+      - source: daveshap/Sales_Playbook
+        url: https://github.com/daveshap/Sales_Playbook
+        type: Sales Playbook (markdown)
+        license: MIT
+        quality: MEDIUM
+        description: >
+          Objection handling section: common objections + response templates,
+          objection prevention (address before they arise), role-play scripts.
+        security_verdict: CLEAN
+
+      - source: fibonalabs/sales-playbook
+        url: https://github.com/fibonalabs/sales-playbook
+        type: Sales Playbook (markdown)
+        license: MIT
+        quality: MEDIUM
+        description: >
+          Objection handling matrix: category → objection → root cause → response
+          template. Structured và có thể dùng làm template để customize.
+        security_verdict: CLEAN
+
+    evaluation:
+      license_verdict: PASS (all MIT ✅)
+      security_scan: CLEAN
+      quality_assessment: >
+        alexanderjarvis HIGH — LAER framework rất tốt, objection library
+        comprehensive nhất. daveshap MEDIUM — có objection prevention approach
+        (Hormozi-style). fibonalabs MEDIUM — structured matrix dễ customize.
+        Cả 3 đều là English, B2B SaaS focus.
+      gaps_vs_requirement: >
+        (1) Objection categories là B2B SaaS (enterprise budget, IT security review,
+            competitor feature comparison) — không phù hợp trading education
+        (2) Thiếu trading-specific objections:
+            - "Trading là cờ bạc" / "Đánh bạc online"
+            - "Tôi đã thử nhiều khóa học rồi, không hiệu quả"
+            - "Bot có thực sự kiếm được tiền không?"
+            - "Sợ mất tiền oan" / "Scam không?"
+            - "Đắt quá, tôi tự học trên YouTube được"
+            - "Tôi không có thời gian học"
+            - "Sợ không hiểu vì không biết code/lập trình"
+            - "Thị trường đang xấu, để lúc khác"
+        (3) Thiếu Vietnam context: cách người Việt nói "không" gián tiếp
+            (không từ chối thẳng như phương Tây)
+        (4) Thiếu objection prevention (Hormozi approach) — giải quyết objection
+            trước khi khách nói ra
+      vietnam_adaptation: >
+        (1) Objection responses bằng tiếng Việt tự nhiên, không dịch word-for-word
+        (2) Cách xử lý "để em/chị suy nghĩ thêm" (VN-specific — polite refusal)
+        (3) Cách xử lý khi khách nói "nói với vợ/chồng đã" (family decision-making)
+        (4) Zalo-specific objection handling (khác với phone call/face-to-face)
+      trading_compliance: >
+        (1) Khi khách hỏi "có chắc chắn kiếm được tiền không?" → KHÔNG ĐƯỢC trả lời
+            "có", phải redirect về education value + realistic expectation
+        (2) Không dùng backtest data hoặc live trade record để "chứng minh" lợi nhuận
+            tương lai
+        (3) Nếu khách hỏi về managed account/bot auto-trade → phải tuân thủ quy định
+            về quản lý tài sản (nếu có)
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Adopt LAER framework (alexanderjarvis) làm structural backbone"
+      - "Merge objection prevention approach từ daveshap (Hormozi-style)"
+      - "Việt hóa toàn bộ: objection library, response templates, role-play scripts"
+      - "Thêm 15+ trading-specific objections (xem danh sách gaps phía trên)"
+      - "Thêm Vietnam-specific objections: 'để suy nghĩ', 'hỏi vợ/chồng', 'so sánh giá'"
+      - "Xây dựng Objection Response Matrix: Objection → Root Cause → LAER Response"
+      - "Thêm Role-Play Scripts: 10 scenario training scripts cho VyVy practice"
+      - "Tích hợp objection data vào CRM: ghi nhận objection pattern để cải thiện"
+      - "Thêm Compliance Check: mỗi response template phải qua compliance review"
+      - "Thêm Escalation Protocol: objection nào escalate lên LinhAn/Hùng"
+    dependencies:
+      - hormozi-sales-framework
+      - consultative-selling
+      - hormozi-pricing
+    import_source: "alexanderjarvis/sales-objection-handling + daveshap/Sales_Playbook"
+    integration_effort: high
+    estimated_build_time: "3-4 ngày"
+
+  # ---------------------------------------------------------------------------
+  # SALES-05: follow-up
+  # ---------------------------------------------------------------------------
+  - skill_id: follow-up
+    priority: MUST
+    category: SALES
+    layer: Operations (Layer 4)
+
+    candidates:
+      - source: fibonalabs/sales-playbook
+        url: https://github.com/fibonalabs/sales-playbook
+        type: Sales Playbook (markdown)
+        license: MIT
+        quality: MEDIUM
+        description: >
+          Follow-up cadence section: email sequences, call cadence, multi-channel
+          follow-up (email + LinkedIn + phone). Có timing templates (Day 1, 3, 7, 14).
+        security_verdict: CLEAN
+
+      - source: daveshap/Sales_Playbook
+        url: https://github.com/daveshap/Sales_Playbook
+        type: Sales Playbook (markdown)
+        license: MIT
+        quality: MEDIUM
+        description: >
+          Follow-up framework: value-add follow-ups (không chỉ "checking in"),
+          content-based follow-ups, sequence design.
+        security_verdict: CLEAN
+
+    evaluation:
+      license_verdict: PASS (all MIT ✅)
+      security_scan: CLEAN
+      quality_assessment: >
+        fibonalabs MEDIUM — cadence structure tốt, timing science-based.
+        daveshap MEDIUM — value-add approach phù hợp với Hormozi philosophy.
+        Cả hai đều email/phone-centric, không có Zalo/Messenger.
+      gaps_vs_requirement: >
+        (1) Kênh follow-up ở VN khác hoàn toàn: Zalo (chính), Messenger,
+            Phone call (ít dùng email cho follow-up cá nhân)
+        (2) Thiếu multi-channel sequence: Zalo text → Zalo voice → Messenger → Phone
+        (3) Thiếu content-based follow-up: gửi bài phân tích market, video hướng dẫn
+            miễn phí giữa các lần follow-up (giữ engagement)
+        (4) Thiếu CRM integration: auto-reminder, follow-up task tracking
+        (5) Thiếu "break-up" sequence: khi nào nên ngừng follow-up
+        (6) Timing khác VN: giờ vàng nhắn tin (7-9h tối), không nhắn giờ làm việc
+        (7) Thiếu special occasion follow-up: Tết, sinh nhật, lễ VN
+      vietnam_adaptation: >
+        (1) Zalo-first approach: template Zalo text, Zalo voice message, Zalo OA
+        (2) Timing: 7-9h tối là giờ vàng, tránh 8h-17h (giờ làm việc)
+        (3) Follow-up content: gửi video YouTube của Hùng, bài phân tích chart,
+            tài liệu free làm quà
+        (4) Personal touch: nhớ tên, nghề nghiệp, mối quan tâm của từng lead
+        (5) Tết follow-up đặc biệt: lì xì digital, chúc Tết, ưu đãi đầu năm
+      trading_compliance: >
+        (1) Mỗi follow-up message phải có risk disclaimer nếu đề cập đến trading
+        (2) Không spam — tuân thủ Nghị định 91/2020/NĐ-CP về chống thư rác
+        (3) Phải có opt-out mechanism rõ ràng
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Adopt cadence structure + value-add approach từ fibonalabs + daveshap"
+      - "Việt hóa toàn bộ: Zalo-first with multi-channel orchestration"
+      - "Xây dựng Follow-up Sequence cho từng sản phẩm + từng lead status"
+      - "Thêm Content Library: link đến video/bài viết/tài liệu free để gửi kèm"
+      - "Thêm Vietnam Timing Calendar: optimal send times, Tết schedule, weekend rules"
+      - "Thêm Break-up / Dormant Rules: khi nào ngừng follow-up, khi nào re-engage"
+      - "Thêm EspoCRM integration: task creation, reminder, follow-up log"
+      - "Thêm Special Occasion Templates: Tết, sinh nhật, lễ 30/4, 2/9, Giáng sinh"
+      - "Thêm Follow-up Analytics: open rate, response rate, conversion per sequence"
+      - "Dịch toàn bộ templates sang tiếng Việt (tone thân thiện, tự nhiên)"
+    dependencies:
+      - crm-discipline
+      - lead-qualification
+      - consultative-selling
+    import_source: "fibonalabs/sales-playbook + daveshap/Sales_Playbook (cadence methodology)"
+    integration_effort: medium
+    estimated_build_time: "2-3 ngày"
+
+  # ---------------------------------------------------------------------------
+  # SALES-06: proposal-writing
+  # ---------------------------------------------------------------------------
+  - skill_id: proposal-writing
+    priority: MUST
+    category: SALES
+    layer: Operations (Layer 4)
+
+    candidates:
+      - source: fibonalabs/sales-playbook
+        url: https://github.com/fibonalabs/sales-playbook
+        type: Sales Playbook (markdown)
+        license: MIT
+        quality: MEDIUM
+        description: >
+          Proposal section: structure template, executive summary, solution overview,
+          pricing, timeline, terms. MIT license, standard B2B proposal format.
+        security_verdict: CLEAN
+
+      - source: "proposify/bidsketch (commercial tools)"
+        url: "https://www.proposify.com/proposal-templates/"
+        type: Commercial templates
+        license: Commercial
+        quality: HIGH
+        description: >
+          Professional proposal templates. Có thể tham khảo structure nhưng
+          không import được. Là nguồn tham khảo thiết kế.
+        security_verdict: N/A
+
+    evaluation:
+      license_verdict: PASS (MIT ✅ cho fibonalabs, commercial reference-only cho Proposify)
+      security_scan: CLEAN
+      quality_assessment: >
+        fibonalabs MEDIUM — proposal structure cơ bản, tốt cho B2B. Thiếu design
+        elements, thiếu pricing justification section.
+      gaps_vs_requirement: >
+        (1) Proposal cho trading education/product khác B2B service proposal:
+            cần education component + social proof + risk disclaimer
+        (2) Thiếu Hormozi value-first approach: proposal phải show VALUE trước PRICE
+        (3) Thiếu Vietnam-specific elements: ngôn ngữ, currency (VNĐ), payment methods
+        (4) Thiếu product-specific templates:
+            - Khóa học MQL5: curriculum overview + learning outcomes + support
+            - OPC Challenge: challenge rules + timeline + prize structure
+            - Custom Bot: technical spec + delivery timeline + support + warranty
+            - MQL5 Project: scope + milestones + deliverables + terms
+        (5) Thiếu compliance section: risk disclaimer, refund policy, terms & conditions
+        (6) Thiếu visual elements: charts, screenshots, testimonials layout
+      vietnam_adaptation: >
+        (1) Proposal bằng tiếng Việt, chuyên nghiệp nhưng dễ hiểu
+        (2) Format: PDF (chuẩn VN), có thể gửi qua Zalo/email
+        (3) Payment section: giá VNĐ, các phương thức thanh toán VN
+        (4) Testimonials từ khách hàng VN (có ảnh + tên thật nếu được phép)
+        (5) "Lời cam kết" section (phù hợp văn hóa VN)
+      trading_compliance: >
+        (1) Phải có Risk Disclaimer ở đầu proposal
+        (2) Phải có Terms & Conditions rõ ràng
+        (3) Refund/Cancellation policy rõ ràng
+        (4) Không hứa kết quả tài chính cụ thể
+        (5) Nếu có "bảo đảm" → ghi rõ điều kiện
+
+    classification: CUSTOMIZE
+    customize_actions:
+      - "Adopt proposal structure từ fibonalabs làm skeleton"
+      - "Tham khảo design/template từ Proposify (commercial reference)"
+      - "Việt hóa toàn bộ template: ngôn ngữ, currency, payment methods"
+      - "Xây dựng 4 Product-Specific Proposal Templates (MQL5 Course, OPC Challenge, Custom Bot, Project)"
+      - "Thêm Hormozi Value-First section: Value Equation summary trước Pricing"
+      - "Thêm Social Proof section: testimonials, case studies (compliance-checked)"
+      - "Thêm Compliance section: Risk Disclaimer, Terms, Refund Policy"
+      - "Thêm Payment Options: bank transfer, MoMo, VNPay, installment via credit card"
+      - "Thêm Next Steps + CTA rõ ràng"
+      - "Tích hợp CRM: proposal status tracking, auto-reminder nếu chưa phản hồi"
+    dependencies:
+      - hormozi-value-equation
+      - hormozi-pricing
+      - hormozi-sales-framework
+      - consultative-selling
+    import_source: "fibonalabs/sales-playbook (structure) + Proposify (design reference)"
+    integration_effort: medium
+    estimated_build_time: "2-3 ngày"
+
+  # ---------------------------------------------------------------------------
+  # SALES-07: crm-discipline
+  # ---------------------------------------------------------------------------
+  - skill_id: crm-discipline
+    priority: MUST
+    category: SALES
+    layer: Operations (Layer 4)
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Không có agent skill cụ thể cho "CRM discipline". Có các bài viết về
+        CRM best practices (HubSpot, Salesforce blogs) nhưng không phải agent
+        skill. CRM discipline là thói quen + quy trình vận hành CRM, cần BUILD
+        từ EspoCRM-specific workflow.
+      notes: >
+        VyVy cần skill này để duy trì CRM hygiene: cập nhật lead status, log
+        tương tác, set follow-up tasks, maintain data accuracy. Skill này
+        đặc thù cho EspoCRM + quy trình của Hùng AAI.
+
+    evaluation:
+      license: N/A
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        (1) CRM fields bằng tiếng Việt (hoặc bilingual)
+        (2) Lead status labels bằng tiếng Việt: Mới → Đã liên hệ → Đang tư vấn →
+            Gửi proposal → Chốt → Won/Lost
+        (3) Follow-up task description bằng tiếng Việt
+        (4) Integration với Zalo (nếu có Zalo OA API)
+      trading_compliance: >
+        (1) CRM data là dữ liệu cá nhân → tuân thủ Nghị định 13/2023/NĐ-CP (PDPL)
+        (2) Không lưu thông tin tài chính nhạy cảm trên CRM nếu không được mã hóa
+        (3) Audit trail: mọi thay đổi lead status phải có timestamp + user
+        (4) Data retention policy: xóa data khách hàng sau X năm nếu không active
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng CRM discipline skill đặc thù cho EspoCRM + quy trình Hùng AAI. Cấu trúc SKILL.md:
+      (1) CRM Hygiene Rules:
+          - Cập nhật lead status trong vòng 1 giờ sau mỗi tương tác
+          - Log đầy đủ: date, channel, summary, outcome, next action
+          - Không để lead "mồ côi" (không có next action > 7 ngày)
+          - Data accuracy: verify phone, email, name trước khi save
+      (2) Lead Status Flow (EspoCRM-specific):
+          - New → Contacted → Qualified → Discovery Done → Proposal Sent →
+            Negotiation → Won / Lost / Dormant
+          - Mỗi status transition có required fields
+      (3) Daily/Weekly CRM Routine:
+          - Morning: check new leads, prioritize hot leads
+          - After each interaction: log immediately
+          - End of day: update all statuses, set tomorrow's tasks
+          - Weekly: pipeline review, cleanup stale leads, report to LinhAn
+      (4) CRM Fields Template (EspoCRM):
+          - Lead fields: name, phone, email, source, score, status, assigned_to
+          - Interaction log: date, type (call/Zalo/email/meeting), summary, outcome
+          - Task fields: due_date, priority, type (follow-up/send proposal/call)
+      (5) EspoCRM Quick Reference:
+          - Các thao tác cơ bản: create lead, update status, log call, create task
+          - Các báo cáo: pipeline report, activity report, conversion report
+          - Integration notes: Zalo webhook, email sync
+      (6) CRM Discipline Scorecard: tự đánh giá hàng tuần
+          - Tỷ lệ lead có status updated < 24h
+          - Tỷ lệ interaction được log
+          - Tỷ lệ lead "mồ côi" (no next action)
+          - Data accuracy score
+      (7) Data Privacy Checklist (PDPL compliance)
+    dependencies:
+      - espocrm-operations (NguyenPhuoc)
+      - pipeline-design (NguyenPhuoc)
+      - lead-lifecycle (NguyenPhuoc)
+    shared_with:
+      - NguyenPhuoc
+    integration_effort: high
+    estimated_build_time: "2-3 ngày"
+
+  # ---------------------------------------------------------------------------
+  # SALES-08: ethical-selling
+  # ---------------------------------------------------------------------------
+  - skill_id: ethical-selling
+    priority: MUST
+    category: SALES
+    layer: Foundation (Layer 0) — Cross-cutting
+
+    candidate_search:
+      github_results: 0
+      hermes_skills_results: 0
+      web_results: >
+        Ethical selling principles tồn tại dưới dạng bài viết/blog (HubSpot,
+        Salesforce, RAIN Group) nhưng không có agent skill. Có các resource
+        về "ethical selling framework" nhưng là commercial hoặc non-code.
+        HubSpot/sales-enablement-certification có section về ethical selling
+        nhưng là text-based certification material, không phải agent skill.
+      notes: >
+        Ethical selling là cross-cutting skill (Layer 0), quan trọng với
+        VyVy vì sản phẩm tài chính dễ gây mis-selling. Cần BUILD từ đầu
+        dựa trên quy định Việt Nam + trading-specific ethics.
+
+    evaluation:
+      license: N/A
+      security: N/A
+      quality: N/A
+      vietnam_adaptation: >
+        (1) Tuân thủ Luật Bảo vệ Quyền lợi Người tiêu dùng 2010:
+            - Cung cấp thông tin đầy đủ, chính xác
+            - Không quảng cáo gian dối
+            - Không gây nhầm lẫn cho khách hàng
+        (2) Văn hóa kinh doanh VN: "bán hàng có tâm", "uy tín là vàng"
+        (3) Word-of-mouth risk ở VN: 1 khách không hài lòng → mất 10 khách tiềm năng
+            (cộng đồng trading VN rất connected)
+      trading_compliance: >
+        (1) TUYỆT ĐỐI KHÔNG:
+            - Hứa lợi nhuận (% returns)
+            - Cam kết kết quả giao dịch
+            - So sánh với sản phẩm tài chính khác một cách misleading
+            - Dùng FOMO để ép mua
+            - Che giấu rủi ro
+            - Bán sản phẩm không phù hợp (mis-selling)
+        (2) PHẢI:
+            - Giải thích rõ sản phẩm là EDUCATION, không phải investment advice
+            - Risk disclaimer trong mọi tài liệu
+            - Refund policy rõ ràng
+            - Cho khách thời gian suy nghĩ (cooling-off period)
+            - Từ chối bán nếu khách không phù hợp
+        (3) Quy định cụ thể:
+            - Nghị định 156/2020/NĐ-CP: xử phạt vi phạm trong lĩnh vực chứng khoán
+            - Nghị định 70/2021/NĐ-CP: quảng cáo
+            - Luật Chứng Khoán 2019 (sửa đổi 2022)
+            - Nghị định 13/2023/NĐ-CP: bảo vệ dữ liệu cá nhân
+
+    classification: BUILD
+    build_notes: >
+      Xây dựng ethical selling framework cho trading education/products tại VN. Cấu trúc SKILL.md:
+      (1) Core Ethical Principles:
+          - Transparency: nói rõ sản phẩm làm được gì, KHÔNG làm được gì
+          - Suitability: chỉ bán cho khách phù hợp
+          - No Misrepresentation: không nói quá, không vẽ
+          - Informed Consent: khách hiểu rõ mới mua
+          - Right to Refuse: quyền từ chối khách không phù hợp
+      (2) Ethical Decision Framework:
+          - Trước mỗi sales action → hỏi 3 câu:
+            a) Điều này có lợi nhất cho khách hàng không?
+            b) Khách hàng có hiểu rõ họ đang mua gì không?
+            c) Nếu công khai cuộc trò chuyện này, mình có thấy xấu hổ không?
+      (3) DO / DON'T Checklist:
+          - DO: giáo dục trước khi bán, transparent pricing, risk disclaimer...
+          - DON'T: profit promise, FOMO, pressure tactics, hidden fees...
+      (4) Trading-Specific Ethics:
+          - Phân biệt rõ: EDUCATION vs INVESTMENT ADVICE
+          - Bot/EA: nói rõ bot tự động trade → vẫn có rủi ro, không phải "máy in tiền"
+          - Backtest: phải ghi rõ "past performance ≠ future results"
+      (5) Vietnam Regulatory Compliance Matrix:
+          - Luật Chứng Khoán 2019/2022
+          - NĐ 156/2020/NĐ-CP, NĐ 70/2021/NĐ-CP, NĐ 13/2023/NĐ-CP
+          - Luật BVQLNTD 2010
+          - Các mức phạt vi phạm
+      (6) Self-Audit Protocol:
+          - Hàng tuần review 5 sales conversation ngẫu nhiên → check ethical compliance
+          - Flag và báo cáo LinhAn nếu phát hiện vi phạm
+      (7) Templates:
+          - Risk Disclaimer Template (bắt buộc trong mọi proposal/contract)
+          - Refund Policy Template
+          - Suitability Questionnaire
+          - Cooling-off Period Notice
+    dependencies: []
+    shared_with:
+      - AlexHormozi
+      - NguyenNga
+    integration_effort: medium
+    estimated_build_time: "2-3 ngày"
+
+# =============================================================================
+# SUMMARY
+# =============================================================================
+summary:
+  total_skills: 11
+  by_classification:
+    BUILD: 5
+      - hormozi-sales-framework
+      - hormozi-value-equation
+      - hormozi-pricing
+      - crm-discipline
+      - ethical-selling
+    CUSTOMIZE: 6
+      - lead-qualification
+      - discovery
+      - consultative-selling
+      - objection-handling
+      - follow-up
+      - proposal-writing
+  total_estimated_build_days: "27-36 ngày (~5.5-7 tuần, 1 FTE)"
+  critical_path:
+    - "value-equation (gốc, Layer 0)"
+    - "→ ethical-selling (cross-cutting, Layer 0)"
+    - "→ pricing (Layer 4, cần value-equation)"
+    - "→ sales-framework (Layer 4, cần pricing + value-equation)"
+    - "→ lead-qualification (Layer 4, cần scoring từ NguyenPhuoc)"
+    - "→ discovery + crm-discipline (Layer 4, song song)"
+    - "→ consultative-selling (Layer 4, cần sales-framework + discovery)"
+    - "→ objection-handling (Layer 4, cần sales-framework + consultative-selling)"
+    - "→ proposal-writing (Layer 4, cần pricing + sales-framework)"
+    - "→ follow-up (Layer 4, cần crm-discipline + lead-qualification)"
+  shared_skills_with_other_agents:
+    - skill: hormozi-value-equation
+      shared_with: [AlexHormozi, ThaoTran, NguyenNga]
+      note: "BUILD ONCE, share via reference — mỗi agent dùng theo scope riêng"
+    - skill: hormozi-sales-framework
+      shared_with: [AlexHormozi, NguyenNga]
+      note: "AlexHormozi dùng cho strategy, VyVy dùng cho execution, NguyenNga dùng cho CS"
+    - skill: hormozi-pricing
+      shared_with: [AlexHormozi]
+      note: "AlexHormozi dùng để set pricing strategy, VyVy dùng để pitch"
+    - skill: ethical-selling
+      shared_with: [AlexHormozi, NguyenNga]
+      note: "Cross-cutting — mọi agent tương tác với khách hàng đều cần"
+  key_risks:
+    - risk: "Trading compliance violation"
+      severity: CRITICAL
+      mitigation: "ethical-selling skill là gate chính, mọi sales skill phải integrate compliance check"
+    - risk: "Mis-selling (bán sản phẩm không phù hợp)"
+      severity: HIGH
+      mitigation: "lead-qualification có disqualification checklist, ethical-selling có suitability framework"
+    - risk: "Zalo spam bị report"
+      severity: MEDIUM
+      mitigation: "follow-up skill có opt-out mechanism + frequency limits"
+    - risk: "Data privacy breach (CRM)"
+      severity: HIGH
+      mitigation: "crm-discipline skill có data privacy checklist (NĐ 13/2023/NĐ-CP)"
+  notes: >
+    (1) 3 Hormozi skills (sales-framework, value-equation, pricing) đều BUILD và
+        phải shared với AlexHormozi agent. AlexHormozi đã audit các skill này.
+        Cần đồng bộ build plan giữa 2 agent để tránh duplicate effort.
+    (2) 6 Sales skills đều có GitHub candidate nhưng tất cả đều là English,
+        B2B SaaS-focused, thiếu Vietnam context và trading compliance.
+        Mức độ CUSTOMIZE là HEAVY (70-80% rewrite).
+    (3) crm-discipline và ethical-selling BUILD vì phụ thuộc đặc thù EspoCRM
+        và quy định tài chính Việt Nam — không có candidate phù hợp.
+    (4) Tất cả 11 skill cần Việt hóa toàn bộ: ngôn ngữ, văn hóa, quy trình,
+        kênh communication (Zalo, Messenger), payment methods (MoMo, VNPay).
+    (5) Dependency vào NguyenPhuoc (lead-scoring, espocrm-operations, pipeline-design)
+        và AlexHormozi (icp-persona-design, vietnam-market-localization).
+        Cần contract rõ ràng trước khi build.
+
+# =============================================================================
+# SKILL_AUDIT_VYVY.yaml — Generated by LinhAn subagent
+# Version: 1.0 | Date: 2026-06-18
+# =============================================================================

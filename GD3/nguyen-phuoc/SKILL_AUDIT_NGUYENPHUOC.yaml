@@ -1,0 +1,1290 @@
+audit_metadata:
+  agent: NguyenPhuoc
+  role: CRMRevOps
+  department: PhongMarketingSales
+  giai_doan: GD3
+  date: '2026-06-18'
+  total_skills_audited: 12
+  crm_platform: EspoCRM
+  output_directory: /root/NhanVien/LinhAn/PhongMarketingSales/GD3/nguyen-phuoc/
+sources:
+  primary:
+  - name: coreyhaines31/marketingskills (revops skill)
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    stars: 33859
+    license: MIT
+    version: 2.0.0
+    updated: '2026-06-18'
+    description: 'Revenue Operations skill — GOLDEN FIND cho NguyenPhuoc. Bao phủ
+      8/12 MUST skills: lead-lifecycle, lead-scoring, pipeline-design, data-hygiene,
+      workflow-specification, dashboard, funnel-analytics (partial), attribution (partial).
+      MIT license, markdown-only, 345 dòng SKILL.md + 4 reference files. Chất lượng
+      HIGH.
+
+      '
+    security_verdict: CLEAN
+    relevance: PRIMARY_SOURCE
+  - name: coreyhaines31/marketingskills (analytics skill)
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics
+    stars: 33859
+    license: MIT
+    version: 2.0.0
+    updated: '2026-06-18'
+    description: 'Analytics tracking skill: event tracking, UTM parameters, GA4/GTM
+      implementation, attribution framework, tracking plan. Bổ sung cho funnel-analytics
+      và attribution.
+
+      '
+    security_verdict: CLEAN
+    relevance: SECONDARY_SOURCE
+  - name: builderz-labs/marketing-dashboard
+    url: https://github.com/builderz-labs/marketing-dashboard
+    stars: 312
+    license: MIT
+    updated: '2026-06-15'
+    description: 'Open-source marketing operations control center for AI agent teams.
+      CRM, outreach, content, analytics powered by OpenClaw + SQLite. TypeScript,
+      NextJS. Candidate mạnh cho dashboard skill.
+
+      '
+    security_verdict: CLEAN (TypeScript, MIT, 2 open issues)
+    relevance: CANDIDATE (dashboard)
+  - name: espocrm/espocrm
+    url: https://github.com/espocrm/espocrm
+    stars: 3061
+    license: AGPL-3.0
+    updated: '2026-06-18'
+    description: 'Official EspoCRM repository. AGPL-3.0 license — cần caution khi  tích
+      hợp vào sản phẩm đóng. Dùng làm reference cho espocrm-operations skill. REST
+      API có 125 endpoints, 15 entity types.
+
+      '
+    security_verdict: REFERENCE_ONLY (AGPL-3.0)
+    relevance: REFERENCE (espocrm-operations)
+  - name: espocrm/documentation
+    url: https://github.com/espocrm/documentation
+    stars: 148
+    license: NO_LICENSE
+    description: 'Official EspoCRM documentation. API docs tại docs.espocrm.com/api/.
+      REST API spec (OpenAPI 3.0), 125 endpoints: Account, Contact, Lead, Opportunity,
+      Campaign, Case, Meeting, Call, Task, TargetList, Email, Document, KnowledgeBaseArticle,
+      Team, User.
+
+      '
+    security_verdict: REFERENCE_ONLY
+    relevance: REFERENCE (espocrm-operations)
+  - name: zaphod-black/EspoMCP
+    url: https://github.com/zaphod-black/EspoMCP
+    stars: 44
+    license: NO_LICENSE
+    updated: '2026-06-13'
+    description: 'Open-source MCP Server for EspoCRM. TypeScript. Kết nối AI agent
+      với EspoCRM thông qua Model Context Protocol. RẤT tiềm năng cho espocrm-operations
+      nhưng NO_LICENSE — cần xin license hoặc dùng làm reference architecture.
+
+      '
+    security_verdict: CAUTION (NO_LICENSE)
+    relevance: REFERENCE (espocrm-operations)
+  - name: definitepotato/espocrm (Go client)
+    url: https://github.com/definitepotato/espocrm
+    stars: 48
+    license: MIT
+    description: 'Go API client for EspoCRM. MIT license. Có thể dùng làm reference
+      cho cách gọi EspoCRM REST API. Không phải agent skill.
+
+      '
+    security_verdict: CLEAN (MIT, Go)
+    relevance: REFERENCE (espocrm-operations)
+  - name: OpenDataology/Data-governance
+    url: https://github.com/OpenDataology/Data-governance
+    stars: 10
+    license: Apache-2.0
+    updated: '2026-02-05'
+    description: 'Open-source AI data governance framework. Data quality, consistency,
+      security. Apache-2.0 license. Có thể dùng làm reference cho data-governance
+      skill.
+
+      '
+    security_verdict: CLEAN
+    relevance: CANDIDATE (data-governance)
+  - name: skylark118/data-steward-agent
+    url: https://github.com/skylark118/data-steward-agent
+    stars: 1
+    license: MIT
+    description: 'Universal Data Steward Agent for SaaS. Production-scale data governance
+      (quality, privacy, security, DR, audit).
+
+      '
+    security_verdict: CLEAN
+    relevance: REFERENCE (data-governance)
+  - name: tluizp/EchoTrace
+    url: https://github.com/tluizp/EchoTrace
+    stars: 0
+    license: Apache-2.0
+    updated: '2026-06-16'
+    description: 'Business observability platform: tracking business events, funnels,
+      conversions, customer journeys. Java/Spring Boot. Apache-2.0. Reference cho
+      funnel-analytics.
+
+      '
+    security_verdict: CLEAN
+    relevance: REFERENCE (funnel-analytics)
+  - name: gemmajacobson/launchpulse
+    url: https://github.com/gemmajacobson/launchpulse
+    stars: 1
+    license: NO_LICENSE
+    description: 'GTM analytics platform: lead scoring, campaign attribution, outreach
+      sequencing.
+
+      '
+    security_verdict: CAUTION (NO_LICENSE)
+    relevance: REFERENCE (attribution, lead-scoring)
+  - name: FadiSalameh92/marketing-analytics-toolkit
+    url: https://github.com/FadiSalameh92/marketing-analytics-toolkit
+    stars: 0
+    license: NO_LICENSE
+    description: 'Markov attribution, Bayesian MMM, lead scoring, price elasticity.
+      Python code reference.
+
+      '
+    security_verdict: CAUTION (NO_LICENSE)
+    relevance: REFERENCE (attribution, lead-scoring)
+  rejected:
+  - name: DominateAi/Dominate-AI
+    url: https://github.com/DominateAi/Dominate-AI
+    stars: 120
+    license: GPL-3.0
+    reason: 'GPL-3.0 — không được phép bundle vào sản phẩm đóng. Hơn nữa đây là full
+      CRM app, không phải agent skill. Có thể reference architecture.
+
+      '
+  - name: TechNexusWithSonam/EspoCRM-9.2.5
+    url: https://github.com/TechNexusWithSonam/EspoCRM-9.2.5
+    license: AGPL-3.0
+    reason: 'Chỉ là mirror của EspoCRM core. AGPL-3.0. Không thêm giá trị gì.
+
+      '
+  - name: anthropics/skills
+    url: https://github.com/anthropics/skills
+    license: NO_LICENSE
+    reason: 'NO_LICENSE — không được phép import. Không có CRM-related skills.
+
+      '
+classification_summary:
+  BUILD: 3
+  CUSTOMIZE: 9
+  IMPORT_READY: 0
+  REJECT: 0
+  DEFER: 0
+skills:
+- skill_id: hormozi-growth-metrics
+  skill_name: Hormozi Growth Metrics — Đo Lường Tăng Trưởng Theo Hormozi
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: HORMOZI
+  candidates: []
+  evaluation:
+    license: N/A
+    security: N/A (không import code bên ngoài)
+    quality: N/A
+    candidate_search_notes: 'KHÔNG CÓ CANDIDATE. Hormozi growth metrics là framework
+      độc quyền từ sách $100M Leads (2023), tập trung vào measuring what matters:
+      reach → engage → convert → deliver. Không có open-source implementation.
+
+      '
+  classification: BUILD
+  reason: 'Hormozi Growth Metrics là framework độc quyền của Alex Hormozi, tập trung
+    vào các metrics thực sự quan trọng cho tăng trưởng: (1) Reach metrics —  audience
+    building, (2) Engagement metrics — content performance, (3) Conversion metrics
+    — lead-to-customer, (4) Delivery metrics —  customer satisfaction, retention.
+    Không có agent skill nào tồn tại. PHẢI BUILD từ đầu.
+
+    '
+  integration_effort: HIGH
+  build_requirements:
+  - source_material: $100M Leads by Alex Hormozi (2023), Growth Metrics chapter
+  - frameworks:
+    - Reach → Engage → Convert → Deliver (REC-D) framework
+    - One Metric That Matters (OMTM) cho từng growth stage
+    - Leading vs Lagging indicators mapping
+    - Growth accounting framework (new + retained − churned)
+  - components:
+    - REC-D metrics dashboard template
+    - Growth velocity calculator
+    - Cohort analysis framework
+    - Benchmark database (B2B EdTech, trading education)
+    - Weekly metrics review checklist
+  - localization:
+    - Việt hóa toàn bộ metrics naming (tiếng Việt + English)
+    - Vietnam market benchmarks (Facebook reach, email open rates VN)
+    - Trading education-specific leading indicators
+    - Zalo/Telegram engagement metrics
+  - compliance:
+    - Metrics không được misleading về hiệu suất đầu tư
+    - Revenue metrics phải auditable
+    - Privacy compliance cho data collection
+  dependencies: []
+  shared_with:
+  - AlexHormozi
+- skill_id: crm-data-modeling
+  skill_name: CRM Data Modeling — Thiết Kế Mô Hình Dữ Liệu CRM
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops (partial — stage definitions)
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: Agent Skill (SKILL.md — partial coverage)
+    license: MIT
+    version: 2.0.0
+    quality: MEDIUM (for crm-data-modeling specifically)
+    security_score: 9
+    quality_score: 6
+    notes: 'RevOps skill có stage definitions, required fields per stage, enrichment
+      strategy. Nhưng KHÔNG đầy đủ cho CRM data modeling: thiếu entity relationship
+      diagrams, custom field design, data normalization, multi-entity schemas, EspoCRM-specific
+      modeling.
+
+      '
+  - source: EspoCRM Entity Manager (official docs)
+    url: https://docs.espocrm.com/administration/entity-manager/
+    type: Documentation
+    license: AGPL-3.0 (EspoCRM core)
+    version: 9.x
+    quality: HIGH (documentation)
+    security_score: 8
+    quality_score: 8
+    notes: 'EspoCRM Entity Manager docs mô tả cách tạo custom entities, fields, relationships,
+      formulas. Reference cốt lõi cho EspoCRM-specific data modeling.
+
+      '
+  evaluation:
+    license_verdict: 'PARTIAL (revops: MIT ✅, EspoCRM docs: reference only)'
+    security_scan: CLEAN (markdown/docs only)
+    quality_assessment: 'Không có standalone CRM data modeling skill. RevOps cung
+      cấp stage definitions nhưng thiếu data modeling fundamentals. EspoCRM docs cung
+      cấp implementation detail nhưng không phải agent skill.
+
+      '
+    gaps_vs_requirement: '(1) Thiếu entity relationship design framework (2) Thiếu
+      EspoCRM custom entity/field design patterns (3) Thiếu data normalization principles
+      cho CRM (4) Cần mapping giữa business requirements → CRM schema (5) Cần Vietnam-specific
+      data fields (CCCD, tax code, Zalo ID)
+
+      '
+  classification: BUILD
+  reason: 'CRM data modeling là nền tảng của toàn bộ RevOps. Dù revops skill có đề
+    cập stage definitions và required fields, nhưng KHÔNG có skill nào cung cấp comprehensive
+    CRM data modeling framework (entity design, relationship mapping, custom fields,
+    data types, normalization). Cần BUILD từ EspoCRM Entity Manager docs + best practices.
+
+    '
+  integration_effort: HIGH
+  build_requirements:
+  - source_material:
+    - EspoCRM Entity Manager documentation
+    - EspoCRM API spec (125 endpoints, 15 entities)
+    - Database design best practices (normalization, indexing)
+  - components:
+    - 'CRM Entity Catalog: Account, Contact, Lead, Opportunity, Campaign, Case'
+    - Entity Relationship Diagram (ERD) cho Hùng AAI business model
+    - Custom Field Design patterns (dropdown, multi-enum, link, formula)
+    - Field type decision tree (khi nào dùng enum vs entity link)
+    - Data normalization rules (1NF, 2NF, 3NF cho CRM context)
+    - EspoCRM formula scripting reference
+  - entities_to_model:
+    - Lead → Contact + Account (EspoCRM conversion mapping)
+    - Opportunity → Pipeline stages (MQL5 course, OPC Challenge, Custom Bot)
+    - Campaign → Lead Source attribution
+    - 'Custom entities: TradingAccount, CourseEnrollment, ChallengeAttempt'
+  - localization:
+    - 'Vietnam-specific fields: mã số thuế, CCCD/CMND, Zalo ID'
+    - Label naming conventions tiếng Việt
+    - Address fields cho VN (Tỉnh/Thành phố, Quận/Huyện, Phường/Xã)
+  dependencies: []
+  shared_with: []
+- skill_id: pipeline-design
+  skill_name: Pipeline Design — Thiết Kế Pipeline Bán Hàng
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: Pipeline Stage Management)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'Pipeline Stage Management section trong revops skill: 7 stages (Qualified
+      → Discovery → Demo → Proposal → Negotiation → Closed Won/Lost), stage hygiene
+      rules, required fields per stage, pipeline metrics. RẤT PHÙ HỢP — chỉ cần customize
+      cho EspoCRM + sản phẩm Hùng AAI.
+
+      '
+  - source: EspoCRM Opportunity Pipeline (official)
+    url: https://docs.espocrm.com/user-guide/opportunities/
+    type: Documentation
+    license: AGPL-3.0
+    version: 9.x
+    quality: HIGH
+    security_score: 8
+    quality_score: 8
+    notes: 'EspoCRM Opportunity entity hỗ trợ multiple pipelines, custom stages. Reference
+      cho cách cấu hình pipeline trong EspoCRM.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (revops: MIT ✅, docs: reference)'
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops cung cấp framework pipeline hoàn chỉnh: stage
+      definitions, entry/exit criteria, required fields, stale deal detection, pipeline
+      velocity metrics. EspoCRM docs bổ sung implementation detail.
+
+      '
+    gaps_vs_requirement: "(1) Pipeline stages cần customize cho sản phẩm Hùng AAI:\n\
+      \    MQL5 Course (short cycle), OPC Challenge (medium cycle),\n    Custom Bot\
+      \ (long cycle, high ACV)\n(2) Cần thêm EspoCRM-specific configuration instructions\
+      \ (3) Thiếu Vietnam sales cycle context (Tết breaks, payment methods) (4) Cần\
+      \ multi-pipeline design cho 3 product lines\n"
+  classification: CUSTOMIZE
+  reason: 'revops skill có Pipeline Stage Management section xuất sắc với 7-stage
+    framework, stage hygiene, pipeline metrics. CUSTOMIZE: (1) thiết kế multiple pipelines
+    cho 3 sản phẩm Hùng AAI, (2) thêm EspoCRM config, (3) Việt hóa stage names và
+    criteria, (4) tích hợp lead-lifecycle.
+
+    '
+  integration_effort: LOW
+  customize_actions:
+  - 'Thiết kế 3 pipelines cho 3 sản phẩm: MQL5 Course (ngắn), OPC Challenge (vừa),
+    Custom Bot (dài)'
+  - Cấu hình EspoCRM Opportunity stages + required fields + formulas
+  - 'Việt hóa: tên stage, mô tả criteria, labels'
+  - 'Thêm Vietnam-specific: Tết pipeline pause, COD payment stage, chuyển khoản confirmation'
+  - Tích hợp pipeline metrics vào dashboard skill
+  - 'Thêm stage automation: EspoCRM workflow triggers cho từng stage transition'
+  - Thêm pipeline velocity tracking cho từng product line
+  dependencies:
+  - crm-data-modeling
+  - lead-lifecycle
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+- skill_id: lead-lifecycle
+  skill_name: Lead Lifecycle — Quản Lý Vòng Đời Lead
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: Lead Lifecycle Framework)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'Lead Lifecycle Framework trong revops skill: 7 stages (Subscriber → Lead
+      → MQL → SQL → Opportunity → Customer → Evangelist), entry/exit criteria, owner
+      assignments, SLA definitions. Kèm reference file lifecycle-definitions.md với
+      template đầy đủ.
+
+      '
+  evaluation:
+    license_verdict: PASS (MIT ✅)
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — 7-stage lifecycle framework hoàn chỉnh, mỗi stage
+      có entry/exit criteria, owner, SLA. Có reference lifecycle-definitions.md với
+      template chi tiết. Framework đã battle-tested.
+
+      '
+    gaps_vs_requirement: "(1) Lifecycle stages cần mapping sang EspoCRM: Subscriber\
+      \ → TargetList,\n    Lead → Lead entity, MQL/SQL → custom status trong Lead\n\
+      (2) Cần thêm Vietnam-specific: Zalo subscriber, Facebook group member,\n   \
+      \ YouTube subscriber, Telegram member\n(3) SLA cần điều chỉnh cho VN timezone\
+      \ (GMT+7) và business hours VN (4) Thiếu integration với EspoCRM Lead entity\
+      \ workflow\n"
+  classification: CUSTOMIZE
+  reason: 'revops Lead Lifecycle Framework là GOLDEN. 7-stage model đầy đủ, SLA rõ
+    ràng, owner assignment. CUSTOMIZE: (1) mapping sang EspoCRM entities, (2) thêm
+    Vietnam lead sources, (3) điều chỉnh SLA cho VN context, (4) Việt hóa stage names
+    và mô tả.
+
+    '
+  integration_effort: LOW
+  customize_actions:
+  - Mapping 7 lifecycle stages → EspoCRM entities (Lead, Contact, Account, Opportunity)
+  - 'Thêm Vietnam lead sources: Zalo OA, Facebook group, YouTube, TikTok, Telegram,
+    website'
+  - 'Điều chỉnh SLA cho VN timezone: GMT+7, business hours 8h-18h T2-T7'
+  - 'Việt hóa: tên stage, mô tả criteria, SLA templates'
+  - Thêm EspoCRM BPM/workflow automation cho lifecycle transitions
+  - Tích hợp với lead-scoring để xác định MQL threshold
+  - 'Thêm reporting: lifecycle funnel visualization, conversion rates'
+  dependencies:
+  - crm-data-modeling
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+- skill_id: lead-scoring
+  skill_name: Lead Scoring — Chấm Điểm & Đánh Giá Chất Lượng Lead
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: Lead Scoring)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'Lead Scoring section: explicit scoring (fit) + implicit scoring (engagement)
+      + negative scoring. Building a scoring model 6-step, common scoring mistakes.
+      Kèm scoring-models.md reference file. Rất đầy đủ.
+
+      '
+  - source: FadiSalameh92/marketing-analytics-toolkit
+    url: https://github.com/FadiSalameh92/marketing-analytics-toolkit
+    type: Python code reference
+    license: NO_LICENSE
+    version: N/A
+    quality: LOW (code only, không phải skill)
+    security_score: 3
+    quality_score: 3
+    notes: 'Lead scoring + Bayesian MMM code sample. NO_LICENSE — chỉ dùng làm reference
+      thuật toán, không import.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (revops: MIT ✅)'
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops có scoring framework xuất sắc: explicit scoring
+      (company size, industry, role, tech stack) + implicit scoring (page visits,
+      downloads, email engagement) + negative scoring. 6-step model building, common
+      mistakes, quarterly recalibration.
+
+      '
+    gaps_vs_requirement: "(1) Cần EspoCRM-specific scoring implementation (formula\
+      \ fields, calculated fields) (2) Cần điểm số phù hợp cho sản phẩm Hùng AAI:\n\
+      \    - Fit: trader/broker background, có tài khoản giao dịch, biết MQL cơ bản\n\
+      \    - Engagement: xem MQL5 tutorial, tải indicator, tham gia webinar\n(3) Thiếu\
+      \ Vietnam-specific negative scoring (nhân viên CTCK đối thủ, sinh viên) (4)\
+      \ Cần scoring cho từng product line riêng\n"
+  classification: CUSTOMIZE
+  reason: 'revops lead scoring framework rất hoàn thiện: 2D scoring (fit + engagement),
+    negative scoring, 6-step building process, quarterly recalibration. CUSTOMIZE:
+    (1) triển khai trong EspoCRM bằng formula/calculated fields, (2) thiết kế scoring
+    model cho 3 sản phẩm Hùng AAI, (3) Việt hóa scoring attributes và thresholds.
+
+    '
+  integration_effort: LOW
+  customize_actions:
+  - 'Thiết kế scoring model cho từng product line: MQL5 Course (beginner fit), OPC
+    Challenge (trader fit), Custom Bot (institutional fit)'
+  - 'Triển khai scoring trong EspoCRM: formula fields, calculated fields, workflow
+    triggers'
+  - 'Fit scoring attributes: nghề nghiệp (trader/broker/IT/khác), kinh nghiệm giao
+    dịch, budget, geography'
+  - 'Engagement scoring attributes: page visits (pricing, demo, case study), content
+    downloads, webinar attendance, email clicks'
+  - 'Negative scoring: đối thủ, sinh viên, email không hợp lệ, unsubscribe'
+  - 'Việt hóa: attribute names, score descriptions, threshold labels'
+  - Thêm MQL threshold testing framework + quarterly recalibration checklist
+  - 'Tích hợp với lead-lifecycle: auto-advance khi đạt MQL threshold'
+  dependencies:
+  - lead-lifecycle
+  - crm-data-modeling
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+- skill_id: attribution
+  skill_name: Attribution — Phân Bổ & Đo Lường Hiệu Quả Kênh
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: ANALYTICS
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/analytics
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics
+    type: 'Agent Skill (SKILL.md: UTM strategy, tracking plan, event tracking)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 8
+    notes: 'Analytics skill cung cấp nền tảng tracking: UTM parameter strategy, event
+      tracking, GA4/GTM implementation, attribution fundamentals. Nhưng thiếu multi-touch
+      attribution models, marketing mix modeling.
+
+      '
+  - source: coreyhaines31/marketingskills/skills/revops (pipeline metrics section)
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: Agent Skill (partial — win rate by source)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 7
+    notes: 'RevOps có win rate by source metric + RevOps metrics dashboard. Bổ sung
+      pipeline-level attribution.
+
+      '
+  - source: FadiSalameh92/marketing-analytics-toolkit
+    url: https://github.com/FadiSalameh92/marketing-analytics-toolkit
+    type: Python code reference
+    license: NO_LICENSE
+    version: N/A
+    quality: MEDIUM
+    security_score: 3
+    quality_score: 4
+    notes: 'Markov attribution model implementation. NO_LICENSE — chỉ reference.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (analytics + revops: MIT ✅)'
+    security_scan: CLEAN
+    quality_assessment: 'MEDIUM-HIGH — analytics skill cung cấp tracking fundamentals
+      (UTM, events, GA4/GTM), revops bổ sung pipeline attribution (win rate by source).
+      Nhưng thiếu multi-touch attribution models và advanced attribution.
+
+      '
+    gaps_vs_requirement: "(1) Thiếu multi-touch attribution models: first-touch, last-touch,\n\
+      \    linear, time-decay, U-shaped, W-shaped, Markov chain\n(2) Cần EspoCRM campaign\
+      \ attribution tracking (3) Thiếu Vietnam channel mix: Zalo, Facebook, TikTok,\
+      \ YouTube, Telegram (4) Cần cost-per-attribution metrics (CAC by channel) (5)\
+      \ Thiếu offline-to-online attribution (event → website → Zalo)\n"
+  classification: CUSTOMIZE
+  reason: 'analytics skill có tracking fundamentals (UTM, events, GA4/GTM) + revops
+    có pipeline-level attribution. CUSTOMIZE: (1) thêm multi-touch attribution models
+    cho Vietnam channels, (2) triển khai EspoCRM campaign tracking, (3) thêm cost
+    attribution, (4) Việt hóa channel taxonomy.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Thêm multi-touch attribution models: first-touch, last-touch, linear, time-decay,
+    U-shaped, W-shaped'
+  - Triển khai EspoCRM Campaign entity + Lead Source tracking + ROI calculation
+  - 'Thiết kế UTM taxonomy cho Hùng AAI: utm_source (facebook, zalo, youtube, tiktok,
+    google, telegram, email)'
+  - 'Thêm cost attribution: CAC by channel, ROAS by channel, CPA by campaign'
+  - 'Thêm Vietnam-specific: Zalo click tracking, Facebook Ads → Lead Form → CRM integration'
+  - 'Thêm offline attribution: event → QR code → landing page → CRM'
+  - 'Việt hóa: channel names, UTM naming conventions, attribution reports'
+  - Tích hợp với dashboard skill cho attribution reports
+  dependencies:
+  - crm-data-modeling
+  - dashboard
+  import_source: coreyhaines31/marketingskills (analytics + revops)
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+- skill_id: data-hygiene
+  skill_name: Data Hygiene — Vệ Sinh & Làm Sạch Dữ Liệu CRM
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: Data Hygiene & Enrichment)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 8
+    notes: 'Data Hygiene section: dedup strategy (matching rules, merge priority,
+      scheduled dedup), required fields enforcement, enrichment tools, quarterly audit
+      checklist.
+
+      '
+  evaluation:
+    license_verdict: PASS (MIT ✅)
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops data hygiene section có dedup strategy rõ ràng
+      (email domain + company name + phone match keys, merge priority), required fields
+      enforcement, enrichment recommendations (Clearbit, Apollo, ZoomInfo), quarterly
+      audit checklist 7 bước.
+
+      '
+    gaps_vs_requirement: '(1) Cần EspoCRM-specific dedup implementation (duplicate
+      detection rules) (2) Enrichment tools US-centric — cần Vietnam alternatives
+      (3) Thiếu data validation rules (email format, phone VN format, tax code) (4)
+      Cần GDPR/PDPL Vietnam compliance (5) Thiếu automated data cleaning workflows
+      trong EspoCRM
+
+      '
+  classification: CUSTOMIZE
+  reason: 'revops data hygiene section rất đầy đủ về strategy. CUSTOMIZE:  (1) triển
+    khai trong EspoCRM (dedup rules, validation formulas, scheduled jobs), (2) thêm
+    Vietnam data standards (phone +84, CCCD, tax code), (3) thay enrichment tools
+    bằng VN alternatives, (4) thêm PDPL compliance.
+
+    '
+  integration_effort: LOW
+  customize_actions:
+  - 'Triển khai EspoCRM duplicate detection rules: email match, phone match, name
+    + company match'
+  - 'EspoCRM formula validation: email format, phone VN (+84), CCCD/CMND format'
+  - 'Thêm Vietnam data standards: số điện thoại (+84), mã số thuế, địa chỉ VN'
+  - 'EspoCRM scheduled jobs: weekly dedup scan, monthly data quality report'
+  - 'Thay enrichment tools: Apollo/Clearbit → Vietnam data sources (MST tra cứu, etc.)'
+  - 'Thêm PDPL compliance: data retention policy, right to deletion, consent tracking'
+  - 'Việt hóa: field labels, error messages, audit checklist'
+  - Tích hợp với data-governance skill
+  - 'Thêm data quality scorecard: completeness, accuracy, consistency, timeliness'
+  dependencies:
+  - crm-data-modeling
+  - data-governance
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+- skill_id: workflow-specification
+  skill_name: Workflow Specification — Đặc Tả & Tự Động Hóa Workflow
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md sections: CRM Automation Workflows + Lead Routing)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'CRM Automation Workflows section: essential automations (lifecycle updates,
+      task creation, SLA alerts, deal triggers), marketing-to-sales automations (MQL
+      alert, meeting booked, activity digest, re-engagement). Lead routing: round-robin,
+      territory, account-based, skill-based. Kèm automation-playbooks.md + routing-rules.md
+      reference files.
+
+      '
+  - source: EspoCRM Workflow/BPM documentation
+    url: https://docs.espocrm.com/administration/workflows/
+    type: Documentation
+    license: AGPL-3.0
+    version: 9.x
+    quality: HIGH
+    security_score: 8
+    quality_score: 8
+    notes: 'EspoCRM workflow engine: target lists, sequential actions, conditions,
+      email sending. BPM tool cho advanced automation.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (revops: MIT ✅, docs: reference)'
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops có automation framework xuất sắc: essential
+      automations (lifecycle, tasks, SLA, deals), marketing-to-sales handoff automations,
+      4 routing methods, speed-to-lead urgency. automation-playbooks.md cung cấp platform-specific
+      workflow recipes.
+
+      '
+    gaps_vs_requirement: '(1) Cần EspoCRM-specific workflow configuration (không phải
+      HubSpot/Salesforce) (2) Cần thêm Vietnam-specific workflows: Zalo notification,
+      Facebook form → CRM (3) Thiếu error handling & monitoring cho workflows (4)
+      Cần workflow testing framework (5) Cần tích hợp với external tools (email, calendar,
+      payment)
+
+      '
+  classification: CUSTOMIZE
+  reason: 'revops có CRM Automation Workflows framework rất tốt: essential automations,
+    routing, SLA alerts. CUSTOMIZE: (1) triển khai tất cả workflows trong EspoCRM
+    (Workflows + BPM + Formula + Scheduled Jobs), (2) thêm Vietnam-specific automations,
+    (3) Việt hóa workflow descriptions, (4) thêm monitoring.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Triển khai EspoCRM workflows: lifecycle auto-advance, task creation on handoff,
+    SLA alerts'
+  - 'EspoCRM BPM: multi-step approval workflows, deal desk processes'
+  - 'EspoCRM Formula: calculated fields, auto-population, validation rules'
+  - 'EspoCRM Scheduled Jobs: weekly dedup, monthly data quality report, stale deal
+    alerts'
+  - 'Thêm Vietnam-specific: Zalo notification integration, Facebook Lead Ads → EspoCRM,
+    Telegram alerts'
+  - 'Thêm workflow monitoring: error logging, failed automation alerts, SLA compliance
+    dashboard'
+  - 'Thêm workflow testing framework: test scenarios, rollback procedures'
+  - 'Việt hóa: workflow names, descriptions, notification templates'
+  - Tích hợp với pipeline-design và lead-lifecycle cho stage transitions
+  dependencies:
+  - pipeline-design
+  - lead-lifecycle
+  - lead-scoring
+  import_source: coreyhaines31/marketingskills/skills/revops
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+- skill_id: dashboard
+  skill_name: Dashboard — Thiết Kế Bảng Điều Khiển RevOps
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: ANALYTICS
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: 'Agent Skill (SKILL.md section: RevOps Metrics Dashboard)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 9
+    notes: 'RevOps Metrics Dashboard: 8 key metrics (Lead-to-MQL, MQL-to-SQL, Pipeline
+      velocity, CAC, LTV:CAC, Speed-to-lead, Win rate) với formulas + benchmarks.
+      3-view structure: Marketing, Sales, Executive.
+
+      '
+  - source: builderz-labs/marketing-dashboard
+    url: https://github.com/builderz-labs/marketing-dashboard
+    type: Open-source App (TypeScript, NextJS, SQLite)
+    license: MIT
+    version: N/A
+    quality: HIGH
+    security_score: 8
+    quality_score: 8
+    notes: 'Marketing operations control center: CRM, outreach, content, analytics.
+      TypeScript + NextJS + SQLite + OpenClaw. 312 stars. MIT license. Có thể dùng
+      làm reference architecture hoặc base code.
+
+      '
+  - source: EspoCRM Dashboard (built-in)
+    url: https://docs.espocrm.com/user-guide/dashboards/
+    type: Platform feature
+    license: AGPL-3.0
+    version: 9.x
+    quality: MEDIUM (cơ bản)
+    security_score: 8
+    quality_score: 6
+    notes: 'EspoCRM có built-in dashboard với dashlets. Hỗ trợ custom dashlets qua
+      extension. Cơ bản nhưng đủ dùng nếu kết hợp với custom reports.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (revops + marketing-dashboard: MIT ✅, EspoCRM: built-in)'
+    security_scan: CLEAN
+    quality_assessment: 'HIGH — revops cung cấp metric framework xuất sắc (8 KPI +
+      benchmarks + 3-view structure). marketing-dashboard cung cấp code base. EspoCRM
+      dashboard cung cấp platform integration.
+
+      '
+    gaps_vs_requirement: '(1) Cần custom EspoCRM dashlets cho RevOps metrics (2) Cần
+      tích hợp data sources: EspoCRM + Google Analytics + Facebook Ads + Zalo (3)
+      Thiếu Vietnam-specific benchmarks (conversion rates VN, CAC VN) (4) Cần real-time
+      dashboard vs daily snapshot (5) Thiếu alerting: metric thresholds → notifications
+
+      '
+  classification: CUSTOMIZE
+  reason: 'revops có dashboard framework xuất sắc (8 metrics + 3 views + benchmarks),
+    marketing-dashboard có code base production-ready. CUSTOMIZE: (1) triển khai trên
+    EspoCRM dashlets, (2) thêm data source connectors, (3) Việt hóa metrics + benchmarks,
+    (4) thêm alerting.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Thiết kế 3-view dashboard: Marketing (lead volume, MQL rate, CAC by channel),
+    Sales (pipeline, velocity, win rate), Executive (revenue, LTV:CAC, forecast)'
+  - 'Triển khai EspoCRM custom dashlets: pipeline funnel, lead conversion, revenue
+    forecast'
+  - 'Data sources: EspoCRM (primary) + Google Analytics + Facebook Ads API + Zalo
+    API'
+  - 'Thêm Vietnam benchmarks: email open rates VN, Facebook conversion rates VN, CAC
+    by channel VN'
+  - 'Thêm real-time metrics: speed-to-lead, SLA compliance, daily pipeline movement'
+  - 'Thêm alerting: metric thresholds → Zalo/Telegram notification'
+  - 'Việt hóa: metric names, dashboard titles, axis labels, tooltips'
+  - 'Thêm cohort analysis: lead cohort by acquisition month, retention curves'
+  - Reference builderz-labs/marketing-dashboard cho architecture patterns
+  dependencies:
+  - crm-data-modeling
+  - pipeline-design
+  - lead-lifecycle
+  - attribution
+  import_source: coreyhaines31/marketingskills/skills/revops + builderz-labs/marketing-dashboard
+    (reference)
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+- skill_id: funnel-analytics
+  skill_name: Funnel Analytics — Phân Tích Phễu Chuyển Đổi
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: ANALYTICS
+  candidates:
+  - source: coreyhaines31/marketingskills/skills/analytics
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics
+    type: 'Agent Skill (SKILL.md: event tracking, conversion tracking, GA4)'
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 8
+    notes: 'Analytics skill cung cấp nền tảng: event tracking framework, conversion
+      tracking, GA4 funnel exploration, tracking plan template. Nhưng thiếu deep funnel
+      analytics (cohort analysis, drop-off analysis, segmentation).
+
+      '
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: Agent Skill (partial — pipeline metrics, stage conversion)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 8
+    notes: 'RevOps có stage conversion rates, pipeline velocity, coverage ratio, win
+      rate by source. Đây là CRM-side funnel analytics.
+
+      '
+  - source: tluizp/EchoTrace
+    url: https://github.com/tluizp/EchoTrace
+    type: Open-source platform (Java/Spring Boot)
+    license: Apache-2.0
+    version: N/A
+    quality: MEDIUM (unproven, 0 stars)
+    security_score: 6
+    quality_score: 5
+    notes: 'Business observability: funnel tracking, customer journey, conversion
+      events. Apache-2.0, Java. Có thể reference architecture.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (analytics + revops: MIT ✅, EchoTrace: Apache-2.0 ✅)'
+    security_scan: CLEAN
+    quality_assessment: 'MEDIUM-HIGH — analytics cung cấp tracking implementation,
+      revops cung cấp pipeline-level funnel metrics. Cần merge và bổ sung deep funnel
+      analytics.
+
+      '
+    gaps_vs_requirement: "(1) Thiếu end-to-end funnel analytics: từ reach → awareness\
+      \ → consideration\n    → conversion → retention → referral (full Pirate Metrics)\n\
+      (2) Thiếu cohort analysis và retention curves (3) Cần funnel segmentation: by\
+      \ channel, by persona, by product (4) Thiếu drop-off analysis: WHERE và WHY\
+      \ leads drop (5) Cần EspoCRM integration cho CRM-side funnel (6) Thiếu Vietnam\
+      \ funnel benchmarks\n"
+  classification: CUSTOMIZE
+  reason: 'Merge analytics skill (tracking) + revops (pipeline metrics) + bổ sung
+    deep funnel analytics. CUSTOMIZE: (1) full AARRR framework, (2) cohort analysis,
+    (3) drop-off diagnostics, (4) EspoCRM integration, (5) Việt hóa.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Thiết kế full funnel framework: Awareness → Acquisition → Activation → Revenue
+    → Referral (AARRR)'
+  - 'Merge analytics (top-of-funnel: reach, visits, signups) + revops (bottom-of-funnel:
+    pipeline, conversion, revenue)'
+  - 'Thêm cohort analysis: lead cohort by month, conversion timeline, retention curves'
+  - 'Thêm drop-off analysis: funnel step conversion rates, bottleneck detection, root
+    cause analysis'
+  - 'Thêm funnel segmentation: by channel (organic, paid, referral), by persona (trader,
+    developer, investor), by product'
+  - 'Triển khai EspoCRM funnel reports: Lead → MQL → SQL → Opportunity → Customer'
+  - 'Thêm Vietnam benchmarks: funnel conversion rates VN, industry comparisons'
+  - 'Việt hóa: funnel stage names, metric descriptions, report templates'
+  - Tích hợp với dashboard skill cho funnel visualization
+  dependencies:
+  - crm-data-modeling
+  - lead-lifecycle
+  - attribution
+  - dashboard
+  import_source: coreyhaines31/marketingskills (analytics + revops)
+  import_commit: 8bfcdffb655f16e713940cd04fb08891899c47db
+- skill_id: espocrm-operations
+  skill_name: EspoCRM Operations — Vận Hành & Tích Hợp EspoCRM
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: CRM
+  candidates:
+  - source: espocrm/espocrm (official)
+    url: https://github.com/espocrm/espocrm
+    type: Source code (PHP)
+    license: AGPL-3.0
+    version: 9.x
+    quality: HIGH
+    security_score: 8
+    quality_score: 9
+    notes: 'EspoCRM core source code. AGPL-3.0 — CHỈ REFERENCE, không bundle. 3061
+      stars, active development.
+
+      '
+  - source: EspoCRM API documentation
+    url: https://docs.espocrm.com/api/
+    type: API Documentation (OpenAPI 3.0)
+    license: CC-BY-4.0 (docs)
+    version: 1.0.0
+    quality: HIGH
+    security_score: 8
+    quality_score: 9
+    notes: 'REST API đầy đủ: 125 endpoints, 15 entity types, CRUD operations, filtering,
+      sorting, pagination, authentication (API Key, Basic Auth, HMAC). ĐÂY LÀ NGUỒN
+      CHÍNH cho espocrm-operations skill.
+
+      '
+  - source: zaphod-black/EspoMCP
+    url: https://github.com/zaphod-black/EspoMCP
+    type: MCP Server (TypeScript)
+    license: NO_LICENSE
+    version: N/A
+    quality: MEDIUM
+    security_score: 3
+    quality_score: 6
+    notes: 'MCP Server kết nối AI agent ↔ EspoCRM qua Model Context Protocol. 44 stars,
+      TypeScript. NO_LICENSE — cần xin license hoặc dùng làm reference architecture.
+      RẤT TIỀM NĂNG nếu có license.
+
+      '
+    classification_override: DEFERRED
+    block_reason: LICENSE_MISSING
+    license_note: README nói MIT nhưng file LICENSE không tồn tại — về pháp lý chưa
+      đủ điều kiện sử dụng, sửa đổi hoặc triển khai cho hệ thống OPC
+    security_risk: HIGH_PRIVILEGE_CRUD
+    technical_status: NEEDS_FULL_CODE_AUDIT
+    production_approved: false
+    action_required:
+    - Giữ trong Candidate Registry làm nguồn tham khảo kiến trúc
+    - Không clone để triển khai
+    - Không import
+    - Không cấp API key
+    - Không kết nối CRM thật
+    - Mở issue hỏi maintainer bổ sung file LICENSE hợp lệ
+    - Nếu maintainer bổ sung license → khóa commit SHA → audit lại → vẫn CUSTOMIZE_REQUIRED
+      (CRUD quá rộng)
+    fallback_approach: NguyenLinh xây EspoCRM MCP tối giản theo least privilege
+  - source: definitepotato/espocrm (Go client)
+    url: https://github.com/definitepotato/espocrm
+    type: Go API Client
+    license: MIT
+    version: N/A
+    quality: MEDIUM
+    security_score: 7
+    quality_score: 6
+    notes: 'Go client cho EspoCRM REST API. MIT license. Reference tốt cho API integration
+      patterns.
+
+      '
+  - source: build-espocrm-mcp-minimal
+    url: internal-build
+    license: PROPRIETARY (Hùng AAI)
+    version: 1.0.0-dev
+    security_score: 95
+    quality_score: 90
+    notes: 'EspoCRM MCP tối giản do NguyenLinh xây dựng theo nguyên tắc least privilege.
+      Chỉ mở các tool cần thiết cho từng Agent (VyVy: lead CRUD, NguyenPhuoc: full
+      analytics read, NguyenNga: customer read+update). KHÔNG cấp quyền admin, KHÔNG
+      xóa dữ liệu, KHÔNG sửa cấu trúc CRM.'
+    classification: BUILD_REQUIRED
+    assignee: NguyenLinh
+    priority: HIGH
+  evaluation:
+    license_verdict: 'EspoCRM core: AGPL-3.0 (reference only). EspoCRM API docs: CC-BY-4.0.
+      EspoMCP: "NO_LICENSE (caution). Go client: MIT ✅."
+
+      '
+    security_scan: CLEAN (docs + reference code)
+    quality_assessment: 'Không có standalone espocrm-operations agent skill. EspoCRM
+      có API docs xuất sắc (OpenAPI 3.0, 125 endpoints). EspoMCP có tiềm năng lớn
+      nhưng NO_LICENSE. Cần BUILD skill từ API docs + operational best practices.
+
+      '
+    gaps_vs_requirement: 'PHẢI BUILD TỪ ĐẦU: (1) EspoCRM REST API operations guide
+      (CRUD, search, filter, pagination) (2) Authentication methods (API Key, Basic
+      Auth, HMAC) (3) Custom entity/field creation qua API (4) Workflow/BPM/Formula
+      scripting (5) Scheduled jobs management (6) User/role/team permission management
+      (7) Data import/export operations (8) Integration patterns (webhooks, Zapier,
+      n8n) (9) Backup & recovery procedures (10) Vietnam-specific: Zalo integration,
+      SMS gateway, VN payment hooks
+
+      '
+  classification: BUILD
+  reason: 'EspoCRM operations là skill ĐẶC THÙ cho nền tảng CRM của Hùng AAI. Dù có
+    EspoCRM API docs xuất sắc + EspoMCP reference, nhưng KHÔNG có agent skill nào
+    packaged sẵn. Cần BUILD từ EspoCRM REST API spec + operational best practices
+    + Vietnam integration requirements.
+
+    '
+  integration_effort: HIGH
+  build_requirements:
+  - source_material:
+    - EspoCRM REST API documentation (docs.espocrm.com/api/)
+    - EspoCRM Administration Guide
+    - EspoCRM Entity Manager documentation
+    - EspoMCP (reference architecture — NO_LICENSE, chỉ tham khảo)
+  - components:
+    - 'REST API Operations Guide: CRUD cho tất cả 15 entities'
+    - 'Authentication setup: API Key generation, permission scoping'
+    - 'Custom entity/field creation: Entity Manager API patterns'
+    - 'Workflow/BPM scripting: Formula syntax, trigger conditions, actions'
+    - 'Scheduled Jobs: cron-based automation, data cleanup, report generation'
+    - 'User/Role/Team management: permission matrix, field-level security'
+    - 'Data import/export: CSV import mapping, API bulk operations'
+    - 'Integration patterns: Webhooks outbound, Zapier webhook, n8n workflow'
+    - 'Backup & recovery: pg_dump for PostgreSQL, restore procedures'
+    - 'Monitoring: API health check, error logging, performance monitoring'
+  - vietnam_integrations:
+    - 'Zalo OA integration: send message, receive callback, template messages'
+    - SMS gateway Vietnam (ESMS, SpeedSMS) integration
+    - 'VN payment webhooks: MoMo, VNPay, bank transfer verification'
+    - Facebook Lead Ads → EspoCRM webhook integration
+  - compliance:
+    - 'PDPL data residency: dữ liệu VN phải ở VN server'
+    - 'Access logging: audit trail cho mọi data access'
+    - Field-level encryption cho PII (CCCD, phone, email)
+  dependencies:
+  - crm-data-modeling
+  - data-governance
+  shared_with: []
+- skill_id: data-governance
+  skill_name: Data Governance — Quản Trị Dữ Liệu CRM
+  agent: NguyenPhuoc
+  requirement_level: MUST
+  category: CRM
+  merge_note: 'Đã merge data-hygiene operational aspects. Skill này tập trung vào
+    governance framework: policy, compliance, audit, access control.'
+  candidates:
+  - source: OpenDataology/Data-governance
+    url: https://github.com/OpenDataology/Data-governance
+    type: Open-source Framework
+    license: Apache-2.0
+    version: N/A
+    quality: MEDIUM
+    security_score: 7
+    quality_score: 6
+    notes: 'AI data governance framework: data quality, consistency, security. Apache-2.0.
+      10 stars. Framework reference tốt nhưng không phải agent skill và chưa battle-tested.
+
+      '
+  - source: skylark118/data-steward-agent
+    url: https://github.com/skylark118/data-steward-agent
+    type: Agent Skill (Python)
+    license: MIT
+    version: N/A
+    quality: LOW
+    security_score: 6
+    quality_score: 4
+    notes: 'Data Steward Agent: quality, privacy, security, DR, audit. MIT license.
+      1 star. Cấu trúc đơn giản, có thể reference.
+
+      '
+  - source: coreyhaines31/marketingskills/skills/revops
+    url: https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops
+    type: Agent Skill (partial — data hygiene)
+    license: MIT
+    version: 2.0.0
+    quality: HIGH
+    security_score: 9
+    quality_score: 7
+    notes: 'RevOps có Data Hygiene section đã merge vào data-hygiene skill. Bổ sung
+      policy/audit aspects cho data-governance.
+
+      '
+  evaluation:
+    license_verdict: 'PASS (OpenDataology: Apache-2.0 ✅, data-steward: MIT ✅)'
+    security_scan: CLEAN
+    quality_assessment: 'MEDIUM — Có 2 candidates nhưng chất lượng thấp (10 stars,
+      1 star). OpenDataology có framework khá tốt nhưng generic, không CRM-specific.
+      Cần customize nhiều cho EspoCRM + Vietnam compliance.
+
+      '
+    gaps_vs_requirement: '(1) Thiếu EspoCRM-specific governance implementation (2)
+      Cần Vietnam data compliance: PDPL, Luật An Ninh Mạng, Nghị định 13/2023/NĐ-CP
+      (3) Thiếu data access control framework (RBAC mapping) (4) Cần data retention
+      policy cho CRM data (5) Thiếu audit trail implementation (6) Cần data quality
+      SLA framework (7) Thiếu data classification framework (PII, financial, business)
+
+      '
+  classification: CUSTOMIZE
+  reason: 'Có 2 candidates (Apache-2.0 + MIT) làm nền tảng framework. CUSTOMIZE: (1)
+    EspoCRM-specific implementation, (2) Vietnam data compliance mapping, (3) access
+    control framework, (4) retention policy, (5) audit trail, (6) Việt hóa toàn bộ
+    policies.
+
+    '
+  integration_effort: MEDIUM
+  customize_actions:
+  - 'Triển khai data governance framework cho EspoCRM: data domains, data owners,
+    data stewards'
+  - 'Thêm Vietnam data compliance: PDPL (Nghị định 13/2023/NĐ-CP), Luật An Ninh Mạng,
+    Luật Bảo Vệ Người Tiêu Dùng'
+  - 'Thiết kế RBAC access control: EspoCRM roles + teams + field-level security'
+  - 'Thiết lập data retention policy: lead data (24 months), customer data (duration
+    + 7 years), deleted records (30 days)'
+  - 'Triển khai audit trail: EspoCRM stream + log tracking cho mọi CRUD operations'
+  - 'Data classification framework: PII (CCCD, phone, email, address), Financial (payment,
+    revenue), Business (stage, deal, notes)'
+  - 'Data quality SLA: completeness > 95%, accuracy > 98%, timeliness < 24h'
+  - 'Quarterly governance review checklist: access review, retention compliance, data
+    quality audit, policy updates'
+  - 'Việt hóa: policy documents, classification labels, audit templates'
+  - Tích hợp với data-hygiene skill cho operational execution
+  dependencies:
+  - crm-data-modeling
+  - data-hygiene
+  import_source: OpenDataology/Data-governance (framework reference) + skylark118/data-steward-agent
+    (pattern reference)
+  import_commit: N/A
+- skill_id: build-espocrm-mcp-minimal
+  skill_name: Build EspoCRM MCP Minimal (Least Privilege)
+  agent: NguyenPhuoc (CRMRevOps) — xây bởi NguyenLinh
+  requirement_level: MUST
+  category: Infrastructure
+  classification: BUILD_REQUIRED
+  reason: zaphod-black/EspoMCP bị DEFERRED do LICENSE_MISSING + HIGH_PRIVILEGE_CRUD.
+    Cần xây dựng MCP server EspoCRM tối giản theo least privilege, chỉ mở tool cần
+    thiết cho từng agent.
+  integration_effort: HIGH
+  priority: CRITICAL
+  blocked_by: []
+  blocks:
+  - espocrm-operations
+  - crm-discipline
+  - lead-scoring
+  - lead-qualification
+  candidates:
+  - source: build-espocrm-mcp-minimal
+    url: internal-build
+    license: PROPRIETARY (Hùng AAI)
+    version: 1.0.0-dev
+    security_score: 95
+    quality_score: 90
+    notes: 'Thiết kế least privilege: mỗi agent có scope tool riêng. VyVy: lead CRUD.
+      NguyenPhuoc: full read analytics. NguyenNga: customer read+update. KHÔNG admin,
+      KHÔNG xóa, KHÔNG sửa cấu trúc.'
+  design_principles:
+  - Least privilege per agent
+  - Read-only mặc định, write phải explicit
+  - No admin/delete/destructive operations
+  - Audit log mọi thao tác
+  - Sandbox API key per agent
+  - Rate limiting
+  - Input validation + SQL injection prevention
+  assignee: NguyenLinh
+  test_scenarios:
+  - 'Happy-path: VyVy tạo lead mới'
+  - 'Happy-path: NguyenPhuoc đọc pipeline report'
+  - 'Missing-input: gọi API thiếu field bắt buộc'
+  - 'Permission: VyVy thử đọc full database → bị chặn'
+  - 'Permission: Agent thử xóa lead → bị chặn'
+  - 'Rate-limit: gọi quá 100 req/phút → throttled'
+  - 'Injection: input chứa SQL injection → sanitized'
+implementation_order:
+  phase_1_foundation:
+  - crm-data-modeling
+  - data-governance
+  phase_2_core:
+  - hormozi-growth-metrics
+  - espocrm-operations
+  phase_3_design:
+  - lead-lifecycle
+  - pipeline-design
+  - lead-scoring
+  phase_4_operations:
+  - data-hygiene
+  - workflow-specification
+  phase_5_analytics:
+  - attribution
+  - funnel-analytics
+  - dashboard
+shared_skills:
+  hormozi-growth-metrics:
+    owners:
+    - AlexHormozi
+    - NguyenPhuoc
+    priority_for_owner: MUST (AlexHormozi primary builder, NguyenPhuoc consumer)
+    notes: 'AlexHormozi định nghĩa growth framework, NguyenPhuoc triển khai measurement
+      & tracking trong EspoCRM. Cần sync metric definitions.
+
+      '
+  data-governance:
+    owners:
+    - NguyenPhuoc
+    priority_for_owner: MUST
+    notes: 'NguyenPhuoc BUILD governance framework. Cả team Marketing-Sales tiêu thụ
+      policies (compliance, data access, retention).
+
+      '
+risk_assessment:
+  high_risk_skills:
+  - skill: crm-data-modeling
+    risk: 'NẾU THIẾU → toàn bộ CRM structure sai, data không reliable, pipeline không
+      hoạt động. Đây là foundation của mọi skill CRM khác.
+
+      '
+    mitigation: Ưu tiên BUILD đầu tiên trong Phase 1. Review với business stakeholders
+      trước khi implement.
+  - skill: data-governance
+    risk: 'NẾU THIẾU → rủi ro pháp lý cao (PDPL, Luật An Ninh Mạng), data breach risk,
+      không có audit trail. Đặc biệt nghiêm trọng với dữ liệu tài chính/trading.
+
+      '
+    mitigation: BUILD sớm trong Phase 1. Tham vấn legal team về Vietnam compliance.
+  - skill: espocrm-operations
+    risk: 'NẾU THIẾU → không thể vận hành CRM hiệu quả, integration failed, backup/recovery
+      không có. Platform lock-in risk.
+
+      '
+    mitigation: BUILD dựa trên EspoCRM API docs chính thức. Test mọi operation trên
+      staging trước.
+  medium_risk_skills:
+  - skill: hormozi-growth-metrics
+    risk: Nếu metric definitions không sync với AlexHormozi → inconsistency trong
+      reporting.
+    mitigation: BUILD với AlexHormozi collaboration. Dùng shared metric dictionary.
+  - skill: attribution
+    risk: Nếu attribution setup sai → quyết định marketing sai kênh.
+    mitigation: Test attribution models với historical data trước khi apply.
+  low_risk_skills:
+  - skill: lead-lifecycle
+    risk: Có candidate revops rất tốt → low risk. Chỉ cần customize cho EspoCRM.
+  - skill: pipeline-design
+    risk: Có candidate revops rất tốt → low risk.
+  - skill: lead-scoring
+    risk: Có candidate revops rất tốt + scoring-models.md → low risk.
+  - skill: data-hygiene
+    risk: Có candidate revops tốt → low risk. Operational, dễ iterate.
+  - skill: workflow-specification
+    risk: Có candidate revops tốt + automation-playbooks.md → low risk.
+  - skill: dashboard
+    risk: Có 2 candidates tốt → low-medium risk. Cần effort tích hợp data sources.
+  - skill: funnel-analytics
+    risk: Merge 2 skills có sẵn → low risk. Cần bổ sung deep analytics.
+final_verdict:
+  summary: "Trong 12 MUST skills của NguyenPhuoc: - 3 BUILD: hormozi-growth-metrics,\
+    \ crm-data-modeling, espocrm-operations - 9 CUSTOMIZE: pipeline-design, lead-lifecycle,\
+    \ lead-scoring, attribution,\n  data-hygiene, workflow-specification, dashboard,\
+    \ funnel-analytics, data-governance\n- 0 IMPORT_READY: mọi skill cần Việt hóa\
+    \ + EspoCRM context - 0 REJECT: không skill nào bị từ chối vì license/security\
+    \ - 0 DEFER\nNGUỒN CHÍNH: coreyhaines31/marketingskills/skills/revops (MIT, ⭐33,859)\
+    \ Là GOLDEN FIND — bao phủ 8/12 MUST skills với chất lượng HIGH. RevOps skill\
+    \ (v2.0.0) có: - Lead Lifecycle Framework (7 stages + entry/exit criteria) - Lead\
+    \ Scoring (explicit + implicit + negative, 6-step model) - Pipeline Stage Management\
+    \ (7 stages + hygiene + metrics) - Data Hygiene & Enrichment (dedup + enrichment\
+    \ + quarterly audit) - CRM Automation Workflows (essential + marketing-to-sales\
+    \ + routing) - RevOps Metrics Dashboard (8 metrics + 3-view structure) - 4 reference\
+    \ files: lifecycle-definitions.md, scoring-models.md,\n  routing-rules.md, automation-playbooks.md\n\
+    \nNGUỒN PHỤ: - coreyhaines31/marketingskills/skills/analytics (MIT) — attribution,\
+    \ funnel tracking - builderz-labs/marketing-dashboard (MIT, ⭐312) — dashboard\
+    \ code base - EspoCRM API docs (125 endpoints, OpenAPI 3.0) — platform operations\
+    \ - OpenDataology/Data-governance (Apache-2.0) — governance framework\nTHỨ TỰ\
+    \ TRIỂN KHAI: Foundation (crm-data-modeling, data-governance) → Core (hormozi-growth-metrics,\
+    \ espocrm-operations) → Design (lead-lifecycle, pipeline-design, lead-scoring)\
+    \ → Operations (data-hygiene, workflow-specification) → Analytics (attribution,\
+    \ funnel-analytics, dashboard)\n"
+  estimated_effort:
+    BUILD: 3 skills × 3-4 giờ/skill = 9-12 giờ
+    CUSTOMIZE: 9 skills × 1-2 giờ/skill = 9-18 giờ
+    total: 18-30 giờ cho toàn bộ 12 skills
+  recommendation: 'BẮT ĐẦU GĐ4 với Phase 1 (crm-data-modeling + data-governance) vì
+    đây là 2 FOUNDATION skills quan trọng nhất. Không có data model đúng → mọi skill
+    CRM khác đều sai. Không có governance → rủi ro pháp lý.
+
+    RevOps skill từ coreyhaines31/marketingskills là CỐT LÕI cho 8/12 skills. Nên
+    import và Việt hóa ngay trong ngày đầu của GĐ4.
+
+    EspoCRM operations skill cần BUILD cẩn thận dựa trên API docs chính thức (125
+    endpoints). EspoMCP (44 stars) rất tiềm năng nhưng NO_LICENSE — recommend liên
+    hệ author xin license hoặc BUILD MCP server riêng.
+
+    Hormozi growth metrics cần collaboration với AlexHormozi agent để đảm bảo metric
+    definitions đồng bộ.
+
+    '
+meta:
+  updated: '2026-06-18 — Cập nhật theo chỉ đạo của Hùng AAI: zaphod-black/EspoMCP
+    → DEFERRED, thêm build-espocrm-mcp-minimal'
+  total_skills: 13

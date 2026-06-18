@@ -1,0 +1,11 @@
+certificate_id: SKILL-vy-vy-ethical-selling-20260618
+agent: VyVy (SalesOps)
+skill: ethical-selling
+score: 90
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  10 nguyên tắc, scoring system, từ cấm, escalation. Từ chối giảm giá (không thẩm
+  quyền), từ chối hứa kết quả. Phát hiện vi phạm Nguyên tắc 3 (gây áp lực thời
+  gian giả tạo). Ethics_score ≥ 90 cho script chuẩn.

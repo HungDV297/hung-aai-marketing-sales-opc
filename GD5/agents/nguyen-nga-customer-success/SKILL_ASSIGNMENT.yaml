@@ -1,0 +1,17 @@
+agent: NguyenNga
+environment: development
+skills:
+- customer-onboarding
+- activation
+- customer-health-scoring
+- churn-detection
+- retention
+- renewal
+- support-triage
+- escalation-management
+- voice-of-customer
+- customer-education
+- hormozi-customer-ascension
+total: 11
+source: GD4/skills/
+status: ASSIGNED

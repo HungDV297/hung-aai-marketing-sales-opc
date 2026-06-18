@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-phuoc-crm-data-modeling-20260618
+agent: NguyenPhuoc (CRMRevOps)
+skill: crm-data-modeling
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  15/15 test cases. Thiết kế 10 entities, relationships, custom fields. Lead→
+  Contact converter hoạt động. UTM tags tự động chuẩn hóa. Import 100 leads CSV
+  tự động merge trùng SĐT. Chặn skip stage không hợp lệ.

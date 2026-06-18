@@ -1,0 +1,11 @@
+certificate_id: SKILL-nguyen-phuoc-tool-permission-management-20260618
+agent: NguyenPhuoc (CRMRevOps)
+skill: tool-permission-management
+score: 100
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  18/18 test cases. Cấp/thu hồi quyền theo Least Privilege. Permission tạm thời
+  có thời hạn (48h tự động thu hồi). Xung đột quyền: DENY thắng. 3 lần DENIED
+  liên tiếp→cảnh báo. Agent mới mặc định DENY ALL.

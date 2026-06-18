@@ -1,0 +1,11 @@
+certificate_id: SKILL-vy-vy-crm-discipline-20260618
+agent: VyVy (SalesOps)
+skill: crm-discipline
+score: 88
+critical_failures: 0
+certified_by: LinhAn
+certified_at: 2026-06-18
+notes: >
+  100% tương tác ghi nhận CRM trong 24h. Chỉ cập nhật staging, không production.
+  Không tự ý delete/export/change price. Bảo mật: không ghi thông tin nhạy cảm
+  vào CRM notes. Xử lý CRM staging down có fallback local log.
